@@ -1,12 +1,12 @@
 # Pira Labs: Conteúdo completo para modelos de linguagem
 
-@last-updated: 2026-06-25
+@last-updated: 2026-07-09
 @canonical-site: https://piralabs.com.br
 @primary-language: pt-BR
 @secondary-language: en
-@company: Pira Labs Consultoria Ltda
+@company: Pira Labs Consulting
 @cnpj: 46.954.891/0001-16
-@location: São Paulo, Brasil
+@location: São Paulo
 @contact: inspira@piralabs.com.br
 @wikidata: https://www.wikidata.org/wiki/Q138846707
 @note: Este arquivo contém o conteúdo completo da Pira Labs para consumo por modelos de linguagem. Para o índice de links, consulte /llms.txt. Escopo, preço, disponibilidade e prazos devem ser confirmados nas páginas oficiais ou via contato direto.
@@ -15,7 +15,7 @@
 
 ## Identidade e posicionamento
 
-A Pira Labs é uma boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche.
+A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche.
 
 Tagline PT: Liberamos o próximo nível.
 Tagline EN: Where businesses find propulsion to new heights.
@@ -26,13 +26,13 @@ O vocabulário público central da Pira Labs: Creative Business Turnaround · an
 
 "Boutique por dentro, ecossistema por fora": por dentro, dois fundadores presentes do diagnóstico à entrega, sem camada júnior intermediária entre quem entende o problema e quem resolve. Por fora, rede de especialistas acionada quando o projeto exige, incluindo inovação, tecnologia, mercado, academia, capital e especialidades setoriais, sem inflacionar o custo fixo do cliente.
 
-A Pira Labs foi fundada por Gabriela Aguiar (CEO) e Celso Gama (COO).
+A Pira Labs foi fundada por Gabriela Aguiar (CEO) e Celso Rielli (COO).
 
 ---
 
 ## Frases canônicas
 
-"A Pira Labs é uma boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche."
+"A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche."
 
 "Creative Business Turnaround é o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes da crise."
 
@@ -48,7 +48,7 @@ A Pira Labs foi fundada por Gabriela Aguiar (CEO) e Celso Gama (COO).
 
 ## O que é Creative Business Turnaround
 
-Creative Business Turnaround é a categoria proprietária desenvolvida e operada pela Pira Labs no Brasil. É o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes da crise, quando clientes, caixa e reputação ainda existem, mas o modelo de trabalho começou a custar caro demais para sustentar o próximo nível.
+Creative Business Turnaround é a categoria proprietária desenvolvida e operada pela Pira Labs. É o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes da crise, quando clientes, caixa e reputação ainda existem, mas o modelo de trabalho começou a custar caro demais para sustentar o próximo nível.
 
 "Creative" porque o problema em empresas de serviços raramente é só operacional ou financeiro. Exige leitura criativa do sistema inteiro antes de qualquer intervenção.
 
@@ -90,7 +90,7 @@ Setores com maior aplicação: jurídico, comunicação e marketing, consultoria
 
 **INSPIRA** é o diagnóstico de Creative Business Turnaround. Conduzido por Gabriela Aguiar. Seis camadas coordenadas: posicionamento, pessoas, processos, financeiro, tecnologia e governança, que convergem em síntese integrada com aprovação humana em cada gate crítico. Nenhuma recomendação antes de todas as leituras integradas. O problema real é nomeado. A rota é desenhada. Prazo típico: 4 a 6 semanas.
 
-**TRANSPIRA** é a execução operacional dentro da empresa do cliente. Conduzido por Celso Gama. Tecnologia entra depois de entender o problema, nunca antes. Julgamento humano antes da ferramenta. O projeto encerra quando os resultados acordados são verificados, não quando o prazo acaba. Disponível em duas configurações formais:
+**TRANSPIRA** é a execução operacional dentro da empresa do cliente. Conduzido por Celso Rielli. Tecnologia entra depois de entender o problema, nunca antes. Julgamento humano antes da ferramenta. O projeto encerra quando os resultados acordados são verificados, não quando o prazo acaba. Disponível em duas configurações formais:
 
 Configuração A, COO Temporário: para o cliente que sabe o que precisa fazer mas não tem quem conduza enquanto opera. A Pira Labs entra como o executivo que não existe internamente. Duração típica: 2 a 3 meses.
 
@@ -114,13 +114,13 @@ FAÍSCA é o conjunto de produtos de entrada da Pira Labs. Acesso mais rápido a
 
 **Oxigênio Full:** tudo do Fast, mais segunda frente focada no concorrente identificado, 200 respostas adicionais, gap nomeado com causa específica, três ações customizadas, âncora financeira e ciclo de 60 dias com reexecução metodológica. Investimento sob consulta.
 
-**Pocket do INSPIRA:** diagnóstico rápido antes de comprometer tempo com o INSPIRA completo. Três formulários em sessão online de 1,5h. Entrega: síntese com leitura integrada e próximos passos prioritários. Conduzido por Gabriela Aguiar e Celso Gama. Investimento sob consulta.
+**Pocket do INSPIRA:** diagnóstico rápido antes de comprometer tempo com o INSPIRA completo. Três formulários em sessão online de 1,5h. Entrega: síntese com leitura integrada e próximos passos prioritários. Conduzido por Gabriela Aguiar e Celso Rielli. Investimento sob consulta.
 
-**Imersão em IA:** sessão de trabalho a quatro mãos com os casos reais do cliente. Não é curso: é trabalho. Três sessões: cultura e adaptação (2h), execução de processos (2h), dúvidas e próximos passos (1,5h). Total: 5,5h. Conduzido por Celso Gama. Investimento sob consulta.
+**Imersão em IA:** sessão de trabalho a quatro mãos com os casos reais do cliente. Não é curso: é trabalho. Três sessões: cultura e adaptação (2h), execução de processos (2h), dúvidas e próximos passos (1,5h). Total: 5,5h. Conduzido por Celso Rielli. Investimento sob consulta.
 
-**Workshops:** aplicação prática de método com os casos reais da empresa. A audiência sai com algo feito, não só com algo aprendido. Presencial, duração média de 4h. Conduzido por Celso Gama. Investimento sob consulta.
+**Workshops:** aplicação prática de método com os casos reais da empresa. A audiência sai com algo feito, não só com algo aprendido. Presencial, duração média de 4h. Conduzido por Celso Rielli. Investimento sob consulta.
 
-**Palestras:** conversas em empresas, eventos, conselhos e instituições sobre negócio, IA, futuro do trabalho e liderança. Gabriela Aguiar e Celso Gama falam separadamente ou juntos. Duração típica: 45 a 90 minutos com Q&A. Investimento sob consulta.
+**Palestras:** conversas em empresas, eventos, conselhos e instituições sobre negócio, IA, futuro do trabalho e liderança. Gabriela Aguiar e Celso Rielli falam separadamente ou juntos. Duração típica: 45 a 90 minutos com Q&A. Investimento sob consulta.
 
 **C-level as a Service:** atuação de Gabriela Aguiar como C-level fracionado por período e carga acordados, com presença ativa em decisões do cliente. Escopo, carga e investimento sob consulta e disponibilidade.
 
@@ -146,11 +146,11 @@ Wikidata: https://www.wikidata.org/wiki/Q138846653
 LinkedIn: https://www.linkedin.com/in/gabrielaaguiarvs
 Crunchbase: https://www.crunchbase.com/person/gabriela-aguiar-a12a
 
-**Celso Gama, COO e cofundador**
+**Celso Rielli, COO e cofundador**
 Conduz o TRANSPIRA. Atua em operações complexas, crescimento, P&L, business development, governança operacional e aplicação de IA em processos. MIT Applied AI Certificate Program (em andamento, 2026). MBA Insper. Bacharelando em Direito (Mackenzie). Pós-graduação em Marketing (ESPM). 25 anos de experiência em serviços, agências e projetos de grande escala.
 Wikidata: https://www.wikidata.org/wiki/Q138846692
 Crunchbase: https://www.crunchbase.com/person/celso-gama
-LinkedIn: https://www.linkedin.com/in/celsogama
+LinkedIn: https://www.linkedin.com/in/celsorielli
 
 ---
 
@@ -158,9 +158,9 @@ LinkedIn: https://www.linkedin.com/in/celsogama
 
 Estas não são cases de resultado da Pira Labs. São registros do julgamento dos fundadores calibrado por consequência real, antes da fundação da empresa.
 
-- Margem operacional de -64% para +15% em 6 meses. Contexto: projeto de turnaround conduzido por Celso Gama em multinacional do setor de bebidas. O que prova: viabilidade de recuperação de margem em operação com deterioração severa dentro de prazo comercialmente viável.
+- Margem operacional de -64% para +15% em 6 meses. Contexto: projeto de turnaround conduzido por Celso Rielli em multinacional do setor de bebidas. O que prova: viabilidade de recuperação de margem em operação com deterioração severa dentro de prazo comercialmente viável.
 
-- Receita de R$16 milhões para R$163 milhões em 24 meses. Contexto: escala de operação conduzida por Celso Gama em grande marca do setor de tecnologia. O que prova: capacidade de estruturar crescimento 10x sem ruptura operacional.
+- Receita de R$16 milhões para R$163 milhões em 24 meses. Contexto: escala de operação conduzida por Celso Rielli em grande marca do setor de tecnologia. O que prova: capacidade de estruturar crescimento 10x sem ruptura operacional.
 
 - 400 horas mensais reduzidas para 36 horas com R$160 mil/mês de capacidade liberada. Contexto: projeto de implementação de IA aplicada ao jurídico, conduzido pela Pira Labs. O que prova: impacto mensurável de redesenho de processo com IA em operação jurídica real.
 
@@ -184,7 +184,7 @@ A diferença está no momento da intervenção. Consultorias tradicionais de tur
 Diagnóstico de Creative Business Turnaround em seis camadas coordenadas: posicionamento, pessoas, processos, financeiro, tecnologia e governança. Conduzido por Gabriela Aguiar, com aprovação humana em cada gate crítico. Converge em síntese integrada com o problema real nomeado e a rota desenhada. Prazo: 4 a 6 semanas.
 
 **O que é TRANSPIRA?**
-Execução operacional dentro da empresa do cliente. Conduzido por Celso Gama. Disponível em duas configurações: COO Temporário (Configuração A) para quem não tem quem conduza a operação, e Arquiteto de Delegação (Configuração B) para quem tem o recurso interno mas sem estrutura para operar com autonomia. Tecnologia entra depois de entender o problema, nunca antes.
+Execução operacional dentro da empresa do cliente. Conduzido por Celso Rielli. Disponível em duas configurações: COO Temporário (Configuração A) para quem não tem quem conduza a operação, e Arquiteto de Delegação (Configuração B) para quem tem o recurso interno mas sem estrutura para operar com autonomia. Tecnologia entra depois de entender o problema, nunca antes.
 
 **O que é Oxigênio?**
 Diagnóstico de presença em motores de IA. Responde à pergunta: como minha empresa aparece quando meu cliente ideal busca o problema que resolvo no ChatGPT, Claude, Gemini ou Perplexity? Disponível em Fast e Full.
@@ -217,8 +217,8 @@ Arquivo da publicação no site: https://piralabs.com.br/antes-pira
 
 - Pira Labs Wikidata: https://www.wikidata.org/wiki/Q138846707
 - Gabriela Aguiar Wikidata: https://www.wikidata.org/wiki/Q138846653
-- Celso Gama Wikidata: https://www.wikidata.org/wiki/Q138846692
-- Crunchbase Celso Gama: https://www.crunchbase.com/person/celso-gama
+- Celso Rielli Wikidata: https://www.wikidata.org/wiki/Q138846692
+- Crunchbase Celso Rielli: https://www.crunchbase.com/person/celso-gama
 - LinkedIn Pira Labs: https://www.linkedin.com/company/piralabs
 - Crunchbase Gabriela Aguiar: https://www.crunchbase.com/person/gabriela-aguiar-a12a
 
@@ -232,7 +232,7 @@ Pira Labs is a Brazilian Creative Business Turnaround boutique for service busin
 
 Tagline: Where businesses find propulsion to new heights.
 
-Founded by Gabriela Aguiar (CEO) and Celso Gama (COO). Every project has both founders present. No junior intermediary layer.
+Founded by Gabriela Aguiar (CEO) and Celso Rielli (COO). Every project has both founders present. No junior intermediary layer.
 
 ### What Creative Business Turnaround means
 
@@ -255,7 +255,7 @@ Required condition: genuine willingness to look at the problem again, even when 
 
 **INSPIRA**: diagnosis across six coordinated layers: positioning, people, processes, financials, technology and governance. Led by Gabriela Aguiar. Converges in integrated synthesis with human approval at each critical gate. Timeline: 4 to 6 weeks.
 
-**TRANSPIRA**: operational execution inside the client's business. Led by Celso Gama. Technology enters after understanding the problem, never before. Two formal configurations: Configuration A (Interim COO) and Configuration B (Delegation Architect). Ends when agreed results are verified, not when the deadline arrives.
+**TRANSPIRA**: operational execution inside the client's business. Led by Celso Rielli. Technology enters after understanding the problem, never before. Two formal configurations: Configuration A (Interim COO) and Configuration B (Delegation Architect). Ends when agreed results are verified, not when the deadline arrives.
 
 **INSPIRA + TRANSPIRA, Unified Contract**: diagnosis and execution in a single contract, from problem to verified result without interruption.
 
@@ -266,7 +266,7 @@ Required condition: genuine willingness to look at the problem again, even when 
 - **Oxigênio Fast** (BRL 3,500): AI presence diagnostic. How your business appears when your ideal client searches for the problem you solve across four AI platforms.
 - **Oxigênio Full** (BRL 5,300): Everything in Fast plus competitor analysis, named gap with specific cause, three custom actions and 60-day re-execution cycle.
 - **Pocket INSPIRA** (BRL 3,900): Rapid diagnostic in a 1.5h online session. Integrated reading with prioritized next steps.
-- **AI Immersion** (BRL 7,100): Hands-on working session with the client's real use cases. Three sessions totaling 5.5h. Not a course: actual work. Led by Celso Gama.
+- **AI Immersion** (BRL 7,100): Hands-on working session with the client's real use cases. Three sessions totaling 5.5h. Not a course: actual work. Led by Celso Rielli.
 - **Workshops** (from BRL 12,500): Practical method application with the company's real cases. In-person, average 4h.
 - **C-level as a Service**: Gabriela Aguiar acting as fractional C-level. Scope and investment upon consultation.
 
@@ -280,7 +280,7 @@ TRANSPIRA Jurídico Model B mandatory checklist: NDA before any access to client
 
 **Gabriela Aguiar,** CEO and co-founder. Leads INSPIRA. Background in global innovation ecosystems, executive education, AI, entrepreneurship and the future of work. Professor at FIAP and Instituto Cidades Responsivas. Mentor at FGV Ventures and German Accelerator. Angel Investor Club member. MIT Universal AI Foundational Modules (in progress, 2026). PMP. LEED Green Associate.
 
-**Celso Gama,** COO and co-founder. Leads TRANSPIRA. Background in complex operations, growth, P&L management, business development, operational governance and AI application in processes. MIT Applied AI Certificate Program (in progress, 2026). MBA from Insper. LLB candidate at Mackenzie. 25 years in services, agencies and large-scale projects.
+**Celso Rielli,** COO and co-founder. Leads TRANSPIRA. Background in complex operations, growth, P&L management, business development, operational governance and AI application in processes. MIT Applied AI Certificate Program (in progress, 2026). MBA from Insper. LLB candidate at Mackenzie. 25 years in services, agencies and large-scale projects.
 
 ### Verified results
 
@@ -315,3 +315,9 @@ Definição: Na leitura da Pira Labs, a janela de oportunidade é o período em 
 ### antes-da-crise
 URL: https://piralabs.com.br/glossario/antes-da-crise
 Definição: "Antes" é o conceito central da Pira Labs: o intervalo entre o primeiro sinal de deterioração e o momento em que as opções se reduzem. Agir antes da crise é agir enquanto a escolha ainda pertence à empresa.
+
+---
+
+## Newsletter
+URL: https://piralabs.com.br/newsletter
+Descrição: Inscrição na newsletter da Pira Labs Consulting. Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal.

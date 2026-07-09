@@ -5,7 +5,7 @@ const API_KEY = process.env.EMAILOCTOPUS_API_KEY;
 
 export async function POST(request: Request) {
   try {
-    const { email } = await request.json();
+    const { email, firstName, lastName } = await request.json();
 
     if (!email || typeof email !== "string") {
       return NextResponse.json(
@@ -30,6 +30,10 @@ export async function POST(request: Request) {
           api_key: API_KEY,
           email_address: email,
           status: "PENDING",
+          fields: {
+            FirstName: firstName || "",
+            LastName: lastName || "",
+          },
         }),
       }
     );

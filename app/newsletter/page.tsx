@@ -11,17 +11,17 @@ const breadcrumb = breadcrumbSchema([
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Newsletter · Pira Labs",
+    absolute: "Newsletter · Pira Labs Consulting",
   },
   description:
-    "A Pira de Dentro reúne o melhor do Substack, registros de eventos, insights de clientes e o que ficou relevante no período. Uma vez por mês.",
+    "Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
   alternates: {
     canonical: "https://piralabs.com.br/newsletter",
   },
   openGraph: {
-    title: "Newsletter · Pira Labs",
+    title: "Newsletter · Pira Labs Consulting",
     description:
-      "A Pira de Dentro reúne o melhor do Substack, registros de eventos, insights de clientes e o que ficou relevante no período. Uma vez por mês.",
+      "Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
     url: "https://piralabs.com.br/newsletter",
     images: [{ url: "/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs" }],
   },
@@ -37,9 +37,9 @@ const newsletterPageSchema = {
   "@type": "WebPage",
   "@id": "https://piralabs.com.br/newsletter#webpage",
   url: "https://piralabs.com.br/newsletter",
-  name: "Newsletter · Pira Labs",
+  name: "Newsletter · Pira Labs Consulting",
   description:
-    "A Pira de Dentro reúne o melhor do Substack, registros de eventos, insights de clientes e o que ficou relevante no período. Uma vez por mês.",
+    "Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
   isPartOf: { "@id": "https://piralabs.com.br/#website" },
   inLanguage: "pt-BR",
 };

@@ -47,6 +47,7 @@ const MOBILE_NAV_ITEMS: MobileNavItem[] = [
   })),
   { kind: 'link' as const, label: 'Chama', href: '/chama' },
   { kind: 'link' as const, label: 'Antes, Pira', href: '/antes-pira', emberComma: true },
+  { kind: 'link' as const, label: 'Newsletter', href: '/newsletter' },
 ]
 
 const CTA_HREF = '/contato?origem=header_global'
@@ -276,6 +277,25 @@ export function Header() {
               <span style={{ color: pathname === '/antes-pira' ? '#F5F5F2' : '#b0a596' }}>Antes</span>
               <span style={{ color: '#eb5c2e' }}>,</span>
               <span style={{ color: pathname === '/antes-pira' ? '#F5F5F2' : '#b0a596' }}> Pira</span>
+            </Link>
+            {/* Newsletter — link direto */}
+            <Link
+              href="/newsletter"
+              style={{
+                fontFamily: 'var(--font-atyp-text)',
+                fontWeight: 600,
+                fontSize: 'clamp(11px, 1vw, 14px)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.06em',
+                color: pathname === '/newsletter' ? '#F5F5F2' : '#b0a596',
+                whiteSpace: 'nowrap',
+                textDecoration: 'none',
+                transition: 'color 0.15s ease',
+              }}
+              onMouseEnter={(e) => (e.currentTarget.style.color = '#F5F5F2')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/newsletter' ? '#F5F5F2' : '#b0a596')}
+            >
+              Newsletter
             </Link>
           </nav>
 

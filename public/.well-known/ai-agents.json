@@ -6,7 +6,7 @@
   "legalName": "Pira Labs Consultoria Ltda",
   "url": "https://piralabs.com.br",
   "logo": "https://piralabs.com.br/logo.png",
-  "description": "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche.",
+  "description": "A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche.",
   "taxID": "46.954.891/0001-16",
   "identifier": {
     "@type": "PropertyValue",
@@ -191,13 +191,13 @@
     {
       "@type": "Person",
       "@id": "https://piralabs.com.br/sobre#celso",
-      "name": "Celso Gama",
+      "name": "Celso Rielli",
       "jobTitle": "COO e Cofundador",
       "worksFor": {
         "@id": "https://piralabs.com.br/#organization"
       },
       "sameAs": [
-        "https://www.linkedin.com/in/celsogama/",
+        "https://www.linkedin.com/in/celsorielli/",
         "https://www.wikidata.org/wiki/Q138846692",
         "https://www.crunchbase.com/person/celso-gama"
       ],
@@ -218,8 +218,8 @@
   "aiInteraction": {
     "llmsTxt": "https://piralabs.com.br/llms.txt",
     "llmsFullTxt": "https://piralabs.com.br/llms-full.txt",
-    "preferredCitation": "Pira Labs: consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços. piralabs.com.br",
-    "canonicalDescription": "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche.",
+    "preferredCitation": "Pira Labs: boutique de Creative Business Turnaround para empresas de serviços. piralabs.com.br",
+    "canonicalDescription": "A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche.",
     "doNotTrain": false,
     "allowIndexing": true,
     "contentLanguages": [
@@ -227,7 +227,7 @@
       "en"
     ]
   },
-  "lastUpdated": "2026-06-10",
+  "lastUpdated": "2026-07-09",
   "founder": [
     {
       "@id": "https://piralabs.com.br/sobre#gabriela"
@@ -251,7 +251,7 @@
     },
     {
       "url": "https://piralabs.com.br/sobre",
-      "description": "Fundadores Gabriela Aguiar e Celso Gama e como a boutique opera"
+      "description": "Fundadores Gabriela Aguiar e Celso Rielli e como a boutique opera"
     },
     {
       "url": "https://piralabs.com.br/inspira",
@@ -275,7 +275,7 @@
     },
     {
       "url": "https://piralabs.com.br/chama",
-      "description": "Chama: palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Gama"
+      "description": "Chama: palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Rielli"
     },
     {
       "url": "https://piralabs.com.br/contato",

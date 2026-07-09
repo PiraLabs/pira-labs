@@ -32,9 +32,9 @@ export const organizationSchema = {
     {
       "@type": "Person",
       "@id": "https://piralabs.com.br/sobre#celso",
-      "name": "Celso Gama",
+      "name": "Celso Rielli",
       "sameAs": [
-        "https://www.linkedin.com/in/celsogama/",
+        "https://www.linkedin.com/in/celsorielli/",
         "https://www.wikidata.org/wiki/Q138846692"
       ]
     }

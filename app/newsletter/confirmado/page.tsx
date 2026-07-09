@@ -11,9 +11,9 @@ const breadcrumb = breadcrumbSchema([
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Inscrição confirmada · Pira Labs",
+    absolute: "Inscrição confirmada · Pira Labs Consulting",
   },
-  description: "Sua inscrição na Pira de Dentro está confirmada.",
+  description: "Sua inscrição na newsletter da Pira Labs Consulting está confirmada.",
   alternates: {
     canonical: "https://piralabs.com.br/newsletter/confirmado",
   },
@@ -53,8 +53,8 @@ export default function NewsletterConfirmadoPage() {
             className="font-body"
             style={{ color: "#05262e", fontSize: "18px", lineHeight: "1.6", marginBottom: "1.5rem" }}
           >
-            Inscrição confirmada. A próxima edição da Pira de Dentro chega assim
-            que sair. Enquanto isso, o Substack{" "}
+            Inscrição confirmada. A próxima edição chega assim que sair.
+            Enquanto isso, o Substack{" "}
             <a
               href="https://piralabs.substack.com"
               target="_blank"

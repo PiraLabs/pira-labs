@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 
-const LIST_ID = "17390f8c-74ca-11f1-be16-bd7425785f8a";
-
 export default function NewsletterForm() {
+  const [firstName, setFirstName] = useState("");
+  const [lastName, setLastName] = useState("");
   const [email, setEmail] = useState("");
   const [checked, setChecked] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -21,7 +21,7 @@ export default function NewsletterForm() {
       const res = await fetch("/api/newsletter", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, firstName, lastName }),
       });
 
       const data = await res.json();
@@ -46,27 +46,78 @@ export default function NewsletterForm() {
           style={{ color: "#05262e", fontSize: "18px", lineHeight: "1.6" }}
         >
           Falta um passo. Enviamos um e-mail de confirmação. Clique no link para
-          concluir sua inscrição na Pira de Dentro.
+          concluir sua inscrição.
         </p>
       </div>
     );
   }
 
+  const labelStyle: React.CSSProperties = {
+    display: "block",
+    fontSize: "12px",
+    letterSpacing: "0.14em",
+    color: "#b0a596",
+    marginBottom: "0.5rem",
+  };
+
+  const inputStyle: React.CSSProperties = {
+    width: "100%",
+    backgroundColor: "#F5F5F2",
+    border: "1px solid #05262e",
+    borderRadius: "0",
+    color: "#05262e",
+    fontSize: "16px",
+    padding: "0.75rem 1rem",
+    outline: "none",
+  };
+
   return (
     <div className="max-w-xl">
       <form onSubmit={handleSubmit} noValidate>
+        {/* Campos de nome e sobrenome */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3" style={{ marginBottom: "0.75rem" }}>
+          <div>
+            <label
+              htmlFor="newsletter-firstname"
+              className="font-body font-semibold uppercase"
+              style={labelStyle}
+            >
+              Nome
+            </label>
+            <input
+              id="newsletter-firstname"
+              type="text"
+              value={firstName}
+              onChange={(e) => setFirstName(e.target.value)}
+              placeholder="Seu nome"
+              style={inputStyle}
+            />
+          </div>
+          <div>
+            <label
+              htmlFor="newsletter-lastname"
+              className="font-body font-semibold uppercase"
+              style={labelStyle}
+            >
+              Sobrenome
+            </label>
+            <input
+              id="newsletter-lastname"
+              type="text"
+              value={lastName}
+              onChange={(e) => setLastName(e.target.value)}
+              placeholder="Seu sobrenome"
+              style={inputStyle}
+            />
+          </div>
+        </div>
+
         {/* Campo de email */}
         <div style={{ marginBottom: "0.75rem" }}>
           <label
             htmlFor="newsletter-email"
             className="font-body font-semibold uppercase"
-            style={{
-              display: "block",
-              fontSize: "12px",
-              letterSpacing: "0.14em",
-              color: "#b0a596",
-              marginBottom: "0.5rem",
-            }}
+            style={labelStyle}
           >
             E-mail
           </label>
@@ -77,16 +128,7 @@ export default function NewsletterForm() {
             onChange={(e) => setEmail(e.target.value)}
             placeholder="seu@email.com"
             required
-            style={{
-              width: "100%",
-              backgroundColor: "#F5F5F2",
-              border: "1px solid #05262e",
-              borderRadius: "0",
-              color: "#05262e",
-              fontSize: "16px",
-              padding: "0.75rem 1rem",
-              outline: "none",
-            }}
+            style={inputStyle}
           />
         </div>
 
@@ -124,8 +166,8 @@ export default function NewsletterForm() {
               cursor: "pointer",
             }}
           >
-            Autorizo a Pira Labs a me enviar a newsletter Pira de Dentro uma vez
-            por mês por e-mail, conforme a{" "}
+            Autorizo a Pira Labs Consulting a me enviar a newsletter uma vez por
+            mês por e-mail, conforme a{" "}
             <a
               href="/politica-privacidade"
               style={{ color: "#1A5568", textDecoration: "underline" }}
@@ -159,8 +201,7 @@ export default function NewsletterForm() {
             fontSize: "15px",
             letterSpacing: "0.14em",
             padding: "0.75rem 1.5rem",
-            backgroundColor:
-              checked && email ? "#eb5c2e" : "#b0a596",
+            backgroundColor: checked && email ? "#eb5c2e" : "#b0a596",
             color: "#F5F5F2",
             border: "none",
             borderRadius: "0",
