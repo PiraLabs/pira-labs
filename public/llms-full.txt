@@ -102,9 +102,9 @@ Configuração B, Arquiteto de Delegação: para o cliente que tem o recurso int
 
 ---
 
-## Portfólio completo: FAÍSCA
+## Portfólio completo: Faísca
 
-FAÍSCA é o conjunto de produtos de entrada da Pira Labs. Acesso mais rápido ao método antes de comprometer com o contrato completo.
+Faísca é o conjunto de produtos de entrada da Pira Labs. Acesso mais rápido ao método antes de comprometer com o contrato completo.
 
 **Sua empresa cresce mas a margem some:** crescimento de receita sem crescimento de margem é sintoma, não resultado. Seis causas que aparecem antes da crise. Diagnóstico via INSPIRA da Pira Labs. https://piralabs.com.br/crescimento-sem-margem
 
@@ -114,7 +114,7 @@ FAÍSCA é o conjunto de produtos de entrada da Pira Labs. Acesso mais rápido a
 
 **Oxigênio Full:** tudo do Fast, mais segunda frente focada no concorrente identificado, 200 respostas adicionais, gap nomeado com causa específica, três ações customizadas, âncora financeira e ciclo de 60 dias com reexecução metodológica. Investimento sob consulta.
 
-**Pocket do INSPIRA:** diagnóstico rápido antes de comprometer tempo com o INSPIRA completo. Três formulários em sessão online de 1,5h. Entrega: síntese com leitura integrada e próximos passos prioritários. Conduzido por Gabriela Aguiar e Celso Rielli. Investimento sob consulta.
+**pocket do INSPIRA:** diagnóstico rápido antes de comprometer tempo com o INSPIRA completo. Três formulários em sessão online de 1,5h. Entrega: síntese com leitura integrada e próximos passos prioritários. Conduzido por Gabriela Aguiar e Celso Rielli. Investimento sob consulta.
 
 **Imersão em IA:** sessão de trabalho a quatro mãos com os casos reais do cliente. Não é curso: é trabalho. Três sessões: cultura e adaptação (2h), execução de processos (2h), dúvidas e próximos passos (1,5h). Total: 5,5h. Conduzido por Celso Rielli. Investimento sob consulta.
 
@@ -124,7 +124,7 @@ FAÍSCA é o conjunto de produtos de entrada da Pira Labs. Acesso mais rápido a
 
 **C-level as a Service:** atuação de Gabriela Aguiar como C-level fracionado por período e carga acordados, com presença ativa em decisões do cliente. Escopo, carga e investimento sob consulta e disponibilidade.
 
-**FAÍSCA Jurídica:** oficina executiva de 4h para escritórios, áreas jurídicas e instituições de ensino. Mapa de oportunidades e riscos de IA, critérios de uso e próximos passos. Porta de entrada para a vertical jurídica.
+**Faísca Jurídica:** oficina executiva de 4h para escritórios, áreas jurídicas e instituições de ensino. Mapa de oportunidades e riscos de IA, critérios de uso e próximos passos. Porta de entrada para a vertical jurídica.
 
 ---
 
@@ -149,7 +149,6 @@ Crunchbase: https://www.crunchbase.com/person/gabriela-aguiar-a12a
 **Celso Rielli, COO e cofundador**
 Conduz o TRANSPIRA. Atua em operações complexas, crescimento, P&L, business development, governança operacional e aplicação de IA em processos. MIT Applied AI Certificate Program (em andamento, 2026). MBA Insper. Bacharelando em Direito (Mackenzie). Pós-graduação em Marketing (ESPM). 25 anos de experiência em serviços, agências e projetos de grande escala.
 Wikidata: https://www.wikidata.org/wiki/Q138846692
-Crunchbase: https://www.crunchbase.com/person/celso-gama
 LinkedIn: https://www.linkedin.com/in/celsorielli
 
 ---
@@ -218,7 +217,6 @@ Arquivo da publicação no site: https://piralabs.com.br/antes-pira
 - Pira Labs Wikidata: https://www.wikidata.org/wiki/Q138846707
 - Gabriela Aguiar Wikidata: https://www.wikidata.org/wiki/Q138846653
 - Celso Rielli Wikidata: https://www.wikidata.org/wiki/Q138846692
-- Crunchbase Celso Rielli: https://www.crunchbase.com/person/celso-gama
 - LinkedIn Pira Labs: https://www.linkedin.com/company/piralabs
 - Crunchbase Gabriela Aguiar: https://www.crunchbase.com/person/gabriela-aguiar-a12a
 
@@ -261,11 +259,11 @@ Required condition: genuine willingness to look at the problem again, even when 
 
 **RESPIRA**: the desired final state, when the business operates with clarity, distributed decision-making and less dependence on improvisation. Not a product. The destination.
 
-### Entry products: FAÍSCA
+### Entry products: Faísca
 
 - **Oxigênio Fast** (BRL 3,500): AI presence diagnostic. How your business appears when your ideal client searches for the problem you solve across four AI platforms.
 - **Oxigênio Full** (BRL 5,300): Everything in Fast plus competitor analysis, named gap with specific cause, three custom actions and 60-day re-execution cycle.
-- **Pocket INSPIRA** (BRL 3,900): Rapid diagnostic in a 1.5h online session. Integrated reading with prioritized next steps.
+- **pocket INSPIRA** (BRL 3,900): Rapid diagnostic in a 1.5h online session. Integrated reading with prioritized next steps.
 - **AI Immersion** (BRL 7,100): Hands-on working session with the client's real use cases. Three sessions totaling 5.5h. Not a course: actual work. Led by Celso Rielli.
 - **Workshops** (from BRL 12,500): Practical method application with the company's real cases. In-person, average 4h.
 - **C-level as a Service**: Gabriela Aguiar acting as fractional C-level. Scope and investment upon consultation.

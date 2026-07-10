@@ -152,7 +152,7 @@ app/
 | `HowFirstContact.tsx` | Bloco "como funciona o primeiro contato" |
 | `MobileMenu.tsx` | Menu mobile full-screen (drawer), invocado pelo Header |
 
-Home-specific (`/components/home/`): cada seção usa par duplo de arquivos. `*SectionClient.tsx` é um thin wrapper `'use client'` que usa `dynamic()` com `{ ssr: false }` para desabilitar SSR do componente GSAP. `*Section.tsx` contém o conteúdo real com as animações. Exemplo: `HeroSectionClient.tsx` importa dinamicamente `HeroSection.tsx`. Seções existentes: Hero · System (fundida com Method — `MethodSection.tsx` é legado, não usar) · Signals · CBT · Faisca · Proofs · Founders · Editorial · FAQ · FinalCTA · Manifesto (`ManifestoSection.tsx`). `CountUp.tsx` é componente auxiliar de contador animado.
+Home-specific (`/components/home/`): componentes de seção com animações GSAP, todos com `'use client'`. Seções existentes: Hero · System · Signals · CBT · Faisca · Proofs · Founders · Editorial · FAQ · FinalCTA · Manifesto (`ManifestoSection.tsx`). `CountUp.tsx` é componente auxiliar de contador animado.
 
 `components/Nav.tsx` e `components/Footer.tsx` na raiz de components são legado — os ativos são `components/shared/Header.tsx` e `components/shared/Footer.tsx`.
 
@@ -161,8 +161,7 @@ Home-specific (`/components/home/`): cada seção usa par duplo de arquivos. `*S
 | Situação | Pasta |
 |---|---|
 | Componente reutilizável entre páginas | `components/shared/` |
-| Seção específica da home com GSAP | `components/home/` — criar par `*Section.tsx` + `*SectionClient.tsx` |
-| Link/botão simples sem rastreamento de origem | `components/ui/` |
+| Seção específica da home com GSAP | `components/home/` |
 | Componente one-off de uma única página | dentro da própria pasta da rota (`app/[rota]/`) |
 
 Não criar componente em `components/shared/` para uso exclusivo de uma página. Não criar abstração genérica para padrão que ocorre menos de 3 vezes.
@@ -214,8 +213,6 @@ export const metadata: Metadata = {
 - `.details-clean` — `<details>` sem o triângulo nativo de disclosure
 
 Variáveis CSS (globals.css): `--hairline-on-dark` = White da paleta a 12% · `--hairline-on-light` = Ink a 12% · `--seam-gap` = `clamp(3.5rem, 7vw, 5rem)`. Conformes ao Eixo 6 do design system v2.
-
-**`components/ui/CTAButton.tsx`:** CTAButton alternativo com API diferente do `shared/CTAButton.tsx`. Props: `href`, `label`, `theme: 'light'|'dark'`, `external`. Não usa `origin`. Renderiza texto + seta animada via inline styles. Usar `shared/CTAButton.tsx` para CTAs com rastreamento de origem; usar `ui/CTAButton.tsx` para links simples sem UTM.
 
 ### Schemas SEO (`/lib/schemas/`)
 
@@ -436,9 +433,9 @@ Site:    piralabs.com.br
 
 ## Padrão `'use client'` no projeto
 
-Componentes com GSAP ou estado de browser são sempre `'use client'`. O padrão de par na home (`*SectionClient.tsx` + `*Section.tsx`) existe para manter SSG puro: o `*SectionClient.tsx` usa `dynamic(() => import('./NomeSection'), { ssr: false })` e é o único arquivo com `'use client'`. Nunca adicionar `'use client'` ao arquivo `*Section.tsx` real.
+Componentes com GSAP ou estado de browser são sempre `'use client'`.
 
-Componentes shared que precisam de estado (ex: `CookieBanner.tsx`, `MobileMenu.tsx`, `LangSetter.tsx`) declaram `'use client'` no próprio arquivo — não usam o padrão de par duplo.
+Componentes shared que precisam de estado (ex: `CookieBanner.tsx`, `MobileMenu.tsx`, `LangSetter.tsx`) declaram `'use client'` no próprio arquivo.
 
 ---
 

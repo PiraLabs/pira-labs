@@ -106,13 +106,13 @@
   }
 
   /* BTN-1 — ember bg, branco, uppercase, tracking 0.14em, inline-flex com seta.
-     Contraste #F5F5F2 sobre #EB5C2E: 3.4:1 (WCAG AA large text / UI components). */
+     Contraste #F5F5F2 sobre #EB5C2E: 3.16:1 — passa WCAG AA "large text bold" (≥18,67px + weight ≥700 → limiar 3:1). */
   .btn-primary {
     background-color: var(--color-ember);
     color: var(--color-white);
-    font-family: var(--font-atyp-text), sans-serif;
-    font-weight: 600;
-    font-size: 15px;
+    font-family: var(--font-atyp-display), sans-serif;
+    font-weight: 700;
+    font-size: 19px;
     letter-spacing: 0.14em;
     text-transform: uppercase;
     padding: 0.75rem 1.5rem;

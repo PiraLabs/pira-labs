@@ -61,8 +61,8 @@ export default function NewsletterPage() {
         <PageHeader
           breadcrumbs={breadcrumbs}
           eyebrow="NEWSLETTER"
-          h1="O que acontece na Pira antes de virar conteúdo."
-          subtitle="Uma vez por mês, o que acontece dentro da Pira Labs antes de chegar em qualquer canal."
+          h1="O que acontece na Pira Labs antes de virar conteúdo."
+          subtitle="Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal."
         />
       </div>
 
@@ -72,7 +72,7 @@ export default function NewsletterPage() {
           {/* Coluna esquerda · ancoragem */}
           <div>
             <h2 className="type-h2" style={{ color: "#05262e", marginBottom: "1.5rem" }}>
-              O que a Pira vê <span style={{ color: "#C4421A" }}>antes</span> de publicar.
+              O que a Pira Labs Consulting vê <span style={{ color: "#C4421A" }}>antes</span> de publicar.
             </h2>
             <p
               className="font-body"

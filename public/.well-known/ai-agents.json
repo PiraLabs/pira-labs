@@ -88,7 +88,7 @@
     "TRANSPIRA Jurídico",
     "Faísca Jurídica",
     "Imersão em IA",
-    "Pocket do INSPIRA",
+    "pocket do INSPIRA",
     "antes da crise",
     "boutique por dentro ecossistema por fora",
     "governança de uso de IA no setor jurídico",
@@ -96,7 +96,7 @@
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "FAÍSCA: Produtos de Entrada",
+    "name": "Faísca: Produtos de Entrada",
     "itemListElement": [
       {
         "@type": "Offer",
@@ -124,14 +124,14 @@
       },
       {
         "@type": "Offer",
-        "name": "Pocket do INSPIRA",
+        "name": "pocket do INSPIRA",
         "url": "https://piralabs.com.br/faisca/pocket",
         "price": 3900,
         "priceCurrency": "BRL",
         "itemOffered": {
           "@type": "Service",
-          "name": "Pocket do INSPIRA",
-          "serviceType": "Pocket do INSPIRA"
+          "name": "pocket do INSPIRA",
+          "serviceType": "pocket do INSPIRA"
         }
       },
       {
@@ -198,8 +198,7 @@
       },
       "sameAs": [
         "https://www.linkedin.com/in/celsorielli/",
-        "https://www.wikidata.org/wiki/Q138846692",
-        "https://www.crunchbase.com/person/celso-gama"
+        "https://www.wikidata.org/wiki/Q138846692"
       ],
       "knowsAbout": [
         "execução operacional",
