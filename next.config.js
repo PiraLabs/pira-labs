@@ -65,6 +65,11 @@ const nextConfig = {
       { source: "/imersa", destination: "/faisca/imersao-em-ia", permanent: true },
       { source: "/faisca/imersa-em-ia", destination: "/faisca/imersao-em-ia", permanent: true },
       { source: "/pocket", destination: "/faisca/pocket", permanent: true },
+
+      // EN e ES catch-all — redireciona raiz e subrotas para home PT
+      { source: "/en", destination: "/", permanent: true },
+      { source: "/en/:path*", destination: "/", permanent: true },
+      { source: "/es/:path*", destination: "/", permanent: true },
     ];
   },
   async headers() {
