@@ -1,5 +1,4 @@
 import { CTAButton } from '@/components/shared/CTAButton'
-import { CTAButton as TertiaryLink } from '@/components/ui/CTAButton'
 import { ORIGINS } from '@/lib/constants'
 
 export function HeroSection() {
@@ -89,7 +88,7 @@ export function HeroSection() {
             <CTAButton href="/contato" variant="primary" theme="light" origin={ORIGINS.HOME}>
               RESPIRE
             </CTAButton>
-            <TertiaryLink href="/sobre" label="Conhecer quem opera" theme="light" />
+            <CTAButton variant="tertiary" href="/sobre" theme="light">Conhecer quem opera</CTAButton>
           </div>
         </div>
       </div>

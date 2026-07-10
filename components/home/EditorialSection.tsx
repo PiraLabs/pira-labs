@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { buscarPostsSubstack } from "@/lib/substack-rss"
 
 /* HOME-9 · Antes, Pira · fundo Teal #004757
@@ -143,7 +144,7 @@ export async function EditorialSection() {
               flexWrap: "wrap",
             }}
           >
-            <a
+            <Link
               href="/antes-pira"
               className="ed-btn2"
               style={{
@@ -159,7 +160,7 @@ export async function EditorialSection() {
               }}
             >
               Ler: Antes, Pira
-            </a>
+            </Link>
             <a
               href="https://piralabs.substack.com"
               target="_blank"

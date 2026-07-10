@@ -1,4 +1,4 @@
-import { CTAButton as TertiaryLink } from '@/components/ui/CTAButton'
+import { CTAButton } from '@/components/shared/CTAButton'
 
 /* HOME · Creative Business Turnaround · fundo Ink #05262e
    Server Component puro — sem animação, sem 'use client'. */
@@ -85,7 +85,7 @@ export function CBTSection() {
 
         {/* CTA — BTN-3 terciário */}
         <div style={{ marginTop: "40px" }}>
-          <TertiaryLink href="/creative-business-turnaround" label="Ler a categoria" theme="dark" />
+          <CTAButton variant="tertiary" href="/creative-business-turnaround" theme="dark">Ler a categoria</CTAButton>
         </div>
       </div>
     </section>

@@ -144,7 +144,7 @@ app/
 | `FaiscaGroup1/2/3.tsx` | Grupos de conteúdo da página Faísca |
 | `MediaKit.tsx` | Bloco de kit de mídia |
 | `LogoVideo.tsx` | Exibição de vídeo do logo |
-| `LegalNotice.tsx` | Aviso jurídico (variant: `"short"` \| `"full"`) |
+| `LegalNotice.tsx` | Aviso jurídico (variant: `"short"` \| `"inspira_juridico"` \| `"transpira_juridico"` \| `"faisca_juridica"`) |
 | `SkipLink.tsx` | Link de acessibilidade "pular para conteúdo" |
 | `LangSetter.tsx` | Client component que seta `document.documentElement.lang` |
 | `CookieBanner.tsx` | Banner LGPD/GDPR |
