@@ -15,19 +15,19 @@ interface ProofBlock {
 const proofs: ProofBlock[] = [
   {
     metric: "−64% → +15%",
-    label: "PRÉ-PIRA LABS · PRÉ-IA",
+    label: "Pré-Pira Labs · Pré-IA",
     body: "Conta publicitária de multinacional do setor de bebidas. Revisão de processos e métricas recuperou 79 pontos percentuais de margem em 6 meses, sem aumentar receita.",
     isEmber: true,
   },
   {
     metric: "R$16M → R$163M",
-    label: "PRÉ-PIRA LABS · PRÉ-IA",
+    label: "Pré-Pira Labs · Pré-IA",
     body: "Reestruturação da área de ativação e eventos de uma agência multinacional. Dois anos culminando na coordenação de 622 profissionais e 100+ fornecedores para o patrocínio global de uma grande marca de tecnologia nos Jogos Rio 2016.",
     isEmber: false,
   },
   {
     metric: "400h → 36h",
-    label: "PRÉ-PIRA LABS · PÓS-IA · SUPERVISÃO HUMANA",
+    label: "Pré-Pira Labs · Pós-IA · Supervisão Humana",
     body: "Operação jurídica de alto volume. IA bem aplicada e supervisionada por humanos liberou capacidade estimada pelo cliente em R$160 mil de faturamento adicional por mês, com a mesma equipe.",
     isEmber: false,
   },

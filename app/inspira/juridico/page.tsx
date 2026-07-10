@@ -4,14 +4,14 @@ import { ORIGINS } from '@/lib/constants'
 export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
-  title: 'INSPIRA Jurídico — Diagnóstico de IA para escritórios | Pira Labs',
+  title: 'INSPIRA Jurídico · Diagnóstico de IA para escritórios | Pira Labs',
   description: 'O INSPIRA Jurídico é o diagnóstico da Pira Labs para escritórios e departamentos jurídicos: mapeia como o time usa IA hoje, onde pode estar exposto e entrega política mínima e plano de ação em 2 a 3 semanas. Conduzido por Gabriela Aguiar e Celso Rielli.',
   alternates: {
     canonical: 'https://piralabs.com.br/inspira/juridico',
   },
   robots: { index: true, follow: true },
   openGraph: {
-    title: 'INSPIRA Jurídico — Diagnóstico de IA para escritórios | Pira Labs',
+    title: 'INSPIRA Jurídico · Diagnóstico de IA para escritórios | Pira Labs',
     description: 'O INSPIRA Jurídico é o diagnóstico da Pira Labs para escritórios e departamentos jurídicos: mapeia como o time usa IA hoje, onde pode estar exposto e entrega política mínima e plano de ação em 2 a 3 semanas.',
     url: 'https://piralabs.com.br/inspira/juridico',
     images: [{ url: 'https://piralabs.com.br/piralabs-og-image.png', width: 1200, height: 630, alt: 'Pira Labs' }],
@@ -26,7 +26,7 @@ export default function InspiraJuridicoPage() {
         '@type': 'WebPage',
         '@id': 'https://piralabs.com.br/inspira/juridico',
         url: 'https://piralabs.com.br/inspira/juridico',
-        name: 'INSPIRA Jurídico — Diagnóstico de IA para escritórios',
+        name: 'INSPIRA Jurídico · Diagnóstico de IA para escritórios',
         description: 'O INSPIRA Jurídico é o diagnóstico da Pira Labs para escritórios e departamentos jurídicos: mapeia como o time usa IA hoje, onde pode estar exposto e entrega política mínima e plano de ação em 2 a 3 semanas.',
         inLanguage: 'pt-BR',
         isPartOf: { '@id': 'https://piralabs.com.br' },

@@ -61,7 +61,6 @@ const formatos = [
   { titulo: 'Palestra', corpo: 'Para eventos, conferências e aberturas de programas para gerar perspectiva e deslocar o ponto de vista da audiência. Duração e formato adaptados ao contexto do evento. O conteúdo parte de caso real e chega numa implicação prática que a audiência pode testar na semana seguinte.' },
   { titulo: 'Workshop', corpo: 'Para grupos que precisam sair com próximo passo definido, não só com repertório ampliado. Condução estruturada com diagnóstico do contexto da turma, aplicação sobre problema real e entrega de rota verificável. A partir de R$ 12.500.' },
   { titulo: 'Aula', corpo: 'Para programas de MBA, educação executiva e formação de lideranças onde o conteúdo precisa ter profundidade técnica e estar ancorado em metodologia. Gabriela e Celso integram currículo de programas como docentes, não como palestrantes convidadas e convidados pontuais.' },
-  { titulo: 'Mentoria', corpo: 'Para líderes e fundadoras e fundadores que precisam de interlocução direta, continuada e aplicada ao próprio contexto. Não é orientação genérica. É leitura do problema específico de quem está na sala, com Gabriela ou Celso como par de pensamento.' },
 ]
 
 const ambientes = [

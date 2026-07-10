@@ -17,7 +17,7 @@ const termSchema = {
   "@type": "DefinedTerm",
   "@id": "https://piralabs.com.br/glossario/creative-business-turnaround#term",
   name: "Creative Business Turnaround",
-  description: "Creative Business Turnaround é o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes que a janela se feche — quando ainda têm clientes, caixa e reputação, mas o modelo de trabalho começou a custar caro demais.",
+  description: "Creative Business Turnaround é o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes que a janela se feche: quando ainda têm clientes, caixa e reputação, mas o modelo de trabalho começou a custar caro demais.",
   inDefinedTermSet: {
     "@type": "DefinedTermSet",
     name: "Vocabulário Pira Labs",

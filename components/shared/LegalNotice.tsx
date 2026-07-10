@@ -10,7 +10,7 @@ const notices = {
   transpira_juridico:
     "A Pira Labs não presta consultoria jurídica, não define estratégia de caso e não substitui advogados habilitados pela OAB. O Modelo B do TRANSPIRA Jurídico é descrito como capacidade de produção jurídica sob demanda. Todo material produzido passa pelo advogado habilitado do escritório contratante para revisão e assinatura.",
   faisca_juridica:
-    "A Pira Labs não presta consultoria jurídica, não define estratégia de caso e não substitui advogados habilitados pela OAB. A FAÍSCA Jurídica trata de fluxos de trabalho, governança operacional de IA e capacidade produtiva no setor jurídico.",
+    "A Pira Labs não presta consultoria jurídica, não define estratégia de caso e não substitui advogados habilitados pela OAB. A Faísca Jurídica trata de fluxos de trabalho, governança operacional de IA e capacidade produtiva no setor jurídico.",
 };
 
 export function LegalNotice({ variant = "short" }: LegalNoticeProps) {

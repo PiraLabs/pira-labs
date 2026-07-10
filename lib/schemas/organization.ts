@@ -5,10 +5,11 @@ export const organizationSchema = {
   "@type": ["Organization", "LocalBusiness"],
   "@id": "https://piralabs.com.br/#organization",
   name: "Pira Labs",
+  legalName: "Pira Labs Consultoria Ltda.",
   url: "https://piralabs.com.br",
   email: "inspira@piralabs.com.br",
   description:
-    "A Pira Labs é uma boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam agir antes da crise.",
+    "A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam agir antes da crise.",
   slogan:
     "O trabalho não acabou. O modelo de trabalho das empresas de serviços é que envelheceu.",
   sameAs: [
@@ -61,10 +62,10 @@ export const organizationSchema = {
     {
       "@type": "Person",
       "@id": "https://piralabs.com.br/sobre#celso",
-      name: "Celso Gama",
+      name: "Celso Rielli",
       jobTitle: "COO",
       sameAs: [
-        "https://www.linkedin.com/in/celsogama/",
+        "https://www.linkedin.com/in/celsorielli/",
         "https://www.wikidata.org/wiki/Q138846692",
         "https://www.crunchbase.com/person/celso-gama",
       ],
@@ -106,9 +107,9 @@ export const organizationSchema = {
     "Oxigênio IA Search",
     "INSPIRA Jurídico",
     "TRANSPIRA Jurídico",
-    "FAÍSCA Jurídica",
+    "Faísca Jurídica",
     "Imersão em IA",
-    "Pocket do INSPIRA",
+    "pocket do INSPIRA",
     "governança de uso de IA no setor jurídico",
     "legal ops com supervisão humana",
   ],

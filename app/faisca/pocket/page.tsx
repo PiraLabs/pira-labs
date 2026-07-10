@@ -10,13 +10,13 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://piralabs.com.br/faisca/pocket#service",
-  name: "Pocket do INSPIRA",
+  name: "pocket do INSPIRA",
   description: "Leitura diagnóstica inicial em três dimensões: mercado, financeiro e presença em motores de inteligência artificial. Sessão de 1,5h. Gabriela Aguiar conduz, Celso Rielli opera os agentes de IA em tempo real.",
   provider: { "@id": "https://piralabs.com.br/#organization" },
   serviceType: "Leitura diagnóstica inicial",
   offers: {
     "@type": "Offer",
-    name: "Pocket do INSPIRA",
+    name: "pocket do INSPIRA",
     priceSpecification: {
       "@type": "PriceSpecification",
       price: "3900",
@@ -61,19 +61,19 @@ const faqSchema = {
 const bcSchema = breadcrumbSchema([
   { name: "Home", url: "https://piralabs.com.br/" },
   { name: "Faísca", url: "https://piralabs.com.br/faisca" },
-  { name: "Pocket do INSPIRA", url: "https://piralabs.com.br/faisca/pocket" },
+  { name: "pocket do INSPIRA", url: "https://piralabs.com.br/faisca/pocket" },
 ]);
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Pocket do INSPIRA · Leitura diagnóstica inicial · Pira Labs",
+    absolute: "pocket do INSPIRA · Leitura diagnóstica inicial · Pira Labs",
   },
   description: "Leitura diagnóstica compacta em 1,5h. Gabriela Aguiar conduz. Celso Rielli opera os agentes. R$3.900. Mercado, financeiro e presença em IA em síntese integrada.",
   alternates: {
     canonical: "https://piralabs.com.br/faisca/pocket",
   },
   openGraph: {
-    title: "Pocket do INSPIRA · Pira Labs",
+    title: "pocket do INSPIRA · Pira Labs",
     description: "Leitura diagnóstica inicial em três dimensões: mercado, financeiro e presença em IA. Sessão de 1,5h. R$3.900.",
     url: "https://piralabs.com.br/faisca/pocket",
     images: [{ url: "/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs" }],
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
 const breadcrumbs = [
   { label: "Home", href: "/" },
   { label: "Faísca", href: "/faisca" },
-  { label: "Pocket do INSPIRA" },
+  { label: "pocket do INSPIRA" },
 ];
 
 const EYEBROW = {

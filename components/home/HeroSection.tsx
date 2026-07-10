@@ -56,7 +56,7 @@ export function HeroSection() {
               maxWidth: '680px',
             }}
           >
-            A Pira Labs é uma consultoria boutique brasileira de Creative Business
+            A Pira Labs é uma consultoria boutique de Creative Business
             Turnaround para empresas de serviços que precisam transformar sinais
             fracos em decisão, proteger reputação e voltar a crescer com margem,
             antes que a janela se feche.

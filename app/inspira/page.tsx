@@ -4,13 +4,13 @@ import { ClientBenefits } from '@/components/shared/ClientBenefits'
 export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
-  title: 'INSPIRA — Diagnóstico de Creative Business Turnaround | Pira Labs',
+  title: 'INSPIRA · Diagnóstico de Creative Business Turnaround | Pira Labs',
   description: 'O INSPIRA é o diagnóstico de Creative Business Turnaround da Pira Labs: seis camadas lidas em sequência antes de nomear qualquer problema, conduzido por Gabriela Aguiar, sempre terminando com rota executável.',
   alternates: {
     canonical: 'https://piralabs.com.br/inspira',
   },
   openGraph: {
-    title: 'INSPIRA — Diagnóstico de Creative Business Turnaround | Pira Labs',
+    title: 'INSPIRA · Diagnóstico de Creative Business Turnaround | Pira Labs',
     description: 'O INSPIRA é o diagnóstico de Creative Business Turnaround da Pira Labs: seis camadas lidas em sequência antes de nomear qualquer problema, conduzido por Gabriela Aguiar, sempre terminando com rota executável.',
     url: 'https://piralabs.com.br/inspira',
     images: [{ url: 'https://piralabs.com.br/piralabs-og-image.png', width: 1200, height: 630, alt: 'Pira Labs' }],
@@ -25,7 +25,7 @@ export default function InspiraPage() {
         '@type': 'WebPage',
         '@id': 'https://piralabs.com.br/inspira',
         url: 'https://piralabs.com.br/inspira',
-        name: 'INSPIRA — Diagnóstico de Creative Business Turnaround',
+        name: 'INSPIRA · Diagnóstico de Creative Business Turnaround',
         description: 'O INSPIRA é o diagnóstico de Creative Business Turnaround da Pira Labs: seis camadas lidas em sequência antes de nomear qualquer problema, conduzido por Gabriela Aguiar, sempre terminando com rota executável.',
         inLanguage: 'pt-BR',
         isPartOf: { '@id': 'https://piralabs.com.br' },

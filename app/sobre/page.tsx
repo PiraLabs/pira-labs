@@ -88,7 +88,6 @@ const schemas = {
     sameAs: [
       "https://www.linkedin.com/in/celsorielli/",
       "https://www.wikidata.org/wiki/Q138846692",
-      "https://www.crunchbase.com/person/celso-gama",
     ],
     alumniOf: [
       { "@type": "CollegeOrUniversity", name: "Insper" },
@@ -149,12 +148,11 @@ export const metadata: Metadata = {
     "A Pira Labs é uma consultoria boutique de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
   alternates: {
     canonical: "https://piralabs.com.br/sobre",
-    languages: { en: "https://piralabs.com.br/en/about" },
   },
   openGraph: {
     title: "Sobre · Pira Labs · Gabriela Aguiar e Celso Rielli",
     description:
-      "Consultoria boutique brasileira de Creative Business Turnaround. Gabriela e Celso em cada projeto, do diagnóstico à entrega.",
+      "Consultoria boutique de Creative Business Turnaround. Gabriela e Celso em cada projeto, do diagnóstico à entrega.",
     url: "https://piralabs.com.br/sobre",
     images: [{ url: "https://piralabs.com.br/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs" }],
   },
@@ -195,7 +193,7 @@ export default function SobrePage() {
           theme="light"
           breadcrumbs={breadcrumbs}
           h1="Duas lentes. Uma só operação."
-          subtitle="Consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche."
+          subtitle="Consultoria boutique de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche."
         />
       </div>
 

@@ -4,13 +4,13 @@ import { ClientBenefits } from '@/components/shared/ClientBenefits'
 export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
-  title: 'TRANSPIRA — Execução de Creative Business Turnaround | Pira Labs',
+  title: 'TRANSPIRA · Execução de Creative Business Turnaround | Pira Labs',
   description: 'O TRANSPIRA é a metodologia de execução da Pira Labs: entra na operação com o time, instala processo e governança, e encerra quando os primeiros resultados acordados no escopo são verificados, não quando o prazo acaba.',
   alternates: {
     canonical: 'https://piralabs.com.br/transpira',
   },
   openGraph: {
-    title: 'TRANSPIRA — Execução de Creative Business Turnaround | Pira Labs',
+    title: 'TRANSPIRA · Execução de Creative Business Turnaround | Pira Labs',
     description: 'O TRANSPIRA é a metodologia de execução da Pira Labs: entra na operação com o time, instala processo e governança, e encerra quando os primeiros resultados acordados no escopo são verificados, não quando o prazo acaba.',
     url: 'https://piralabs.com.br/transpira',
     images: [{ url: 'https://piralabs.com.br/piralabs-og-image.png', width: 1200, height: 630, alt: 'Pira Labs' }],
@@ -25,7 +25,7 @@ export default function TranspiraPage() {
         '@type': 'WebPage',
         '@id': 'https://piralabs.com.br/transpira',
         url: 'https://piralabs.com.br/transpira',
-        name: 'TRANSPIRA — Execução de Creative Business Turnaround',
+        name: 'TRANSPIRA · Execução de Creative Business Turnaround',
         description: 'O TRANSPIRA é a metodologia de execução da Pira Labs: entra na operação com o time, instala processo e governança, e encerra quando os primeiros resultados acordados no escopo são verificados, não quando o prazo acaba.',
         inLanguage: 'pt-BR',
         isPartOf: { '@id': 'https://piralabs.com.br' },
@@ -655,7 +655,7 @@ export default function TranspiraPage() {
               <a href="/creative-business-turnaround" style={{ color: '#F5F5F2', textDecoration: 'underline' }}>
                 Creative Business Turnaround
               </a>{' '}
-              — vai do problema nomeado ao resultado verificado sem interrupção.
+              : vai do problema nomeado ao resultado verificado sem interrupção.
             </p>
             <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
               O TRANSPIRA pode existir sem o INSPIRA, quando o cliente já tem diagnóstico claro e o que precisa é de execução. Nesse caso, o TRANSPIRA começa pela leitura de contexto antes de construir qualquer coisa.
