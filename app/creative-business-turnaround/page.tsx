@@ -464,7 +464,7 @@ export default function CreativeBusinessTurnaroundPage() {
                 Execução
               </p>
               <p className="font-body mb-6" style={bodyLight}>
-                Acontece dentro da operação do cliente, com o time que vai operar depois. Redesenha a relação entre trabalho, valor, tecnologia e governança. Duas configurações: COO Temporário e Arquiteto de Delegação. Celso Gama conduz. O projeto encerra quando os resultados acordados são verificados, não quando o prazo acaba.
+                Acontece dentro da operação do cliente, com o time que vai operar depois. Redesenha a relação entre trabalho, valor, tecnologia e governança. Duas configurações: COO Temporário e Arquiteto de Delegação. Celso Rielli conduz. O projeto encerra quando os resultados acordados são verificados, não quando o prazo acaba.
               </p>
               <CTAButton variant="secondary" theme="light" href="/transpira">
                 Conhecer TRANSPIRA

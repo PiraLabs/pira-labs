@@ -27,7 +27,7 @@ const pilares: Pilar[] = [
     nome: "TRANSPIRA",
     estado: "Sistema em operação",
     descricao: "Junta as peças, corrige as rotas e organiza a execução. Reorganiza trabalho, margem e cadência até o sistema operar sem depender de quem o lidera.",
-    condutor: "Celso Gama conduz.",
+    condutor: "Celso Rielli conduz.",
     href: "/transpira",
     linkLabel: "Conhecer o TRANSPIRA",
   },

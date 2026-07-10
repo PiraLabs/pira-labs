@@ -48,7 +48,7 @@ const footerColumns = [
       },
       { label: "LinkedIn Pira Labs", href: SOCIAL.PIRA_LINKEDIN, external: true },
       { label: "LinkedIn Gabriela Aguiar", href: SOCIAL.GABRIELA_LINKEDIN, external: true },
-      { label: "LinkedIn Celso Gama", href: SOCIAL.CELSO_LINKEDIN, external: true },
+      { label: "LinkedIn Celso Rielli", href: SOCIAL.CELSO_LINKEDIN, external: true },
     ],
   },
 ];

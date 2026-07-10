@@ -104,9 +104,9 @@ export function MediaKit({
           rel="noopener noreferrer"
           className="font-body inline-flex items-center gap-2"
           style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b0a596", textDecoration: "none" }}
-          aria-label="LinkedIn Celso Gama (abre em nova aba)"
+          aria-label="LinkedIn Celso Rielli (abre em nova aba)"
         >
-          LinkedIn Celso Gama
+          LinkedIn Celso Rielli
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>

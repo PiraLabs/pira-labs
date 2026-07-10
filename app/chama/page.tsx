@@ -6,11 +6,11 @@ import { ORIGINS } from '@/lib/constants'
 
 export const metadata: Metadata = {
   title: 'Chama · Palestras, workshops, aulas e mentorias · Pira Labs',
-  description: 'Gabriela Aguiar e Celso Gama conduzem palestras, workshops, aulas e mentorias sobre IA aplicada, futuro do trabalho e transformação de empresas de serviços, com conteúdo que parte de caso real e termina em próximo passo verificável.',
+  description: 'Gabriela Aguiar e Celso Rielli conduzem palestras, workshops, aulas e mentorias sobre IA aplicada, futuro do trabalho e transformação de empresas de serviços, com conteúdo que parte de caso real e termina em próximo passo verificável.',
   alternates: { canonical: 'https://piralabs.com.br/chama' },
   openGraph: {
     title: 'Chama · Palestras, workshops, aulas e mentorias · Pira Labs',
-    description: 'Conhecimento que parte de caso real e termina em próximo passo verificável. Palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Gama.',
+    description: 'Conhecimento que parte de caso real e termina em próximo passo verificável. Palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Rielli.',
     url: 'https://piralabs.com.br/chama',
     siteName: 'Pira Labs',
     locale: 'pt_BR',
@@ -53,7 +53,7 @@ const temasCompartilhados = [
   { titulo: 'O Futuro do Trabalho', desc: 'Como a relação entre trabalho humano e ferramenta está sendo redesenhada na prática, não no papel. O que isso significa para empresas que ainda operam com o modelo antigo.' },
   { titulo: 'Novas formas de consumo e novos canais de venda', desc: 'Como o comportamento de compra de serviços B2B está mudando do ponto de vista de quem vende. O que muda no processo comercial quando o cliente pesquisa numa plataforma de IA antes de ligar para qualquer fornecedor.' },
   { titulo: 'Inovação para PMEs', desc: 'O que funciona e o que não funciona quando empresas de médio porte tentam aplicar práticas de inovação desenhadas para startups ou grandes corporações.' },
-  { titulo: 'Cultura e Formação de Lideranças', desc: 'Como decisões operacionais constroem ou destroem cultura sem que ninguém perceba até ser tarde. O ponto de vista de quem lê operação por dentro, com Celso Gama ou em conjunto com Gabriela Aguiar.' },
+  { titulo: 'Cultura e Formação de Lideranças', desc: 'Como decisões operacionais constroem ou destroem cultura sem que ninguém perceba até ser tarde. O ponto de vista de quem lê operação por dentro, com Celso Rielli ou em conjunto com Gabriela Aguiar.' },
   { titulo: 'Desafios Geracionais', desc: 'Como equipes com perfis distintos tomam decisões diferentes sobre ferramenta, processo e prioridade. O que isso produz como gargalo quando não é nomeado.' },
 ]
 
@@ -92,7 +92,7 @@ export default function ChamaPage() {
         '@type': 'Service',
         name: 'Chama · Palestras, workshops, aulas e mentorias',
         url: 'https://piralabs.com.br/chama',
-        description: 'Palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Gama sobre IA aplicada, futuro do trabalho, liderança e transformação de empresas de serviços.',
+        description: 'Palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Rielli sobre IA aplicada, futuro do trabalho, liderança e transformação de empresas de serviços.',
         provider: {
           '@type': 'Organization',
           name: 'Pira Labs',
@@ -120,10 +120,10 @@ export default function ChamaPage() {
       },
       {
         '@type': 'Person',
-        name: 'Celso Gama',
+        name: 'Celso Rielli',
         url: 'https://piralabs.com.br/sobre',
         sameAs: [
-          'https://www.linkedin.com/in/celsogama/',
+          'https://www.linkedin.com/in/celsorielli/',
           'https://www.wikidata.org/wiki/Q138846692',
         ],
         jobTitle: 'COO e Co-founder',
@@ -170,7 +170,7 @@ export default function ChamaPage() {
               Conhecimento é a chama que move, não que informa.
             </h1>
             <p className="font-body mb-10" style={{ ...BODY, color: '#05262e', maxWidth: READING }}>
-              Gabriela Aguiar e Celso Gama conduzem palestras, workshops, aulas e mentorias
+              Gabriela Aguiar e Celso Rielli conduzem palestras, workshops, aulas e mentorias
               sobre IA aplicada, futuro do trabalho e transformação de empresas de serviços,
               para eventos, programas de MBA e educação executiva, com conteúdo que parte de
               caso real e termina em próximo passo verificável.
@@ -381,7 +381,7 @@ export default function ChamaPage() {
         <section style={{ backgroundColor: '#004757', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
             <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#e8e0d6' }}>
-              Celso Gama
+              Celso Rielli
             </p>
             <h2 className="font-display mb-12" style={{ ...H2, color: '#F5F5F2' }}>
               Operação e <span style={{ color: '#eb5c2e' }}>IA aplicada</span>.
@@ -398,7 +398,7 @@ export default function ChamaPage() {
                   Como construir e operar agentes de inteligência artificial em contextos de
                   serviços com restrições reais de tempo, orçamento e equipe. Quem participa
                   consegue identificar onde a IA amplia capacidade e onde só adiciona ruído.
-                  Disponível com Celso Gama ou em conjunto com Gabriela Aguiar.
+                  Disponível com Celso Rielli ou em conjunto com Gabriela Aguiar.
                 </p>
               </div>
               <div style={{ borderLeft: '1px solid rgba(245,245,242,0.12)', paddingLeft: '1.25rem' }}>
@@ -410,10 +410,10 @@ export default function ChamaPage() {
                   ensino de Direito podem usar inteligência artificial em fluxos de trabalho
                   reais sem comprometer segurança e responsabilidade profissional. Quem
                   participa consegue mapear onde a IA entra e onde não deve entrar no próprio
-                  contexto. Tema conduzido por Celso Gama.
+                  contexto. Tema conduzido por Celso Rielli.
                 </p>
                 <p className="font-body" style={{ fontSize: '0.8125rem', lineHeight: 1.5, fontWeight: 400, color: '#e8e0d6', marginTop: '0.75rem', fontStyle: 'italic' }}>
-                  Celso Gama é bacharelando em Direito (Mackenzie). Este conteúdo é de natureza
+                  Celso Rielli é bacharelando em Direito (Mackenzie). Este conteúdo é de natureza
                   técnico-operacional, não presta consultoria jurídica, não emite parecer jurídico,
                   não define estratégia de caso e não substitui a atuação de advogadas e advogados
                   regularmente inscritos na OAB.
@@ -421,7 +421,7 @@ export default function ChamaPage() {
               </div>
             </div>
             <p className="font-body" style={{ ...BODY, color: '#e8e0d6', maxWidth: READING, marginTop: '3rem', marginBottom: '2.5rem' }}>
-              Os temas a seguir podem ser apresentados por Celso Gama individualmente ou em
+              Os temas a seguir podem ser apresentados por Celso Rielli individualmente ou em
               conjunto com Gabriela Aguiar, conforme o contexto do evento:
             </p>
             <div

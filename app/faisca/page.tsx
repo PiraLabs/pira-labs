@@ -131,7 +131,7 @@ export default function FaiscaPage() {
             <div style={{ border: "1px solid rgba(232,224,214,0.12)", borderRadius: "0", padding: "32px", display: "flex", flexDirection: "column" }}>
               <div style={{ flex: 1 }}>
                 <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: SAND, marginBottom: "16px" }}>
-                  Celso Gama
+                  Celso Rielli
                 </p>
                 <h3 className="font-display" style={{ fontSize: "clamp(1.125rem, 2vw, 1.5rem)", fontWeight: 600, color: WHITE, marginBottom: "12px", lineHeight: 1.25, letterSpacing: "-0.01em" }}>
                   Imersão em IA
@@ -163,7 +163,7 @@ export default function FaiscaPage() {
             <div style={{ border: "1px solid rgba(232,224,214,0.12)", borderRadius: "0", padding: "32px", display: "flex", flexDirection: "column" }}>
               <div style={{ flex: 1 }}>
                 <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: SAND, marginBottom: "16px" }}>
-                  Celso Gama
+                  Celso Rielli
                 </p>
                 <h3 className="font-display" style={{ fontSize: "clamp(1.125rem, 2vw, 1.5rem)", fontWeight: 600, color: WHITE, marginBottom: "12px", lineHeight: 1.25, letterSpacing: "-0.01em" }}>
                   Oxigênio IA Search
@@ -195,7 +195,7 @@ export default function FaiscaPage() {
             <div style={{ border: "1px solid rgba(232,224,214,0.12)", borderRadius: "0", padding: "32px", display: "flex", flexDirection: "column" }}>
               <div style={{ flex: 1 }}>
                 <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: SAND, marginBottom: "16px" }}>
-                  Gabriela Aguiar + Celso Gama
+                  Gabriela Aguiar + Celso Rielli
                 </p>
                 <h3 className="font-display" style={{ fontSize: "clamp(1.125rem, 2vw, 1.5rem)", fontWeight: 600, color: WHITE, marginBottom: "12px", lineHeight: 1.25, letterSpacing: "-0.01em" }}>
                   pocket do INSPIRA
@@ -284,7 +284,7 @@ export default function FaiscaPage() {
             <div style={{ border: "1px solid rgba(245,245,242,0.12)", borderRadius: "0", padding: "32px", display: "flex", flexDirection: "column" }}>
               <div style={{ flex: 1 }}>
                 <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: SAND, marginBottom: "16px" }}>
-                  Celso Gama
+                  Celso Rielli
                 </p>
                 <h3 className="font-display" style={{ fontSize: "clamp(1.125rem, 2vw, 1.5rem)", fontWeight: 600, color: WHITE, marginBottom: "12px", lineHeight: 1.25, letterSpacing: "-0.01em" }}>
                   Faísca Jurídica

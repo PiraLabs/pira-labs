@@ -146,9 +146,9 @@ export default function ContatoPage() {
                   rel="noopener noreferrer"
                   className="text-sm font-body transition-colors"
                   style={{ color: '#e8e0d6' }}
-                  aria-label="LinkedIn de Celso Gama (abre em nova aba)"
+                  aria-label="LinkedIn de Celso Rielli (abre em nova aba)"
                 >
-                  Celso Gama
+                  Celso Rielli
                   <span className="sr-only"> (abre em nova aba)</span>
                 </a>
               </li>

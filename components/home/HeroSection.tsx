@@ -74,7 +74,7 @@ export function HeroSection() {
               maxWidth: '680px',
             }}
           >
-            Conduzida por Gabriela Aguiar e Celso Gama, do diagnóstico à entrega.
+            Conduzida por Gabriela Aguiar e Celso Rielli, do diagnóstico à entrega.
           </p>
 
           <div

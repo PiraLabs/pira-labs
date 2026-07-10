@@ -191,7 +191,7 @@ export default function EnHomePage() {
                   The execution. It happens inside the client&apos;s operation, with the team
                   that will operate afterwards. Redesigns the relationship between work, value,
                   technology and governance. Pira Labs does not leave when the deadline ends.
-                  It leaves when the agreed results are verified. Celso Gama leads.
+                  It leaves when the agreed results are verified. Celso Rielli leads.
                 </p>
                 <Link
                   href="/transpira"
@@ -362,7 +362,7 @@ export default function EnHomePage() {
         <div className="max-w-2xl">
           <Image
             src="/nos2.png"
-            alt="Gabriela Aguiar and Celso Gama, co-founders of Pira Labs"
+            alt="Gabriela Aguiar and Celso Rielli, co-founders of Pira Labs"
             width={800}
             height={533}
             className="rounded-lg w-full object-cover mb-8"

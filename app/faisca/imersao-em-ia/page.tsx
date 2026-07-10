@@ -11,7 +11,7 @@ const serviceSchema = {
   "@type": "Service",
   "@id": "https://piralabs.com.br/faisca/imersao-em-ia#service",
   name: "Imersão em IA",
-  description: "Sessão de trabalho com IA sobre os processos reais da empresa. Três sessões, 5,5 horas total. Conduzido por Celso Gama.",
+  description: "Sessão de trabalho com IA sobre os processos reais da empresa. Três sessões, 5,5 horas total. Conduzido por Celso Rielli.",
   provider: { "@id": "https://piralabs.com.br/#organization" },
   serviceType: "Sessão prática de IA aplicada à operação",
   offers: {
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Imersão em IA · Sessão prática com IA · Pira Labs",
   },
-  description: "Não é curso. É sessão de trabalho com os casos reais da sua empresa. Celso Gama conduz. R$7.100. Três sessões, 5,5 horas no total.",
+  description: "Não é curso. É sessão de trabalho com os casos reais da sua empresa. Celso Rielli conduz. R$7.100. Três sessões, 5,5 horas no total.",
   alternates: {
     canonical: "https://piralabs.com.br/faisca/imersao-em-ia",
   },
@@ -160,7 +160,7 @@ export default function ImersaEmIaPage() {
             </div>
             <div style={{ borderBottom: "1px solid rgba(5,38,46,0.12)", padding: "14px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <span className="font-body" style={{ fontSize: "0.875rem", fontWeight: 400, color: TEALMID }}>Condução</span>
-              <span className="font-body" style={{ fontSize: "0.875rem", fontWeight: 600, color: INK }}>Celso Gama</span>
+              <span className="font-body" style={{ fontSize: "0.875rem", fontWeight: 600, color: INK }}>Celso Rielli</span>
             </div>
             <div style={{ padding: "14px 20px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <span className="font-body" style={{ fontSize: "0.875rem", fontWeight: 400, color: TEALMID }}>Início</span>
@@ -333,7 +333,7 @@ export default function ImersaEmIaPage() {
             Quem <span style={{ color: EMBERDEEP }}>conduz</span>
           </h2>
           <p className="font-body" style={{ fontSize: "1.125rem", fontWeight: 400, color: INK, lineHeight: 1.6, marginBottom: "16px", maxWidth: "720px" }}>
-            Celso Gama conduz as três sessões. Cursa o Applied AI Certificate Program do MIT em 2026, é bacharelando em Direito pelo Mackenzie e tem MBA pelo Insper.
+            Celso Rielli conduz as três sessões. Cursa o Applied AI Certificate Program do MIT em 2026, é bacharelando em Direito pelo Mackenzie e tem MBA pelo Insper.
           </p>
           <p className="font-body" style={{ fontSize: "1.125rem", fontWeight: 400, color: INK, lineHeight: 1.6, marginBottom: "16px", maxWidth: "720px" }}>
             Não há equipe intermediária. Quem confirma o encaixe é quem executa as sessões.

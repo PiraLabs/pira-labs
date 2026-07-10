@@ -11,7 +11,7 @@ const serviceSchema = {
   "@type": "Service",
   "@id": "https://piralabs.com.br/faisca/pocket#service",
   name: "Pocket do INSPIRA",
-  description: "Leitura diagnóstica inicial em três dimensões: mercado, financeiro e presença em motores de inteligência artificial. Sessão de 1,5h. Gabriela Aguiar conduz, Celso Gama opera os agentes de IA em tempo real.",
+  description: "Leitura diagnóstica inicial em três dimensões: mercado, financeiro e presença em motores de inteligência artificial. Sessão de 1,5h. Gabriela Aguiar conduz, Celso Rielli opera os agentes de IA em tempo real.",
   provider: { "@id": "https://piralabs.com.br/#organization" },
   serviceType: "Leitura diagnóstica inicial",
   offers: {
@@ -28,7 +28,7 @@ const serviceSchema = {
 const faqItems = [
   {
     question: "O que é o pocket do INSPIRA?",
-    answer: "É uma leitura diagnóstica inicial em três dimensões: mercado, financeiro e presença em plataformas de IA. Rodado em uma sessão de 1,5h com Gabriela Aguiar conduzindo e Celso Gama operando os agentes de IA em tempo real. Você sai com uma síntese integrada dessas três dimensões e próximos passos prioritários.",
+    answer: "É uma leitura diagnóstica inicial em três dimensões: mercado, financeiro e presença em plataformas de IA. Rodado em uma sessão de 1,5h com Gabriela Aguiar conduzindo e Celso Rielli operando os agentes de IA em tempo real. Você sai com uma síntese integrada dessas três dimensões e próximos passos prioritários.",
   },
   {
     question: "Qual a diferença entre o pocket e o INSPIRA completo?",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Pocket do INSPIRA · Leitura diagnóstica inicial · Pira Labs",
   },
-  description: "Leitura diagnóstica compacta em 1,5h. Gabriela Aguiar conduz. Celso Gama opera os agentes. R$3.900. Mercado, financeiro e presença em IA em síntese integrada.",
+  description: "Leitura diagnóstica compacta em 1,5h. Gabriela Aguiar conduz. Celso Rielli opera os agentes. R$3.900. Mercado, financeiro e presença em IA em síntese integrada.",
   alternates: {
     canonical: "https://piralabs.com.br/faisca/pocket",
   },
@@ -119,7 +119,7 @@ export default function PocketPage() {
             A pergunta que o pocket responde é uma só: por onde começo?
           </h2>
           <p className="font-body" style={{ fontSize: "15px", fontWeight: 300, color: "#05262e", lineHeight: 1.75, marginBottom: "16px" }}>
-            Uma sessão de 1,5 hora com leitura estruturada de três dimensões do negócio: mercado, financeiro e presença em IA. Gabriela Aguiar conduz. Celso Gama opera os agentes de IA em tempo real. Você sai com uma síntese integrada das três dimensões e os próximos passos prioritários.
+            Uma sessão de 1,5 hora com leitura estruturada de três dimensões do negócio: mercado, financeiro e presença em IA. Gabriela Aguiar conduz. Celso Rielli opera os agentes de IA em tempo real. Você sai com uma síntese integrada das três dimensões e os próximos passos prioritários.
           </p>
           <p className="font-body" style={{ fontSize: "15px", fontWeight: 300, color: "#05262e", lineHeight: 1.75, marginBottom: "16px" }}>
             É diagnóstico inicial com metodologia, entregue na própria sessão, sem semanas de processo.
@@ -145,7 +145,7 @@ export default function PocketPage() {
             </div>
             <div style={{ padding: "14px 24px", borderBottom: "1px solid rgba(5,38,46,0.12)", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <span className="font-body" style={{ fontSize: "13px", fontWeight: 300, color: "#05262e" }}>Opera os agentes de IA</span>
-              <span className="font-body" style={{ fontSize: "13px", fontWeight: 600, color: "#05262e" }}>Celso Gama</span>
+              <span className="font-body" style={{ fontSize: "13px", fontWeight: 600, color: "#05262e" }}>Celso Rielli</span>
             </div>
             <div style={{ padding: "14px 24px", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <span className="font-body" style={{ fontSize: "13px", fontWeight: 300, color: "#05262e" }}>Entrega</span>
@@ -337,7 +337,7 @@ export default function PocketPage() {
 
           <div>
             <p className="font-body" style={{ fontSize: "16px", fontWeight: 600, color: "#05262e", marginBottom: "12px" }}>
-              Celso Gama
+              Celso Rielli
             </p>
             <p className="font-body" style={{ fontSize: "15px", fontWeight: 300, color: "#05262e", lineHeight: 1.75, marginBottom: "16px" }}>
               Opera os agentes de IA em tempo real durante a sessão. Enquanto Gabriela conduz a leitura, Celso roda os formulários, processa as respostas e entrega a síntese ainda dentro da sessão. Applied AI Certificate Program (MIT, em andamento, 2026). Bacharelando em Direito (Mackenzie).
@@ -347,7 +347,7 @@ export default function PocketPage() {
               className="font-body"
               style={{ color: "#05262e", fontSize: "13px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", textDecoration: "none", display: "inline-block" }}
             >
-              Celso Gama &#8594;
+              Celso Rielli &#8594;
             </a>
           </div>
         </div>

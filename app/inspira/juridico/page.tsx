@@ -5,7 +5,7 @@ export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
   title: 'INSPIRA Jurídico — Diagnóstico de IA para escritórios | Pira Labs',
-  description: 'O INSPIRA Jurídico é o diagnóstico da Pira Labs para escritórios e departamentos jurídicos: mapeia como o time usa IA hoje, onde pode estar exposto e entrega política mínima e plano de ação em 2 a 3 semanas. Conduzido por Gabriela Aguiar e Celso Gama.',
+  description: 'O INSPIRA Jurídico é o diagnóstico da Pira Labs para escritórios e departamentos jurídicos: mapeia como o time usa IA hoje, onde pode estar exposto e entrega política mínima e plano de ação em 2 a 3 semanas. Conduzido por Gabriela Aguiar e Celso Rielli.',
   alternates: {
     canonical: 'https://piralabs.com.br/inspira/juridico',
   },
@@ -159,7 +159,7 @@ export default function InspiraJuridicoPage() {
             maxWidth: '600px',
             marginBottom: '40px',
           }}>
-            O INSPIRA Jurídico mapeia como o escritório ou departamento jurídico usa IA hoje, onde pode estar exposto e o que fazer primeiro. Conduzido por Gabriela Aguiar e Celso Gama em 2 a 3 semanas. O NDA é assinado antes de qualquer conversa com a equipe, acesso a documentos, sistemas ou informações sensíveis.
+            O INSPIRA Jurídico mapeia como o escritório ou departamento jurídico usa IA hoje, onde pode estar exposto e o que fazer primeiro. Conduzido por Gabriela Aguiar e Celso Rielli em 2 a 3 semanas. O NDA é assinado antes de qualquer conversa com a equipe, acesso a documentos, sistemas ou informações sensíveis.
           </p>
           <div>
             <a
@@ -506,7 +506,7 @@ export default function InspiraJuridicoPage() {
             maxWidth: '720px',
             marginBottom: '64px',
           }}>
-            Não há equipe júnior entre o dado e a interpretação. Gabriela Aguiar e Celso Gama conduzem o INSPIRA Jurídico do início ao fim.
+            Não há equipe júnior entre o dado e a interpretação. Gabriela Aguiar e Celso Rielli conduzem o INSPIRA Jurídico do início ao fim.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16" style={{ maxWidth: '1000px' }}>
             <div>
@@ -525,7 +525,7 @@ export default function InspiraJuridicoPage() {
             </div>
             <div>
               <h3 className="type-h3" style={{ color: '#F5F5F2', marginBottom: '16px' }}>
-                Celso Gama
+                Celso Rielli
               </h3>
               <p style={{
                 fontFamily: 'AtypText, sans-serif',

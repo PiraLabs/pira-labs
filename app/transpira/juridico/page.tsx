@@ -5,7 +5,7 @@ export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
   title: 'TRANSPIRA Jurídico · Execução operacional de legal ops · Pira Labs',
-  description: 'O TRANSPIRA Jurídico é a frente de execução da Pira Labs para operações jurídicas: implementa legal ops com supervisão humana obrigatória em cada entrega, sem substituir advogado habilitado. Conduzido por Celso Gama.',
+  description: 'O TRANSPIRA Jurídico é a frente de execução da Pira Labs para operações jurídicas: implementa legal ops com supervisão humana obrigatória em cada entrega, sem substituir advogado habilitado. Conduzido por Celso Rielli.',
   alternates: { canonical: 'https://piralabs.com.br/transpira/juridico' },
   openGraph: {
     title: 'TRANSPIRA Jurídico · Execução operacional de legal ops · Pira Labs',
@@ -84,7 +84,7 @@ export default function TranspiraJuridicoPage() {
             name: 'Qual a qualificação de quem executa o trabalho?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'O TRANSPIRA Jurídico é conduzido por Celso Gama, COO e Co-founder da Pira Labs. Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper. Celso conduziu o projeto que resultou em 36 horas mensais de execução sobre um fluxo que o próprio escritório estimava em 400 horas.',
+              text: 'O TRANSPIRA Jurídico é conduzido por Celso Rielli, COO e Co-founder da Pira Labs. Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper. Celso conduziu o projeto que resultou em 36 horas mensais de execução sobre um fluxo que o próprio escritório estimava em 400 horas.',
             },
           },
           {
@@ -256,7 +256,7 @@ export default function TranspiraJuridicoPage() {
               textTransform: 'uppercase',
               color: '#b0a596',
             }}>
-              Celso Gama · COO e Co-founder da Pira Labs
+              Celso Rielli · COO e Co-founder da Pira Labs
             </p>
           </blockquote>
         </div>
@@ -557,7 +557,7 @@ export default function TranspiraJuridicoPage() {
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            Celso Gama entra na operação. Sai quando o resultado acordado é{' '}
+            Celso Rielli entra na operação. Sai quando o resultado acordado é{' '}
             <span style={{ color: '#eb5c2e' }}>verificado</span>.
           </h2>
           <p style={{
@@ -569,11 +569,11 @@ export default function TranspiraJuridicoPage() {
             maxWidth: '720px',
             marginBottom: '64px',
           }}>
-            Não há equipe júnior entre o problema e a execução. Celso Gama conduz o TRANSPIRA Jurídico do início ao fim.
+            Não há equipe júnior entre o problema e a execução. Celso Rielli conduz o TRANSPIRA Jurídico do início ao fim.
           </p>
           <div style={{ maxWidth: '720px' }}>
             <h3 className="type-h3" style={{ color: '#F5F5F2', marginBottom: '16px' }}>
-              Celso Gama
+              Celso Rielli
             </h3>
             <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#e8e0d6', marginBottom: '24px' }}>
               COO e Co-founder da Pira Labs. <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper.</strong> Conduziu o projeto que resultou na evidência <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>400h&#8594;36h</strong> referenciada nesta página.
@@ -625,7 +625,7 @@ export default function TranspiraJuridicoPage() {
               },
               {
                 q: 'Qual a qualificação de quem executa o trabalho?',
-                a: <>O TRANSPIRA Jurídico é conduzido por <strong style={{ fontWeight: 600 }}>Celso Gama, COO e Co-founder da Pira Labs.</strong> Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper. Celso conduziu o projeto que resultou em <strong style={{ fontWeight: 600 }}>36 horas mensais de execução</strong> sobre um fluxo que o próprio escritório estimava em 400 horas.</>,
+                a: <>O TRANSPIRA Jurídico é conduzido por <strong style={{ fontWeight: 600 }}>Celso Rielli, COO e Co-founder da Pira Labs.</strong> Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper. Celso conduziu o projeto que resultou em <strong style={{ fontWeight: 600 }}>36 horas mensais de execução</strong> sobre um fluxo que o próprio escritório estimava em 400 horas.</>,
               },
               {
                 q: 'Como começa um projeto?',

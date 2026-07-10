@@ -21,7 +21,7 @@ const serviceSchema = {
   "@type": "Service",
   "@id": "https://piralabs.com.br/faisca/juridica#service",
   name: "Faísca Jurídica",
-  description: "Palestra e workshop executivo sobre governança operacional de IA para escritórios de advocacia, áreas jurídicas e instituições de ensino jurídico. Conduzido por Celso Gama.",
+  description: "Palestra e workshop executivo sobre governança operacional de IA para escritórios de advocacia, áreas jurídicas e instituições de ensino jurídico. Conduzido por Celso Rielli.",
   provider: { "@id": "https://piralabs.com.br/#organization" },
   serviceType: "Educação executiva em IA para o setor jurídico",
   areaServed: "BR",
@@ -191,7 +191,7 @@ export default function FaiscaJuridicaPage() {
           </h2>
           <div style={{ maxWidth: "720px" }}>
             <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
-              A Faísca Jurídica é uma palestra ou workshop executivo conduzido por Celso Gama sobre governança operacional de IA para escritórios de advocacia, áreas jurídicas e instituições de ensino jurídico.
+              A Faísca Jurídica é uma palestra ou workshop executivo conduzido por Celso Rielli sobre governança operacional de IA para escritórios de advocacia, áreas jurídicas e instituições de ensino jurídico.
             </p>
             <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
               Não começa pela ferramenta. Começa pelo fluxo. Onde a IA pode ajudar na rotina jurídica, onde não deve entrar sem revisão, e o que cada profissional do time precisa saber antes de usar qualquer modelo.
@@ -426,7 +426,7 @@ export default function FaiscaJuridicaPage() {
           <div style={{ maxWidth: "720px" }}>
             <div style={{ borderBottom: "1px solid rgba(245,245,242,0.12)", paddingBottom: "32px", marginBottom: "32px" }}>
               <p style={{ color: "#F5F5F2", fontSize: "16px", fontWeight: 600, marginBottom: "12px" }}>
-                Celso Gama
+                Celso Rielli
               </p>
               <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
                 Conduz o conteúdo técnico-operacional sobre uso de IA em fluxos jurídicos. Bacharelando em Direito (Mackenzie) e cursando o Applied AI Certificate Program do MIT em 2026. O que essa combinação entrega na prática: a leitura de onde a IA interfere em fluxos jurídicos não vem de quem conhece só tecnologia, nem de quem conhece só Direito. Vem de quem lê os dois ao mesmo tempo e consegue nomear o risco no vocabulário de quem precisa tomar a decisão.
@@ -443,7 +443,7 @@ export default function FaiscaJuridicaPage() {
                   display: "inline-block",
                 }}
               >
-                Celso Gama &#8594;
+                Celso Rielli &#8594;
               </a>
             </div>
             <div>

@@ -519,7 +519,7 @@ export default function OxigenioIASearchPage() {
               {
                 num: '04',
                 titulo: 'Sessão de leitura conjunta',
-                corpo: 'Encontro online com Gabriela Aguiar e Celso Gama para apresentar o diagnóstico. Fast: 45 minutos. Full: 60 minutos. Você pode incluir até dois convidados da sua equipe.',
+                corpo: 'Encontro online com Gabriela Aguiar e Celso Rielli para apresentar o diagnóstico. Fast: 45 minutos. Full: 60 minutos. Você pode incluir até dois convidados da sua equipe.',
               },
             ].map(({ num, titulo, corpo }) => (
               <div
@@ -586,7 +586,7 @@ export default function OxigenioIASearchPage() {
             style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
           >
             <strong style={{ fontWeight: 600 }}>Não há equipe intermediária.</strong>{' '}
-            Gabriela Aguiar e Celso Gama conduzem a execução do diagnóstico e
+            Gabriela Aguiar e Celso Rielli conduzem a execução do diagnóstico e
             apresentam os resultados na sessão. Com quem você fala na confirmação é
             quem aparece na sessão.
           </p>
@@ -632,7 +632,7 @@ export default function OxigenioIASearchPage() {
                 className="font-display font-normal mb-1"
                 style={{ color: '#F5F5F2', fontSize: '1.375rem' }}
               >
-                Celso Gama
+                Celso Rielli
               </p>
               <p
                 className="font-body font-semibold uppercase tracking-wider mb-4"

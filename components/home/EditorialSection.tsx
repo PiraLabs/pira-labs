@@ -65,7 +65,7 @@ export async function EditorialSection() {
               margin: "0 0 clamp(2.5rem, 5vw, 4rem) 0",
             }}
           >
-            Gabriela Aguiar e Celso Gama escrevem sobre o intervalo em que mudar ainda é uma escolha, e o que fazer com ele.
+            Gabriela Aguiar e Celso Rielli escrevem sobre o intervalo em que mudar ainda é uma escolha, e o que fazer com ele.
           </p>
 
           {/* Posts ou fallback */}

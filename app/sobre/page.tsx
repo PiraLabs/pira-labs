@@ -81,12 +81,12 @@ const schemas = {
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": "https://piralabs.com.br/sobre#celso",
-    name: "Celso Gama",
+    name: "Celso Rielli",
     jobTitle: "COO and Co-founder",
     worksFor: { "@id": "https://piralabs.com.br/#organization" },
     description: "COO e cofundador da Pira Labs, conduz o TRANSPIRA, o braço de execução que entra na operação do cliente e sai quando os resultados acordados são verificados. Mais de 25 anos em operações complexas. Diretor de Ativação de Marcas e Eventos na Cheil entre 2014 e 2017, liderou a operação brasileira da Samsung nos Jogos Olímpicos Rio 2016 em parceria com o time da Coreia, com 622 profissionais e mais de 100 fornecedores, e escalou a receita da unidade de R$ 16 milhões para R$ 163 milhões em 24 meses. Bacharelando em Direito (Mackenzie).",
     sameAs: [
-      "https://www.linkedin.com/in/celsogama/",
+      "https://www.linkedin.com/in/celsorielli/",
       "https://www.wikidata.org/wiki/Q138846692",
       "https://www.crunchbase.com/person/celso-gama",
     ],
@@ -143,16 +143,16 @@ const schemas = {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Sobre · Pira Labs · Gabriela Aguiar e Celso Gama",
+    absolute: "Sobre · Pira Labs · Gabriela Aguiar e Celso Rielli",
   },
   description:
-    "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Gama, os fundadores.",
+    "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
   alternates: {
     canonical: "https://piralabs.com.br/sobre",
     languages: { en: "https://piralabs.com.br/en/about" },
   },
   openGraph: {
-    title: "Sobre · Pira Labs · Gabriela Aguiar e Celso Gama",
+    title: "Sobre · Pira Labs · Gabriela Aguiar e Celso Rielli",
     description:
       "Consultoria boutique brasileira de Creative Business Turnaround. Gabriela e Celso em cada projeto, do diagnóstico à entrega.",
     url: "https://piralabs.com.br/sobre",
@@ -170,9 +170,9 @@ const aboutPageSchema = {
   "@type": "AboutPage",
   "@id": "https://piralabs.com.br/sobre#webpage",
   url: "https://piralabs.com.br/sobre",
-  name: "Sobre · Pira Labs · Gabriela Aguiar e Celso Gama",
+  name: "Sobre · Pira Labs · Gabriela Aguiar e Celso Rielli",
   description:
-    "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Gama, os fundadores.",
+    "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
   isPartOf: { "@id": "https://piralabs.com.br/#website" },
   about: [
     { "@id": "https://piralabs.com.br/sobre#gabriela" },
@@ -303,7 +303,7 @@ export default function SobrePage() {
         </div>
       </section>
 
-      {/* SOBRE-4 · Celso Gama (Ink) */}
+      {/* SOBRE-4 · Celso Rielli (Ink) */}
       <section className="bg-ink w-full" aria-labelledby="sobre-celso">
         <div className="container-site section-padding">
           <div className="flex flex-col md:flex-row-reverse gap-10 md:gap-16 items-start">
@@ -313,7 +313,7 @@ export default function SobrePage() {
               <div className="w-full overflow-hidden" style={{ aspectRatio: "4/5", borderRadius: "0" }}>
                 <Image
                   src="/celso-gama.png"
-                  alt="Celso Gama, COO e cofundador da Pira Labs"
+                  alt="Celso Rielli, COO e cofundador da Pira Labs"
                   width={640}
                   height={800}
                   className="w-full h-full object-cover"
@@ -327,7 +327,7 @@ export default function SobrePage() {
 
               {/* NOME */}
               <h2 id="sobre-celso" className="font-display mb-3" style={{ fontWeight: 600, fontSize: "clamp(38px, 6.5vw, 72px)", lineHeight: 1.05, color: "#F5F5F2", letterSpacing: "-0.025em" }}>
-                Celso Gama
+                Celso Rielli
               </h2>
 
               {/* PAPEL */}
@@ -370,7 +370,7 @@ export default function SobrePage() {
               </details>
 
               {/* LINKEDIN */}
-              <a href="https://www.linkedin.com/in/celsogama/" target="_blank" rel="noopener noreferrer" className="font-body inline-flex items-center gap-2 mt-6 mb-4" style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#e8e0d6", textDecoration: "none" }} aria-label="LinkedIn de Celso Gama">
+              <a href="https://www.linkedin.com/in/celsorielli/" target="_blank" rel="noopener noreferrer" className="font-body inline-flex items-center gap-2 mt-6 mb-4" style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#e8e0d6", textDecoration: "none" }} aria-label="LinkedIn de Celso Rielli">
                 LinkedIn
                 <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <path d="M1 11L11 1M11 1H4M11 1V8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -402,7 +402,7 @@ export default function SobrePage() {
           <div className="max-w-3xl mb-10 overflow-hidden" style={{ aspectRatio: "16/9", borderRadius: "0" }}>
             <Image
               src="/nos2.png"
-              alt="Gabriela Aguiar e Celso Gama, cofundadores da Pira Labs"
+              alt="Gabriela Aguiar e Celso Rielli, cofundadores da Pira Labs"
               width={1600}
               height={900}
               className="w-full h-full object-cover"

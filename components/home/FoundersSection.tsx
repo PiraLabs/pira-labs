@@ -126,7 +126,7 @@ export function FoundersSection() {
             className="font-display"
             style={{ fontWeight: 600, fontSize: "clamp(23px, 2.9vw, 32px)", color: INK, marginBottom: "16px", letterSpacing: "-0.01em", lineHeight: 1.2 }}
           >
-            Celso Gama
+            Celso Rielli
           </h3>
           <p
             className="font-body"
