@@ -68,7 +68,7 @@ export default function PoliticaPrivacidadePage() {
           <div>
             <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>1. Quem somos</h2>
             <p className="mb-4">
-              A Pira Labs é uma consultoria brasileira especializada em Creative Business Turnaround
+              A Pira Labs é uma consultoria especializada em Creative Business Turnaround
               para empresas de serviços. Operamos em conformidade com a Lei Geral de Proteção de
               Dados Pessoais (Lei nº 13.709/2018, LGPD).
             </p>

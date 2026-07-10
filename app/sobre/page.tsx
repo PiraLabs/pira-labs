@@ -146,7 +146,7 @@ export const metadata: Metadata = {
     absolute: "Sobre · Pira Labs · Gabriela Aguiar e Celso Rielli",
   },
   description:
-    "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
+    "A Pira Labs é uma consultoria boutique de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
   alternates: {
     canonical: "https://piralabs.com.br/sobre",
     languages: { en: "https://piralabs.com.br/en/about" },
@@ -172,7 +172,7 @@ const aboutPageSchema = {
   url: "https://piralabs.com.br/sobre",
   name: "Sobre · Pira Labs · Gabriela Aguiar e Celso Rielli",
   description:
-    "A Pira Labs é uma consultoria boutique brasileira de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
+    "A Pira Labs é uma consultoria boutique de Creative Business Turnaround para empresas de serviços que precisam transformar sinais fracos em decisão, proteger reputação e voltar a crescer com margem, antes que a janela se feche. Conheça Gabriela Aguiar e Celso Rielli, os fundadores.",
   isPartOf: { "@id": "https://piralabs.com.br/#website" },
   about: [
     { "@id": "https://piralabs.com.br/sobre#gabriela" },

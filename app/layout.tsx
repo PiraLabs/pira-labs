@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     template: "%s · Pira Labs",
   },
   description:
-    "A Pira Labs é uma boutique brasileira de Creative Business Turnaround. Atuamos antes da crise, quando ainda dá para mudar com tranquilidade.",
+    "A Pira Labs é uma boutique de Creative Business Turnaround. Atuamos antes da crise, quando ainda dá para mudar com tranquilidade.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "32x32" },

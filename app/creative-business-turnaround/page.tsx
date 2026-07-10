@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Creative Business Turnaround: o que é e quando faz sentido contratar",
   },
   description:
-    "Creative Business Turnaround é o processo de diagnóstico e redesenho para empresas de serviços que precisam agir antes que a janela de oportunidade se feche. Operado pela Pira Labs no Brasil.",
+    "Creative Business Turnaround é o processo de diagnóstico e redesenho para empresas de serviços que precisam agir antes que a janela de oportunidade se feche. Operado pela Pira Labs.",
   alternates: {
     canonical: "https://piralabs.com.br/creative-business-turnaround",
     languages: {
@@ -60,7 +60,7 @@ const faqItems = [
   {
     question: "O que é Creative Business Turnaround?",
     answer:
-      "Creative Business Turnaround é o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes que a janela de oportunidade se feche: quando clientes, caixa e reputação ainda existem, mas o modelo de trabalho começou a comprometer margem, valor percebido e capacidade de decisão. A Pira Labs nomeou, define e opera o Creative Business Turnaround no Brasil.",
+      "Creative Business Turnaround é o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes que a janela de oportunidade se feche: quando clientes, caixa e reputação ainda existem, mas o modelo de trabalho começou a comprometer margem, valor percebido e capacidade de decisão. A Pira Labs nomeou, define e opera o Creative Business Turnaround.",
   },
   {
     question: "Qual a diferença entre Creative Business Turnaround e consultoria estratégica?",
@@ -275,7 +275,7 @@ export default function CreativeBusinessTurnaroundPage() {
             </div>
 
             <p className="font-body mt-10" style={{ fontSize: "1.125rem", fontWeight: 500, lineHeight: 1.6, color: "#05262e" }}>
-              A Pira Labs nomeou, define e opera o Creative Business Turnaround no Brasil.
+              A Pira Labs nomeou, define e opera o Creative Business Turnaround.
             </p>
           </div>
         </div>
@@ -507,9 +507,9 @@ export default function CreativeBusinessTurnaroundPage() {
       <section className="bg-ink py-20 md:py-28">
         <div className="container-site">
           <span className="font-body" style={eyebrow()}>Quem opera</span>
-          <h2 className="font-display" style={h2Dark}>Quem opera essa categoria no Brasil</h2>
+          <h2 className="font-display" style={h2Dark}>Quem nomeou e opera essa categoria</h2>
           <p className="font-body mb-12 max-w-2xl" style={bodyDark}>
-            A Pira Labs é a empresa que nomeou, define e opera o Creative Business Turnaround no Brasil. Cada projeto tem os dois fundadores do diagnóstico à entrega. <span style={{ color: "#eb5c2e" }}>Boutique</span> por escolha, não por limitação.
+            A Pira Labs é a empresa que nomeou, define e opera o Creative Business Turnaround. Cada projeto tem os dois fundadores do diagnóstico à entrega. <span style={{ color: "#eb5c2e" }}>Boutique</span> por escolha, não por limitação.
           </p>
 
           <div className="max-w-3xl mb-4">
