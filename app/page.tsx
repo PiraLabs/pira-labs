@@ -18,6 +18,8 @@ import { faqHome } from "@/lib/faq-home";
 import { ManifestoSection } from "@/components/home/ManifestoSection";
 import Link from "next/link";
 
+export const dynamic = 'force-static'
+
 export const metadata: Metadata = {
   title: { absolute: "Creative Business Turnaround · Pira Labs" },
   description:

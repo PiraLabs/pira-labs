@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { buscarPostsSubstack } from '@/lib/substack-rss'
 
+export const dynamic = 'force-static'
+
 export const metadata: Metadata = {
   title: 'Antes, Pira · Publicação editorial da Pira Labs',
   description: 'Antes, Pira é a publicação editorial da Pira Labs no Substack. Teses sobre Creative Business Turnaround, modelo de trabalho em empresas de serviços, IA aplicada à operação e o que aprendemos operando, incluindo o que não funcionou.',

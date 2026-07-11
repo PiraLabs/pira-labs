@@ -6,6 +6,8 @@ import FilloutEmbed from "@/components/shared/FilloutEmbed";
 import { SOCIAL } from "@/lib/constants";
 import { breadcrumbSchema } from "@/lib/schemas/breadcrumb";
 
+export const dynamic = 'force-static'
+
 const breadcrumb = breadcrumbSchema([
   { name: "Home", url: "https://piralabs.com.br/" },
   { name: "Contato", url: "https://piralabs.com.br/contato" },

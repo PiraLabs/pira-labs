@@ -4,6 +4,8 @@ import { PageHeader } from "@/components/shared/PageHeader";
 import { breadcrumbSchema } from "@/lib/schemas/breadcrumb";
 import NewsletterForm from "@/components/shared/NewsletterForm";
 
+export const dynamic = 'force-static'
+
 const breadcrumb = breadcrumbSchema([
   { name: "Home", url: "https://piralabs.com.br/" },
   { name: "Newsletter", url: "https://piralabs.com.br/newsletter" },

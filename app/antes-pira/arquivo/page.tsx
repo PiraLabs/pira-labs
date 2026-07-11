@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { buscarPostsSubstack } from '@/lib/substack-rss'
 
+export const dynamic = 'force-static'
+
 export const metadata: Metadata = {
   title: 'Arquivo · Antes, Pira · Pira Labs',
   description: 'Todas as edições da publicação editorial Antes, Pira da Pira Labs.',

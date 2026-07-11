@@ -3,6 +3,8 @@ import { Section } from "@/components/shared/Section";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { breadcrumbSchema } from "@/lib/schemas/breadcrumb";
 
+export const dynamic = 'force-static'
+
 const breadcrumb = breadcrumbSchema([
   { name: "Home", url: "https://piralabs.com.br/" },
   { name: "Newsletter", url: "https://piralabs.com.br/newsletter" },
