@@ -15,8 +15,32 @@ const PAD_BREAD = '12px clamp(1.5rem, 4vw, 5rem)'
 export default async function AntesPiraArquivoPage() {
   const posts = await buscarPostsSubstack(50)
 
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': 'https://piralabs.com.br/antes-pira/arquivo',
+        url: 'https://piralabs.com.br/antes-pira/arquivo',
+        name: 'Arquivo · Antes, Pira · Pira Labs',
+        description: 'Todas as edições da publicação editorial Antes, Pira da Pira Labs.',
+        inLanguage: 'pt-BR',
+        isPartOf: { '@id': 'https://piralabs.com.br' },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://piralabs.com.br' },
+          { '@type': 'ListItem', position: 2, name: 'Antes, Pira', item: 'https://piralabs.com.br/antes-pira' },
+          { '@type': 'ListItem', position: 3, name: 'Arquivo', item: 'https://piralabs.com.br/antes-pira/arquivo' },
+        ],
+      },
+    ],
+  }
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* BREADCRUMB */}
       <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6', padding: PAD_BREAD }}>
         <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#05262e' }}>
