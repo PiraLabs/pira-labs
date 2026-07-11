@@ -14,11 +14,11 @@ import "./globals.css";
 
 const atypDisplay = localFont({
   src: [
+    { path: "../public/fonts/AtypDisplay-Bold.woff2",     weight: "700", style: "normal" },
     { path: "../public/fonts/AtypDisplay-Light.woff2",    weight: "300", style: "normal" },
     { path: "../public/fonts/AtypDisplay-Regular.woff2",  weight: "400", style: "normal" },
     { path: "../public/fonts/AtypDisplay-Medium.woff2",   weight: "500", style: "normal" },
     { path: "../public/fonts/AtypDisplay-Semibold.woff2", weight: "600", style: "normal" },
-    { path: "../public/fonts/AtypDisplay-Bold.woff2",     weight: "700", style: "normal" },
   ],
   variable: "--font-atyp-display",
   display: "swap",

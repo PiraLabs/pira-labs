@@ -40,6 +40,8 @@ export function ClientBenefits() {
             <img
               src="/notion-logo-white.png"
               alt="Notion"
+              width={120}
+              height={40}
               style={{ height: '64px', width: 'auto', borderRadius: '0', marginTop: '48px', marginLeft: 'auto', marginRight: 'auto', display: 'block' }}
             />
           </div>
