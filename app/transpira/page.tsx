@@ -113,7 +113,7 @@ export default function TranspiraPage() {
       />
 
       {/* BREADCRUMB */}
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6', padding: '12px 0' }}>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: '12px 0' }}>
         <div className="container-site">
           <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
             <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Home</a></li>
@@ -124,7 +124,7 @@ export default function TranspiraPage() {
       </nav>
 
       {/* S1 — HERO | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -140,7 +140,7 @@ export default function TranspiraPage() {
           <h1 className="type-display" style={{
             fontWeight: 600,
             lineHeight: 1.1,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '32px',
             maxWidth: '800px',
           }}>
@@ -152,7 +152,7 @@ export default function TranspiraPage() {
             fontWeight: 300,
             fontSize: '1.125rem',
             lineHeight: 1.6,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '600px',
             marginBottom: '40px',
           }}>
@@ -170,8 +170,8 @@ export default function TranspiraPage() {
                 fontSize: '15px',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                backgroundColor: '#eb5c2e',
+                color: 'var(--color-white)',
+                backgroundColor: 'var(--color-ember)',
                 padding: '0.75rem 1.5rem',
                 borderRadius: 0,
                 textDecoration: 'none',
@@ -183,7 +183,7 @@ export default function TranspiraPage() {
               fontFamily: 'AtypText, sans-serif',
               fontWeight: 300,
               fontSize: '0.75rem',
-              color: '#05262e',
+              color: 'var(--color-ink)',
               marginTop: '12px',
             }}>
               Investimento sob consulta. Capacidade limitada a dois projetos simultâneos.
@@ -193,7 +193,7 @@ export default function TranspiraPage() {
       </section>
 
       {/* S2 — O QUE É O TRANSPIRA | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -201,7 +201,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O método
@@ -209,35 +209,35 @@ export default function TranspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
           }}>
-            Execução de <span style={{ color: '#eb5c2e' }}>dentro</span>, não recomendação de fora.
+            Execução de <span style={{ color: 'var(--color-ember)' }}>dentro</span>, não recomendação de fora.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O TRANSPIRA pressupõe que o problema já foi nomeado. Não chega para diagnosticar. Chega para executar o que o diagnóstico indicou, dentro da operação, com o time que vai continuar operando quando a Pira Labs sair.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               A diferença entre consultoria que recomenda e execução que transforma está em quem carrega o trabalho. No TRANSPIRA, a Pira não entrega plano para o cliente executar. Entra junto, redesenha o que precisa ser redesenhado e transfere a capacidade para o time antes de sair. <strong style={{ fontWeight: 600 }}>Com o TRANSPIRA, a operação deixa de depender de heróis. Entra processo que funciona com clareza.</strong>
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               <strong style={{ fontWeight: 600 }}>Tecnologia entra depois de entender o problema, nunca antes.</strong> O relatório &#8220;The GenAI Divide: State of AI in Business 2025&#8221;, do MIT Media Lab, iniciativa NANDA, publicado em julho de 2025, identificou que 95% dos pilotos de IA generativa estagnam na fase piloto, sem impacto mensurável no resultado financeiro. IA e automação amplificam o que já existe. Se o que existe é ruído, a tecnologia escala o ruído. O TRANSPIRA instala o método antes de indicar a ferramenta. Quando indica tecnologia, é porque há problema real que ela resolve. Quando indica parceiro, declara qualquer incentivo envolvido.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               <strong style={{ fontWeight: 600 }}>O TRANSPIRA não encerra pelo calendário. Encerra quando os primeiros resultados acordados no escopo são verificados.</strong> Esse critério é definido antes de começar, não depois. É o que diferencia execução real de projeto com data de entrega.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Celso Rielli conduz o TRANSPIRA com formação em andamento no Applied AI Certificate Program (MIT), MBA pelo Insper e 25 anos operando dentro de contextos complexos de serviços. Em projetos anteriores à Pira Labs, atuou em operações que produziram resultados verificáveis: margem operacional de -64% para +15% em seis meses em uma operação da multinacional do setor de bebidas, e escala de receita de R$16M para R$163M em 24 meses em uma operação de comunicação.
             </p>
-            <blockquote style={{ borderLeft: '2px solid #eb5c2e', paddingLeft: '32px', marginTop: '48px' }}>
+            <blockquote style={{ borderLeft: '2px solid var(--color-ember)', paddingLeft: '32px', marginTop: '48px' }}>
               <p className="type-h2" style={{
                 fontFamily: 'AtypDisplay, sans-serif',
                 fontWeight: 300,
                 fontStyle: 'italic',
                 lineHeight: 1.25,
-                color: '#F5F5F2',
+                color: 'var(--color-white)',
                 marginBottom: '20px',
               }}>
                 &#8220;Entro na operação para trabalhar junto com o time, não para o time. Quando saio, o que ficou funcionando foi construído por quem vai operar. Não por mim.&#8221;
@@ -248,7 +248,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
               }}>
                 Celso Rielli, COO e Co-founder da Pira Labs
               </p>
@@ -258,7 +258,7 @@ export default function TranspiraPage() {
       </section>
 
       {/* S3 — O QUE ENTREGAMOS | Teal */}
-      <section style={{ backgroundColor: '#004757', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -266,7 +266,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O que muda
@@ -276,7 +276,7 @@ export default function TranspiraPage() {
             fontWeight: 400,
             fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)',
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '24px',
             maxWidth: '700px',
           }}>
@@ -287,7 +287,7 @@ export default function TranspiraPage() {
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             maxWidth: '720px',
             marginBottom: '64px',
           }}>
@@ -340,7 +340,7 @@ export default function TranspiraPage() {
                     fontWeight: 600,
                     lineHeight: 1.05,
                     letterSpacing: '0.01em',
-                    color: '#F5F5F2',
+                    color: 'var(--color-white)',
                     margin: 0,
                   }}>
                     {item.nome}
@@ -351,7 +351,7 @@ export default function TranspiraPage() {
                   fontWeight: 300,
                   fontSize: '1rem',
                   lineHeight: 1.7,
-                  color: '#e8e0d6',
+                  color: 'var(--color-sand)',
                   maxWidth: '560px',
                 }}>
                   {item.texto}
@@ -363,7 +363,7 @@ export default function TranspiraPage() {
       </section>
 
       {/* S4 — DUAS CONFIGURAÇÕES | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -379,7 +379,7 @@ export default function TranspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -404,7 +404,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypDisplay, sans-serif',
                 fontWeight: 600,
                 fontSize: '1.375rem',
-                color: '#05262e',
+                color: 'var(--color-ink)',
                 marginBottom: '16px',
               }}>
                 COO Temporário
@@ -414,7 +414,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#05262e',
+                color: 'var(--color-ink)',
                 marginBottom: '24px',
               }}>
                 Para quem sabe o que precisa acontecer e não tem quem conduza enquanto a operação continua rodando. A Pira Labs entra como o executivo que não existe internamente: conduz decisões com o decisor, organiza o time, instala processo. Quando sai, deixa capacidade instalada, não dependência nova.
@@ -423,7 +423,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypText, sans-serif',
                 fontWeight: 300,
                 fontSize: '0.8125rem',
-                color: '#05262e',
+                color: 'var(--color-ink)',
               }}>
                 Duração típica: 2 a 3 meses de imersão.
               </p>
@@ -446,7 +446,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypDisplay, sans-serif',
                 fontWeight: 600,
                 fontSize: '1.375rem',
-                color: '#05262e',
+                color: 'var(--color-ink)',
                 marginBottom: '16px',
               }}>
                 Arquiteto de Delegação
@@ -456,7 +456,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#05262e',
+                color: 'var(--color-ink)',
                 marginBottom: '24px',
               }}>
                 Para quem tem o recurso interno mas esse recurso não tem estrutura, critério nem autoridade para operar sem aprovação em cada decisão. A Pira Labs não substitui esse recurso. Instala o que ele precisa para funcionar com autonomia: processo, critério de decisão e protocolo de escalada.
@@ -465,7 +465,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypText, sans-serif',
                 fontWeight: 300,
                 fontSize: '0.8125rem',
-                color: '#05262e',
+                color: 'var(--color-ink)',
               }}>
                 Duração típica: 45 a 60 dias de estruturação com acompanhamento.
               </p>
@@ -485,7 +485,7 @@ export default function TranspiraPage() {
                   fontWeight: 300,
                   fontSize: '0.9375rem',
                   lineHeight: 1.7,
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                 }}>
                   {texto}
                 </p>
@@ -495,7 +495,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#05262e',
+                color: 'var(--color-ink)',
               }}>
                 <strong style={{ fontWeight: 600 }}>O TRANSPIRA não encerra pelo calendário. Encerra quando os primeiros resultados acordados no escopo são verificados.</strong> O critério de encerramento é definido antes de começar.
               </p>
@@ -505,7 +505,7 @@ export default function TranspiraPage() {
       </section>
 
       {/* S5 — PARA QUEM É | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -513,7 +513,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Qualificação
@@ -521,7 +521,7 @@ export default function TranspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -537,7 +537,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Para quem é
@@ -549,13 +549,13 @@ export default function TranspiraPage() {
                   'O fundador já tentou resolver. O esforço foi real. O resultado não foi suficiente. Com frequência porque faltou método, não dedicação.',
                 ].map((texto, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#F5F5F2', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
+                    <span style={{ color: 'var(--color-white)', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
                     <p style={{
                       fontFamily: 'AtypText, sans-serif',
                       fontWeight: 300,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#F5F5F2',
+                      color: 'var(--color-white)',
                     }}>
                       {texto}
                     </p>
@@ -572,7 +572,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Não faz sentido se
@@ -584,13 +584,13 @@ export default function TranspiraPage() {
                   'Quem busca consultoria que entrega plano e sai. O TRANSPIRA acontece dentro da operação. A Pira trabalha junto com o time, não para o time. Quem quer recomendação externa para executar internamente encontra outro produto mais adequado.',
                 ].map((texto, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#e8e0d6', marginTop: '4px', flexShrink: 0 }}>&#183;</span>
+                    <span style={{ color: 'var(--color-sand)', marginTop: '4px', flexShrink: 0 }}>&#183;</span>
                     <p style={{
                       fontFamily: 'AtypText, sans-serif',
                       fontWeight: 300,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#e8e0d6',
+                      color: 'var(--color-sand)',
                     }}>
                       {texto}
                     </p>
@@ -613,8 +613,8 @@ export default function TranspiraPage() {
                 fontSize: '15px',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                backgroundColor: '#eb5c2e',
+                color: 'var(--color-white)',
+                backgroundColor: 'var(--color-ember)',
                 padding: '0.75rem 1.5rem',
                 borderRadius: 0,
                 textDecoration: 'none',
@@ -627,7 +627,7 @@ export default function TranspiraPage() {
       </section>
 
       {/* S6 — INSPIRA+TRANSPIRA | Teal */}
-      <section style={{ backgroundColor: '#004757', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -635,7 +635,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Contrato unificado
@@ -643,24 +643,24 @@ export default function TranspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '32px',
             maxWidth: '700px',
           }}>
-            Do diagnóstico à execução sem <span style={{ color: '#eb5c2e' }}>interrupção</span>.
+            Do diagnóstico à execução sem <span style={{ color: 'var(--color-ember)' }}>interrupção</span>.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px', marginBottom: '64px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Quem já sabe que precisa de diagnóstico e execução não deveria precisar tomar duas decisões separadas, assinar dois contratos e retomar o contexto no meio do caminho. O INSPIRA+TRANSPIRA é a metodologia de diagnóstico e execução da Pira Labs dentro do{' '}
-              <a href="/creative-business-turnaround" style={{ color: '#F5F5F2', textDecoration: 'underline' }}>
+              <a href="/creative-business-turnaround" style={{ color: 'var(--color-white)', textDecoration: 'underline' }}>
                 Creative Business Turnaround
               </a>{' '}
               : vai do problema nomeado ao resultado verificado sem interrupção.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O TRANSPIRA pode existir sem o INSPIRA, quando o cliente já tem diagnóstico claro e o que precisa é de execução. Nesse caso, o TRANSPIRA começa pela leitura de contexto antes de construir qualquer coisa.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               <strong style={{ fontWeight: 600 }}>Pré-condição de entrada:</strong> o programa só começa quando o decisor reconhece, em conversa registrada no escopo, que o projeto pode exigir redesenho do próprio papel na operação. Essa pré-condição existe para proteger o cliente e a Pira Labs. Projeto que começa sem esse reconhecimento tende a travar exatamente no ponto em que o redesenho se torna necessário.
             </p>
           </div>
@@ -677,7 +677,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '12px',
               }}>
                 Fase 1
@@ -686,7 +686,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypDisplay, sans-serif',
                 fontWeight: 600,
                 fontSize: '1.125rem',
-                color: '#F5F5F2',
+                color: 'var(--color-white)',
                 marginBottom: '16px',
               }}>
                 Estrutura Operacional
@@ -695,7 +695,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypText, sans-serif',
                 fontWeight: 300,
                 fontSize: '0.8125rem',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '16px',
               }}>
                 0 a 3 meses
@@ -705,7 +705,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '16px',
               }}>
                 Processos documentados, critério de delegação instalado, rastreabilidade de tempo e custo por entrega, recurso interno operando com autonomia verificável.
@@ -715,7 +715,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.8125rem',
                 lineHeight: 1.6,
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
               }}>
                 Critério de saída: o recurso interno executa os processos definidos sem precisar dos fundadores do cliente em 5 casos consecutivos por processo.
               </p>
@@ -727,7 +727,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '12px',
               }}>
                 Fase 2
@@ -736,7 +736,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypDisplay, sans-serif',
                 fontWeight: 600,
                 fontSize: '1.125rem',
-                color: '#F5F5F2',
+                color: 'var(--color-white)',
                 marginBottom: '16px',
               }}>
                 Posicionamento e Mercado
@@ -745,7 +745,7 @@ export default function TranspiraPage() {
                 fontFamily: 'AtypText, sans-serif',
                 fontWeight: 300,
                 fontSize: '0.8125rem',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '16px',
               }}>
                 3 a 12 meses
@@ -755,7 +755,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '16px',
               }}>
                 Canal digital para o ICP definido, conteúdo com diferencial técnico declarado, presença que o cliente descobre sem precisar conhecer o nome.
@@ -765,7 +765,7 @@ export default function TranspiraPage() {
                 fontWeight: 300,
                 fontSize: '0.8125rem',
                 lineHeight: 1.6,
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
               }}>
                 Condição de entrada: Fase 1 concluída com critério verificável.
               </p>
@@ -775,7 +775,7 @@ export default function TranspiraPage() {
       </section>
 
       {/* S7 — FAQ | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -791,7 +791,7 @@ export default function TranspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -829,7 +829,7 @@ export default function TranspiraPage() {
                   fontFamily: 'AtypText, sans-serif',
                   fontWeight: 400,
                   fontSize: '1rem',
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   padding: '24px 0',
                   cursor: 'pointer',
                   listStyle: 'none',
@@ -845,7 +845,7 @@ export default function TranspiraPage() {
                   fontWeight: 300,
                   fontSize: '0.9375rem',
                   lineHeight: 1.7,
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   paddingBottom: '24px',
                   maxWidth: '680px',
                 }}>
@@ -860,12 +860,12 @@ export default function TranspiraPage() {
       <ClientBenefits />
 
       {/* FINALCTA | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: '120px 80px', textAlign: 'center' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: '120px 80px', textAlign: 'center' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h2 className="type-h2" style={{
             fontWeight: 300,
             lineHeight: 1.2,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '40px',
           }}>
             O TRANSPIRA não é projeto que se vende. É projeto que se aceita.
@@ -881,8 +881,8 @@ export default function TranspiraPage() {
               fontSize: '15px',
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
-              color: '#F5F5F2',
-              backgroundColor: '#eb5c2e',
+              color: 'var(--color-white)',
+              backgroundColor: 'var(--color-ember)',
               padding: '0.75rem 1.5rem',
               borderRadius: 0,
               textDecoration: 'none',
@@ -894,7 +894,7 @@ export default function TranspiraPage() {
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 300,
             fontSize: '0.75rem',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginTop: '16px',
           }}>
             A conversa de entrada é qualificação mútua.

@@ -115,7 +115,7 @@ export default function InspiraJuridicoPage() {
       />
 
       {/* BREADCRUMB */}
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6' }}>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site" style={{ paddingTop: '12px', paddingBottom: '12px' }}>
         <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
           <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Home</a></li>
@@ -128,7 +128,7 @@ export default function InspiraJuridicoPage() {
       </nav>
 
       {/* S1 — HERO | Sand */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#e8e0d6' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -142,7 +142,7 @@ export default function InspiraJuridicoPage() {
             INSPIRA Jurídico · Diagnóstico de IA para escritórios e departamentos jurídicos
           </p>
           <h1 className="type-display" style={{
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '32px',
             maxWidth: '800px',
             fontWeight: 700,
@@ -155,7 +155,7 @@ export default function InspiraJuridicoPage() {
             fontWeight: 300,
             fontSize: '1.125rem',
             lineHeight: 1.6,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '600px',
             marginBottom: '40px',
           }}>
@@ -182,7 +182,7 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* S2 — O PROBLEMA | Ink */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#05262e' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-ink)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -190,38 +190,38 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O que está em jogo
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            IA já está na rotina. O <span style={{ color: '#eb5c2e' }}>mapeamento</span> ainda não.
+            IA já está na rotina. O <span style={{ color: 'var(--color-ember)' }}>mapeamento</span> ainda não.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               A maioria dos sócios e heads jurídicos já percebeu que IA está na rotina do escritório. Mas quando perguntam com detalhe, a resposta costuma ser vaga: &#8220;a gente usa para pesquisa&#8221;, &#8220;para rascunho de emails&#8221;, &#8220;para resumir documentos&#8221;. O que raramente está mapeado é <strong style={{ fontWeight: 600 }}>quais ferramentas, em quais planos, com quais dados, com qual critério de revisão, com qual controle de acesso e se há validação jurídica, critério de governança e registro do uso.</strong>
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Dependendo da ferramenta, do plano contratado e das configurações, dado de cliente inserido em ferramenta de IA pode ser usado para treinamento, retenção ou melhoria do serviço. Peça com informação estratégica colada em ferramenta pública pode vazar contexto confidencial. <strong style={{ fontWeight: 600 }}>Decisão jurídica tomada com base em output de IA sem revisão técnica pode ser contestada.</strong> O improviso tem custo. E o custo raramente aparece antes de ser tarde.
             </p>
             <div style={{ borderTop: '1px solid rgba(245,245,242,0.12)', paddingTop: '48px', marginTop: '8px', marginBottom: '8px' }}>
-              <p className="type-display" style={{ color: '#F5F5F2', fontWeight: 700, lineHeight: 1.0, marginBottom: '8px' }}>
+              <p className="type-display" style={{ color: 'var(--color-white)', fontWeight: 700, lineHeight: 1.0, marginBottom: '8px' }}>
                 400h <span style={{ color: '#b0a596', fontWeight: 400 }}>→</span> 36h
               </p>
               <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '0.75rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#b0a596', marginBottom: '24px' }}>
                 mensais · mesmo time · R$160k de capacidade adicional estimada pelo cliente
               </p>
-              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
                 Em um escritório de advocacia, a Pira Labs identificou que o trabalho estimado internamente em 400 horas mensais de equipe estava sendo executado com gargalo de método, não de capacidade. Com processo redesenhado, o mesmo trabalho passou a rodar em 36 horas mensais. O diagnóstico foi o que tornou essa leitura possível.
               </p>
             </div>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O INSPIRA Jurídico mapeia isso. Com precisão, sem julgamento e com plano de ação concreto ao final.
             </p>
           </div>
@@ -229,7 +229,7 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* S3 — O QUE É O INSPIRA JURÍDICO | Teal */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#004757' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-teal)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -237,26 +237,26 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O método
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            Seis camadas. Lente <span style={{ color: '#eb5c2e' }}>jurídica</span>.
+            Seis camadas. Lente <span style={{ color: 'var(--color-ember)' }}>jurídica</span>.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O INSPIRA Jurídico é o diagnóstico da Pira Labs aplicado com lente jurídica: mapeia como o escritório ou departamento jurídico usa IA hoje, onde pode estar exposto e entrega cinco entregáveis concretos em 2 a 3 semanas. Não é consultoria jurídica. Não é adequação legal completa. É diagnóstico operacional de como o time lida com IA e o que precisa mudar para operar com menos exposição e mais produtividade.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O método são as seis camadas do{' '}
-              <a href="/inspira" style={{ color: '#F5F5F2', textDecoration: 'underline' }}>INSPIRA</a>{' '}
+              <a href="/inspira" style={{ color: 'var(--color-white)', textDecoration: 'underline' }}>INSPIRA</a>{' '}
               com foco nas dimensões específicas do contexto jurídico: confidencialidade e sigilo profissional, dimensões operacionais associadas à Lei Geral de Proteção de Dados no tratamento de dados de clientes sempre sujeitas à validação jurídica do cliente, responsabilidade técnica da advogada ou do advogado, governança de uso de IA na operação do escritório e exposição operacional por tipo de ferramenta e plano contratado.
             </p>
             <div style={{ borderLeft: '2px solid rgba(232,224,214,0.12)', paddingLeft: '24px', marginTop: '8px' }}>
@@ -266,12 +266,12 @@ export default function InspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '12px',
               }}>
                 Base setorial própria
               </p>
-              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#e8e0d6' }}>
+              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-sand)' }}>
                 A Pira Labs constrói uma base setorial própria a partir de padrões anonimizados e aprendizados não confidenciais observados desde 2026. Nenhum dado, documento ou informação identificável de cliente entra nessa base. Isso significa que cada novo INSPIRA Jurídico chega ao cliente mais calibrado que o anterior, com referências reais do mercado jurídico brasileiro acumuladas ao longo do tempo.
               </p>
             </div>
@@ -280,7 +280,7 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* S4 — O QUE VOCÊ RECEBE | Sand */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#e8e0d6' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -294,7 +294,7 @@ export default function InspiraJuridicoPage() {
             Os entregáveis
           </p>
           <h2 className="type-h1" style={{
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
             fontWeight: 400,
@@ -346,7 +346,7 @@ export default function InspiraJuridicoPage() {
                     }}>
                       {item.num}
                     </p>
-                    <h3 className="type-h1" style={{ color: '#05262e', fontWeight: 400 }}>
+                    <h3 className="type-h1" style={{ color: 'var(--color-ink)', fontWeight: 400 }}>
                       {item.titulo}
                     </h3>
                   </div>
@@ -355,7 +355,7 @@ export default function InspiraJuridicoPage() {
                     fontWeight: 300,
                     fontSize: '1rem',
                     lineHeight: 1.7,
-                    color: '#05262e',
+                    color: 'var(--color-ink)',
                     paddingTop: '0',
                   }}>
                     {item.texto}
@@ -368,7 +368,7 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* S5 — PARA QUEM É | Ink */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#05262e' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-ink)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -376,18 +376,18 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Qualificação
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '64px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            Para quem faz sentido e para quem <span style={{ color: '#eb5c2e' }}>não faz</span>.
+            Para quem faz sentido e para quem <span style={{ color: 'var(--color-ember)' }}>não faz</span>.
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20" style={{ maxWidth: '1000px' }}>
 
@@ -399,7 +399,7 @@ export default function InspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Para quem é
@@ -412,13 +412,13 @@ export default function InspiraJuridicoPage() {
                   'Escritórios que passaram pela Faísca Jurídica e querem ir além da educação para o diagnóstico estruturado da operação.',
                 ].map((texto, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#F5F5F2', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
+                    <span style={{ color: 'var(--color-white)', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
                     <p style={{
                       fontFamily: 'AtypText, sans-serif',
                       fontWeight: 300,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#F5F5F2',
+                      color: 'var(--color-white)',
                     }}>
                       {texto}
                     </p>
@@ -435,7 +435,7 @@ export default function InspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Não faz sentido se
@@ -447,13 +447,13 @@ export default function InspiraJuridicoPage() {
                   'Quem não tem autonomia para mudar como o time usa IA após o diagnóstico. O resultado aponta o que precisa mudar. Se a decisão de agir não está na mesa de quem vai receber o diagnóstico, ele não tem onde pousar.',
                 ].map((texto, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#e8e0d6', marginTop: '4px', flexShrink: 0 }}>·</span>
+                    <span style={{ color: 'var(--color-sand)', marginTop: '4px', flexShrink: 0 }}>·</span>
                     <p style={{
                       fontFamily: 'AtypText, sans-serif',
                       fontWeight: 300,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#e8e0d6',
+                      color: 'var(--color-sand)',
                     }}>
                       {texto}
                     </p>
@@ -476,7 +476,7 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* S6 — QUEM CONDUZ | Teal */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#004757' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-teal)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -484,25 +484,25 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Execução direta
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            Quem lê é quem <span style={{ color: '#eb5c2e' }}>entrega</span>.
+            Quem lê é quem <span style={{ color: 'var(--color-ember)' }}>entrega</span>.
           </h2>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             maxWidth: '720px',
             marginBottom: '64px',
           }}>
@@ -510,7 +510,7 @@ export default function InspiraJuridicoPage() {
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16" style={{ maxWidth: '1000px' }}>
             <div>
-              <h3 className="type-h3" style={{ color: '#F5F5F2', marginBottom: '16px' }}>
+              <h3 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '16px' }}>
                 Gabriela Aguiar
               </h3>
               <p style={{
@@ -518,13 +518,13 @@ export default function InspiraJuridicoPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
               }}>
                 CEO e Co-founder da Pira Labs. Com mais de uma década em ecossistemas globais de inovação e diagnósticos reais de empresas de serviços no Brasil. Responsável pela leitura institucional: como o escritório está posicionado, que sinais projeta para o mercado e o que os motores de inteligência artificial refletem sobre sua presença e reputação.
               </p>
             </div>
             <div>
-              <h3 className="type-h3" style={{ color: '#F5F5F2', marginBottom: '16px' }}>
+              <h3 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '16px' }}>
                 Celso Rielli
               </h3>
               <p style={{
@@ -532,7 +532,7 @@ export default function InspiraJuridicoPage() {
                 fontWeight: 300,
                 fontSize: '0.9375rem',
                 lineHeight: 1.7,
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
               }}>
                 COO e Co-founder da Pira Labs. Bacharelando em Direito (Mackenzie). Applied AI Certificate Program (MIT, em andamento, 2026). MBA pelo Insper. Responsável pela leitura de governança e exposição operacional: quais ferramentas o time usa, em quais condições, com quais dados e onde o uso atual pode criar exposição operacional, reputacional ou pontos de atenção a serem validados pelo responsável jurídico do cliente.
               </p>
@@ -558,7 +558,7 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* S7 — FAQ | Sand */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#e8e0d6' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -572,7 +572,7 @@ export default function InspiraJuridicoPage() {
             Perguntas frequentes
           </p>
           <h2 className="type-h1" style={{
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
             fontWeight: 400,
@@ -611,7 +611,7 @@ export default function InspiraJuridicoPage() {
                   fontFamily: 'AtypText, sans-serif',
                   fontWeight: 400,
                   fontSize: '1rem',
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   padding: '24px 0',
                   cursor: 'pointer',
                   listStyle: 'none',
@@ -627,7 +627,7 @@ export default function InspiraJuridicoPage() {
                   fontWeight: 300,
                   fontSize: '0.9375rem',
                   lineHeight: 1.7,
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   paddingBottom: '24px',
                   maxWidth: '680px',
                 }}>
@@ -640,10 +640,10 @@ export default function InspiraJuridicoPage() {
       </section>
 
       {/* FINALCTA | Ink */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#05262e', textAlign: 'center' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-ink)', textAlign: 'center' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h2 className="type-h2" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '40px',
             fontWeight: 400,
           }}>

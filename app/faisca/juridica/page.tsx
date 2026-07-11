@@ -115,16 +115,16 @@ export default function FaiscaJuridicaPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaData) }} />
 
       {/* J1 · Ink · Header */}
-      <div style={{ backgroundColor: "#05262e" }}>
+      <div style={{ backgroundColor: 'var(--color-ink)' }}>
         <PageHeader
           breadcrumbs={breadcrumbs}
           h1="Faísca Jurídica"
           subtitle={
             <>
-              <span style={{ display: "block", fontSize: "clamp(1.125rem, 2.5vw, 1.5rem)", fontWeight: 400, color: "#e8e0d6", marginBottom: "20px", lineHeight: 1.4, fontStyle: "normal" }}>
+              <span style={{ display: "block", fontSize: "clamp(1.125rem, 2.5vw, 1.5rem)", fontWeight: 400, color: 'var(--color-sand)', marginBottom: "20px", lineHeight: 1.4, fontStyle: "normal" }}>
                 &ldquo;O risco não está no futuro. Está no navegador aberto agora no computador do estagiário.&rdquo;
               </span>
-              <span style={{ display: "block", fontSize: "0.9375rem", fontWeight: 300, color: "#e8e0d6", lineHeight: 1.6 }}>
+              <span style={{ display: "block", fontSize: "0.9375rem", fontWeight: 300, color: 'var(--color-sand)', lineHeight: 1.6 }}>
                 Antes de ensinar prompt para o time jurídico, vale saber o que não pode entrar na ferramenta.
               </span>
             </>
@@ -133,7 +133,7 @@ export default function FaiscaJuridicaPage() {
       </div>
 
       {/* J2 · Sand · O que está acontecendo */}
-      <section style={{ backgroundColor: "#E8E0D6", padding: "80px 0" }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: "80px 0" }}>
         <div className="container-site">
           <p style={{ ...EYEBROW, color: "#1A5568", marginBottom: "24px" }}>
             O que está acontecendo
@@ -141,30 +141,30 @@ export default function FaiscaJuridicaPage() {
           <h2
             className="type-h1"
             style={{
-              color: "#05262e",
+              color: 'var(--color-ink)',
               fontWeight: 600,
               marginBottom: "40px",
               lineHeight: 1.1,
             }}
           >
             O que está acontecendo{" "}
-            <span style={{ color: "#eb5c2e" }}>agora</span>{" "}
+            <span style={{ color: 'var(--color-ember)' }}>agora</span>{" "}
             nos escritórios
           </h2>
           <div style={{ maxWidth: "720px" }}>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
               Alguém no seu escritório já usou ChatGPT, Claude ou Gemini para resumir um contrato, pesquisar jurisprudência ou rascunhar uma peça. Provavelmente mais de uma pessoa. <strong style={{ fontWeight: 600 }}>Provavelmente sem política interna, sem critério de anonimização</strong> e sem que a sócia ou o head jurídico soubesse exatamente o que foi inserido onde.
             </p>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
               <strong style={{ fontWeight: 600 }}>O problema não é usar IA.</strong> O problema é usar IA com documento jurídico real, em conta pessoal, sem método e sem controle institucional.
             </p>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
               Um estudo da Meta em parceria com a Fundação Dom Cabral, de 2026, identificou que <strong style={{ fontWeight: 600 }}>68,3% das grandes empresas e multinacionais analisadas não possuem núcleo dedicado à governança de IA.</strong> No setor jurídico, onde cada documento pode conter dados pessoais de clientes sob sigilo profissional, operar sem critério de uso não é só risco operacional. É exposição regulatória.
             </p>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
               Quando um profissional cola uma petição, um contrato ou uma procuração com dados pessoais de cliente em uma ferramenta de IA, <strong style={{ fontWeight: 600 }}>pode estar realizando tratamento ou compartilhamento de dados pessoais nos termos da LGPD</strong>. Se não há política interna, critério de anonimização, controle de ferramenta e orientação clara sobre o que pode ou não entrar no modelo, o escritório opera com uma exposição que muitas vezes ainda não mapeou.
             </p>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "20px" }}>
               A Faísca Jurídica existe para nomear esse problema e dar ao time critérios para começar a tratá-lo.
             </p>
           </div>
@@ -172,28 +172,28 @@ export default function FaiscaJuridicaPage() {
       </section>
 
       {/* J3 · Teal · O que é */}
-      <section style={{ backgroundColor: "#004757", padding: "80px 0" }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', padding: "80px 0" }}>
         <div className="container-site">
-          <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "32px" }}>
+          <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "32px" }}>
             O que é
           </p>
           <h2
             className="type-h1"
             style={{
-              color: "#F5F5F2",
+              color: 'var(--color-white)',
               fontWeight: 600,
               marginBottom: "40px",
               lineHeight: 1.1,
             }}
           >
             O que é a Faísca{" "}
-            <span style={{ color: "#eb5c2e" }}>Jurídica</span>
+            <span style={{ color: 'var(--color-ember)' }}>Jurídica</span>
           </h2>
           <div style={{ maxWidth: "720px" }}>
-            <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
+            <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
               A Faísca Jurídica é uma palestra ou workshop executivo conduzido por Celso Rielli sobre governança operacional de IA para escritórios de advocacia, áreas jurídicas e instituições de ensino jurídico.
             </p>
-            <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
+            <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
               Não começa pela ferramenta. Começa pelo fluxo. Onde a IA pode ajudar na rotina jurídica, onde não deve entrar sem revisão, e o que cada profissional do time precisa saber antes de usar qualquer modelo.
             </p>
           </div>
@@ -202,7 +202,7 @@ export default function FaiscaJuridicaPage() {
               href={`/contato?origem=${ORIGINS.FAISCA_JURIDICA}`}
               className="font-body"
               style={{
-                color: "#F5F5F2",
+                color: 'var(--color-white)',
                 fontSize: "13px",
                 fontWeight: 600,
                 letterSpacing: "0.14em",
@@ -217,21 +217,21 @@ export default function FaiscaJuridicaPage() {
       </section>
 
       {/* J4 · Ink · Formatos */}
-      <section style={{ backgroundColor: "#05262e", padding: "80px 0" }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: "80px 0" }}>
         <div className="container-site">
-          <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "32px" }}>
+          <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "32px" }}>
             Como acontece
           </p>
           <h2
             className="type-h1"
             style={{
-              color: "#F5F5F2",
+              color: 'var(--color-white)',
               fontWeight: 600,
               marginBottom: "40px",
               lineHeight: 1.1,
             }}
           >
-            Dois <span style={{ color: "#eb5c2e" }}>formatos</span>. Um critério.
+            Dois <span style={{ color: 'var(--color-ember)' }}>formatos</span>. Um critério.
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -245,16 +245,16 @@ export default function FaiscaJuridicaPage() {
                 flexDirection: "column",
               }}
             >
-              <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "12px" }}>
+              <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "12px" }}>
                 Formato 1
               </p>
-              <h3 style={{ color: "#F5F5F2", fontSize: "20px", fontWeight: 600, marginBottom: "4px" }}>
+              <h3 style={{ color: 'var(--color-white)', fontSize: "20px", fontWeight: 600, marginBottom: "4px" }}>
                 Palestra executiva
               </h3>
-              <p style={{ color: "#e8e0d6", fontSize: "13px", fontWeight: 300, marginBottom: "24px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "13px", fontWeight: 300, marginBottom: "24px" }}>
                 60 a 90 minutos
               </p>
-              <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>
                 Para eventos, congressos, seccionais da OAB, associações de classe e encontros de lideranças jurídicas. Audiência de 20 a 300 pessoas. Presencial ou online.
               </p>
               <div
@@ -264,7 +264,7 @@ export default function FaiscaJuridicaPage() {
                   marginTop: "auto",
                 }}
               >
-                <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "16px" }}>
+                <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "16px" }}>
                   Conteúdo
                 </p>
                 {[
@@ -275,9 +275,9 @@ export default function FaiscaJuridicaPage() {
                 ].map((item) => (
                   <p
                     key={item}
-                    style={{ color: "#e8e0d6", fontSize: "14px", fontWeight: 300, lineHeight: 1.6, marginBottom: "10px", display: "flex", gap: "10px" }}
+                    style={{ color: 'var(--color-sand)', fontSize: "14px", fontWeight: 300, lineHeight: 1.6, marginBottom: "10px", display: "flex", gap: "10px" }}
                   >
-                    <span style={{ color: "#e8e0d6", flexShrink: 0 }}>·</span>
+                    <span style={{ color: 'var(--color-sand)', flexShrink: 0 }}>·</span>
                     {item}
                   </p>
                 ))}
@@ -294,16 +294,16 @@ export default function FaiscaJuridicaPage() {
                 flexDirection: "column",
               }}
             >
-              <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "12px" }}>
+              <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "12px" }}>
                 Formato 2
               </p>
-              <h3 style={{ color: "#F5F5F2", fontSize: "20px", fontWeight: 600, marginBottom: "4px" }}>
+              <h3 style={{ color: 'var(--color-white)', fontSize: "20px", fontWeight: 600, marginBottom: "4px" }}>
                 Workshop executivo
               </h3>
-              <p style={{ color: "#e8e0d6", fontSize: "13px", fontWeight: 300, marginBottom: "24px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "13px", fontWeight: 300, marginBottom: "24px" }}>
                 4 horas
               </p>
-              <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>
                 Para grupos de 5 a 25 pessoas. Sócias e sócios, heads jurídicos, coordenadoras e coordenadores de curso. Presencial ou online. Inclui conversa de calibragem prévia para ajustar o conteúdo ao contexto específico, dentro do escopo contratado.
               </p>
               <div
@@ -313,7 +313,7 @@ export default function FaiscaJuridicaPage() {
                   marginTop: "auto",
                 }}
               >
-                <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "16px" }}>
+                <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "16px" }}>
                   Saída
                 </p>
                 {[
@@ -323,9 +323,9 @@ export default function FaiscaJuridicaPage() {
                 ].map((item) => (
                   <p
                     key={item}
-                    style={{ color: "#e8e0d6", fontSize: "14px", fontWeight: 300, lineHeight: 1.6, marginBottom: "10px", display: "flex", gap: "10px" }}
+                    style={{ color: 'var(--color-sand)', fontSize: "14px", fontWeight: 300, lineHeight: 1.6, marginBottom: "10px", display: "flex", gap: "10px" }}
                   >
-                    <span style={{ color: "#e8e0d6", flexShrink: 0 }}>·</span>
+                    <span style={{ color: 'var(--color-sand)', flexShrink: 0 }}>·</span>
                     {item}
                   </p>
                 ))}
@@ -338,7 +338,7 @@ export default function FaiscaJuridicaPage() {
               href={`/contato?origem=${ORIGINS.FAISCA_JURIDICA}`}
               className="font-body"
               style={{
-                color: "#F5F5F2",
+                color: 'var(--color-white)',
                 fontSize: "13px",
                 fontWeight: 600,
                 letterSpacing: "0.14em",
@@ -353,7 +353,7 @@ export default function FaiscaJuridicaPage() {
       </section>
 
       {/* J5 · Sand · Para quem faz sentido */}
-      <section style={{ backgroundColor: "#E8E0D6", padding: "80px 0" }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: "80px 0" }}>
         <div className="container-site">
           <p style={{ ...EYEBROW, color: "#1A5568", marginBottom: "32px" }}>
             Escopo
@@ -361,7 +361,7 @@ export default function FaiscaJuridicaPage() {
           <h2
             className="type-h1"
             style={{
-              color: "#05262e",
+              color: 'var(--color-ink)',
               fontWeight: 600,
               marginBottom: "40px",
               lineHeight: 1.1,
@@ -379,7 +379,7 @@ export default function FaiscaJuridicaPage() {
               <p
                 key={i}
                 style={{
-                  color: "#05262e",
+                  color: 'var(--color-ink)',
                   fontSize: "15px",
                   fontWeight: 300,
                   lineHeight: 1.75,
@@ -396,10 +396,10 @@ export default function FaiscaJuridicaPage() {
             <p style={{ ...EYEBROW, color: "#1A5568", marginBottom: "32px" }}>
               Para quem não é
             </p>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>
               A Faísca Jurídica não é indicada para quem busca consultoria jurídica individualizada, parecer jurídico, análise de caso concreto, definição de estratégia processual, validação jurídica de tese ou qualquer forma de substituição da atuação de advogadas e advogados regularmente inscritos na OAB.
             </p>
-            <p style={{ color: "#05262e", fontSize: "15px", fontWeight: 300, lineHeight: 1.75 }}>
+            <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75 }}>
               O escopo é educacional, informativo e técnico-operacional. Os temas são IA aplicada ao trabalho jurídico, produtividade, governança operacional e legal operations. A fronteira do produto é essa. Ela é clara porque precisa ser.
             </p>
           </div>
@@ -407,34 +407,34 @@ export default function FaiscaJuridicaPage() {
       </section>
 
       {/* J6 · Teal · Quem conduz */}
-      <section style={{ backgroundColor: "#004757", padding: "80px 0" }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', padding: "80px 0" }}>
         <div className="container-site">
-          <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "32px" }}>
+          <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "32px" }}>
             Condução
           </p>
           <h2
             className="type-h1"
             style={{
-              color: "#F5F5F2",
+              color: 'var(--color-white)',
               fontWeight: 600,
               marginBottom: "40px",
               lineHeight: 1.1,
             }}
           >
-            Quem <span style={{ color: "#eb5c2e" }}>conduz</span>
+            Quem <span style={{ color: 'var(--color-ember)' }}>conduz</span>
           </h2>
           <div style={{ maxWidth: "720px" }}>
             <div style={{ borderBottom: "1px solid rgba(245,245,242,0.12)", paddingBottom: "32px", marginBottom: "32px" }}>
-              <p style={{ color: "#F5F5F2", fontSize: "16px", fontWeight: 600, marginBottom: "12px" }}>
+              <p style={{ color: 'var(--color-white)', fontSize: "16px", fontWeight: 600, marginBottom: "12px" }}>
                 Celso Rielli
               </p>
-              <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
                 Conduz o conteúdo técnico-operacional sobre uso de IA em fluxos jurídicos. Bacharelando em Direito (Mackenzie) e cursando o Applied AI Certificate Program do MIT em 2026. O que essa combinação entrega na prática: a leitura de onde a IA interfere em fluxos jurídicos não vem de quem conhece só tecnologia, nem de quem conhece só Direito. Vem de quem lê os dois ao mesmo tempo e consegue nomear o risco no vocabulário de quem precisa tomar a decisão.
               </p>
               <a
                 href="/sobre#sobre-celso"
                 style={{
-                  color: "#e8e0d6",
+                  color: 'var(--color-sand)',
                   fontSize: "13px",
                   fontWeight: 600,
                   letterSpacing: "0.14em",
@@ -447,16 +447,16 @@ export default function FaiscaJuridicaPage() {
               </a>
             </div>
             <div>
-              <p style={{ color: "#F5F5F2", fontSize: "16px", fontWeight: 600, marginBottom: "12px" }}>
+              <p style={{ color: 'var(--color-white)', fontSize: "16px", fontWeight: 600, marginBottom: "12px" }}>
                 Gabriela Aguiar
               </p>
-              <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "16px" }}>
                 Contribui com o conteúdo sobre contexto e futuro do trabalho quando o formato pede. MIT Universal AI Foundational Modules (em andamento, 2026). Docente em programas de MBA na FIAP e no Instituto Cidades Responsivas.
               </p>
               <a
                 href="/sobre#sobre-gabriela"
                 style={{
-                  color: "#e8e0d6",
+                  color: 'var(--color-sand)',
                   fontSize: "13px",
                   fontWeight: 600,
                   letterSpacing: "0.14em",
@@ -473,15 +473,15 @@ export default function FaiscaJuridicaPage() {
       </section>
 
       {/* J7 · Ink · FAQ + Postura declarada */}
-      <section style={{ backgroundColor: "#05262e", padding: "80px 0" }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: "80px 0" }}>
         <div className="container-site hr-on-dark-b" style={{ paddingBottom: "64px" }}>
-          <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "32px" }}>
+          <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "32px" }}>
             Dúvidas comuns
           </p>
           <h2
             className="type-h1"
             style={{
-              color: "#F5F5F2",
+              color: 'var(--color-white)',
               fontWeight: 600,
               marginBottom: "40px",
               lineHeight: 1.1,
@@ -520,7 +520,7 @@ export default function FaiscaJuridicaPage() {
                 <summary
                   style={{
                     cursor: "pointer",
-                    color: "#F5F5F2",
+                    color: 'var(--color-white)',
                     fontSize: "16px",
                     fontWeight: 600,
                     padding: "20px 0",
@@ -529,7 +529,7 @@ export default function FaiscaJuridicaPage() {
                 >
                   {q}
                 </summary>
-                <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, padding: "0 0 24px 0" }}>
+                <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, padding: "0 0 24px 0" }}>
                   {a}
                 </p>
               </details>
@@ -544,14 +544,14 @@ export default function FaiscaJuridicaPage() {
               paddingTop: "32px",
             }}
           >
-            <p style={{ ...EYEBROW, color: "#e8e0d6", marginBottom: "24px" }}>
+            <p style={{ ...EYEBROW, color: 'var(--color-sand)', marginBottom: "24px" }}>
               Postura declarada
             </p>
-            <div style={{ borderLeft: "3px solid #eb5c2e", paddingLeft: "24px" }}>
-              <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "12px" }}>
+            <div style={{ borderLeft: '3px solid var(--color-ember)', paddingLeft: "24px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "12px" }}>
                 A Pira Labs não presta consultoria jurídica, não emite parecer jurídico e não define estratégia de caso. Não substitui a atuação de advogadas e advogados regularmente inscritos na OAB.
               </p>
-              <p style={{ color: "#e8e0d6", fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "12px" }}>
+              <p style={{ color: 'var(--color-sand)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "12px" }}>
                 A Faísca Jurídica trata de fluxos de trabalho, governança operacional de IA e capacidade produtiva no setor jurídico. Essa é a fronteira do produto. Ela é clara porque precisa ser.
               </p>
             </div>
@@ -565,11 +565,11 @@ export default function FaiscaJuridicaPage() {
         origin={ORIGINS.FAISCA_JURIDICA}
         theme="dark"
       />
-      <div style={{ backgroundColor: "#05262e", textAlign: "center", paddingTop: "48px", paddingBottom: "48px" }}>
+      <div style={{ backgroundColor: 'var(--color-ink)', textAlign: "center", paddingTop: "48px", paddingBottom: "48px" }}>
         <a
           href="/inspira/juridico"
           style={{
-            color: "#e8e0d6",
+            color: 'var(--color-sand)',
             fontSize: "13px",
             fontWeight: 600,
             letterSpacing: "0.14em",

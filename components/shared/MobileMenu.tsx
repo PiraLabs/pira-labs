@@ -31,15 +31,15 @@ function MobileAccordionItem({
           style={{
             fontSize: '16px',
             minHeight: '56px',
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             fontWeight: isCurrent ? 700 : 600,
-            outlineColor: '#eb5c2e',
+            outlineColor: 'var(--color-ember)',
           }}
         >
           {item.emberComma ? (
             <>
               <span>Antes</span>
-              <span style={{ color: '#eb5c2e' }}>,</span>
+              <span style={{ color: 'var(--color-ember)' }}>,</span>
               <span>&nbsp;Pira</span>
             </>
           ) : (
@@ -65,9 +65,9 @@ function MobileAccordionItem({
         style={{
           fontSize: '16px',
           minHeight: '56px',
-          color: '#F5F5F2',
+          color: 'var(--color-white)',
           fontWeight: anyActive ? 700 : 600,
-          outlineColor: '#eb5c2e',
+          outlineColor: 'var(--color-ember)',
         }}
       >
         <span>{item.label}</span>
@@ -100,14 +100,14 @@ function MobileAccordionItem({
                     fontSize: '15px',
                     minHeight: '44px',
                     paddingLeft: '20px',
-                    color: childActive ? '#F5F5F2' : '#e8e0d6',
-                    outlineColor: '#eb5c2e',
+                    color: childActive ? 'var(--color-white)' : 'var(--color-sand)',
+                    outlineColor: 'var(--color-ember)',
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = '#F5F5F2')}
+                  onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
                   onMouseLeave={(e) =>
                     (e.currentTarget.style.color = childActive
-                      ? '#F5F5F2'
-                      : '#e8e0d6')
+                      ? 'var(--color-white)'
+                      : 'var(--color-sand)')
                   }
                 >
                   {child.label}
@@ -178,7 +178,7 @@ export function MobileMenu({
         aria-modal="true"
         aria-label="Menu de navegação"
         className="absolute inset-0 flex flex-col overflow-hidden"
-        style={{ backgroundColor: '#05262e', ...panelStyle }}
+        style={{ backgroundColor: 'var(--color-ink)', ...panelStyle }}
       >
         {/* Topo: logo + fechar */}
         <div
@@ -193,7 +193,7 @@ export function MobileMenu({
             onClick={onClose}
             aria-label="Pira Labs — página inicial"
             className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2"
-            style={{ outlineColor: '#eb5c2e' }}
+            style={{ outlineColor: 'var(--color-ember)' }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -211,8 +211,8 @@ export function MobileMenu({
             style={{
               width: '44px',
               height: '44px',
-              color: '#F5F5F2',
-              outlineColor: '#eb5c2e',
+              color: 'var(--color-white)',
+              outlineColor: 'var(--color-ember)',
             }}
           >
             <svg
@@ -272,10 +272,10 @@ export function MobileMenu({
             style={{
               fontSize: '13px',
               minHeight: '52px',
-              backgroundColor: '#eb5c2e',
-              color: '#F5F5F2',
+              backgroundColor: 'var(--color-ember)',
+              color: 'var(--color-white)',
               borderRadius: 0,
-              outlineColor: '#eb5c2e',
+              outlineColor: 'var(--color-ember)',
             }}
             onMouseEnter={(e) => (e.currentTarget.style.transform = 'scale(1.02)')}
             onMouseLeave={(e) => (e.currentTarget.style.transform = 'scale(1)')}

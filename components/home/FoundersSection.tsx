@@ -1,13 +1,13 @@
 import Image from "next/image"
 
-/* HOME · Fundadores · fundo Sand #e8e0d6
+/* HOME · Fundadores · fundo Sand var(--color-sand)
    Server Component — sem animação, sem 'use client'.
    Imagem /nos2.png na metade direita com gradiente de transição para Sand. */
 
-const INK     = "#05262e"
-const SAND    = "#e8e0d6"
+const INK     = "var(--color-ink)"
+const SAND    = "var(--color-sand)"
 const TEALMID = "#1A5568"
-const EMBER   = "#eb5c2e"
+const EMBER   = "var(--color-ember)"
 
 export function FoundersSection() {
   return (
@@ -34,14 +34,14 @@ export function FoundersSection() {
           style={{
             position: "absolute",
             inset: 0,
-            background: "linear-gradient(to right, #e8e0d6 0%, rgba(232,224,214,0.95) 8%, rgba(232,224,214,0.5) 18%, rgba(232,224,214,0) 28%)",
+            background: "linear-gradient(to right, var(--color-sand) 0%, rgba(232,224,214,0.95) 8%, rgba(232,224,214,0.5) 18%, rgba(232,224,214,0) 28%)",
           }}
         />
         <div
           style={{
             position: "absolute",
             inset: 0,
-            background: "linear-gradient(to bottom, #e8e0d6 0%, rgba(232,224,214,0) 8%, rgba(232,224,214,0) 92%, #e8e0d6 100%)",
+            background: "linear-gradient(to bottom, var(--color-sand) 0%, rgba(232,224,214,0) 8%, rgba(232,224,214,0) 92%, var(--color-sand) 100%)",
           }}
         />
       </div>

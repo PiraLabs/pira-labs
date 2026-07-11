@@ -87,7 +87,7 @@ export default function Glossario() {
 
       <Section variant="ink" paddingY="lg">
         <div className="max-w-3xl space-y-4">
-          <p className="font-body leading-relaxed" style={{ color: "#e8e0d6" }}>
+          <p className="font-body leading-relaxed" style={{ color: "var(--color-sand)" }}>
             Algumas palavras usadas em consultoria, transformação e tecnologia carregam décadas de uso impreciso. Quando a Pira Labs usa um termo, usa com definição própria. Esta página registra o que cada palavra significa aqui, e o que ela não significa.
           </p>
         </div>
@@ -105,10 +105,10 @@ export default function Glossario() {
               <span className="font-display text-off-white group-hover:text-orange transition-colors" style={{ fontSize: "clamp(20px, 2.5vw, 28px)", fontWeight: 500 }}>
                 {label}
               </span>
-              <span className="font-body leading-relaxed" style={{ fontSize: "15px", color: "#e8e0d6" }}>
+              <span className="font-body leading-relaxed" style={{ fontSize: "15px", color: "var(--color-sand)" }}>
                 {resumo}
               </span>
-              <span className="font-body font-semibold uppercase mt-1" style={{ fontSize: "0.75rem", letterSpacing: "0.14em", color: "#e8e0d6" }}>
+              <span className="font-body font-semibold uppercase mt-1" style={{ fontSize: "0.75rem", letterSpacing: "0.14em", color: "var(--color-sand)" }}>
                 Ler definição completa →
               </span>
             </Link>

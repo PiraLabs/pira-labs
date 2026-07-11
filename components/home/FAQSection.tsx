@@ -1,4 +1,4 @@
-/* HOME-10 · FAQ · fundo Ink #05262e
+/* HOME-10 · FAQ · fundo Ink var(--color-ink)
    details/summary nativo · zero JS · server component
    Perguntas como H3 (GEO) · Schema FAQPage inline
    Sem Ember (Eixo 4: sem fato único a destacar nesta seção;
@@ -7,9 +7,9 @@
 
 import { faqHome } from "@/lib/faq-home"
 
-const INK = "#05262e"
-const SAND = "#e8e0d6"
-const WHITE = "#F5F5F2"
+const INK = "var(--color-ink)"
+const SAND = "var(--color-sand)"
+const WHITE = "var(--color-white)"
 
 const faqs = faqHome
 

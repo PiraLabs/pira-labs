@@ -1,11 +1,11 @@
-/* HOME-10 · Manifesto · fundo White #F5F5F2
+/* HOME-10 · Manifesto · fundo White var(--color-white)
    Server component estático · único White pleno da home (respiro entre dois Ink)
    Frase única centralizada em escala DISPLAY (Eixo 3 + Eixo 7 manifesto curto)
    Sem Ember (Eixo 4: escala carrega, é momento de respiro)
    Visual: forma curta · schema slogan: forma completa (cinto e suspensório) */
 
-const WHITE = "#F5F5F2"
-const INK = "#05262e"
+const WHITE = "var(--color-white)"
+const INK = "var(--color-ink)"
 
 export function ManifestoSection() {
   return (

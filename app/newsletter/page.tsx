@@ -73,12 +73,12 @@ export default function NewsletterPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-start">
           {/* Coluna esquerda · ancoragem */}
           <div>
-            <h2 className="type-h2" style={{ color: "#05262e", marginBottom: "1.5rem" }}>
+            <h2 className="type-h2" style={{ color: "var(--color-ink)", marginBottom: "1.5rem" }}>
               O que a Pira Labs Consulting vê <span style={{ color: "#C4421A" }}>antes</span> de publicar.
             </h2>
             <p
               className="font-body"
-              style={{ color: "#05262e", fontSize: "18px", lineHeight: "1.6" }}
+              style={{ color: "var(--color-ink)", fontSize: "18px", lineHeight: "1.6" }}
             >
               O &ldquo;Antes, Pira&rdquo; do mês, os eventos em que estivemos, o que
               surgiu no trabalho com clientes e o que chegou cedo demais para virar

@@ -18,12 +18,12 @@ export function MediaKit({
 }: MediaKitProps) {
   return (
     <div className={className}>
-      <p className="font-body text-lg leading-relaxed mb-6" style={{ color: "#e8e0d6" }}>
+      <p className="font-body text-lg leading-relaxed mb-6" style={{ color: "var(--color-sand)" }}>
         Para entrevistas, palestras, eventos ou parcerias institucionais, escrever para{" "}
         <a
           href="mailto:inspira@piralabs.com.br"
           className="!text-white underline"
-          style={{ color: "#F5F5F2" }}
+          style={{ color: "var(--color-white)" }}
           aria-label="Enviar email para Pira Labs"
         >
           inspira@piralabs.com.br

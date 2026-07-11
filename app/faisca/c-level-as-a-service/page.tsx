@@ -49,10 +49,10 @@ const breadcrumbs = [
   { label: "C-level as a Service" },
 ];
 
-const INK   = "#05262e"
-const TEAL  = "#004757"
-const SAND  = "#e8e0d6"
-const WHITE = "#F5F5F2"
+const INK   = "var(--color-ink)"
+const TEAL  = "var(--color-teal)"
+const SAND  = "var(--color-sand)"
+const WHITE = "var(--color-white)"
 
 export default function CLevelPage() {
   return (
@@ -74,7 +74,7 @@ export default function CLevelPage() {
         <div className="mx-auto w-full max-w-[1280px] px-6 md:px-20 py-16 md:py-24">
           <h2 className="type-h1" style={{ color: WHITE, marginBottom: "40px" }}>
             C-level fracionado com{" "}
-            <span style={{ color: "#eb5c2e" }}>presença</span>{" "}
+            <span style={{ color: "var(--color-ember)" }}>presença</span>{" "}
             no processo
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12" style={{ maxWidth: "960px" }}>
@@ -132,7 +132,7 @@ export default function CLevelPage() {
                     href="https://www.instagram.com/pausapipa"
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={{ color: "#eb5c2e", textDecoration: "none", fontWeight: 400 }}
+                    style={{ color: "var(--color-ember)", textDecoration: "none", fontWeight: 400 }}
                   >
                     @pausapipa
                   </a>
@@ -152,11 +152,11 @@ export default function CLevelPage() {
                 <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 400, color: INK, marginBottom: "2px" }}>
                   Pipa: ateliê de confeitaria artesanal
                 </p>
-                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 300, color: "#05262e", marginBottom: "2px" }}>
+                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 300, color: "var(--color-ink)", marginBottom: "2px" }}>
                   São Paulo · Fevereiro a maio de 2025
                 </p>
               </div>
-              <p className="font-body" style={{ fontSize: "0.9375rem", fontWeight: 300, color: "#05262e", lineHeight: 1.75 }}>
+              <p className="font-body" style={{ fontSize: "0.9375rem", fontWeight: 300, color: "var(--color-ink)", lineHeight: 1.75 }}>
                 A Pipa chegou com um produto central forte e posicionamento ainda indefinido. O portfólio tinha escopo estreito, a precificação não refletia o valor percebido e a estrutura digital não sustentava o crescimento que o produto merecia.
               </p>
             </div>
@@ -174,7 +174,7 @@ export default function CLevelPage() {
                   "Estratégia de lançamento dos workshops temáticos de Páscoa",
                   "Acompanhamento quinzenal pós-lançamento",
                 ].map((item) => (
-                  <li key={item} className="font-body flex items-start gap-3" style={{ fontSize: "0.875rem", fontWeight: 300, color: "#05262e", lineHeight: 1.6 }}>
+                  <li key={item} className="font-body flex items-start gap-3" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-ink)", lineHeight: 1.6 }}>
                     <span style={{ color: INK, flexShrink: 0, marginTop: "2px" }}>·</span>
                     {item}
                   </li>
@@ -218,7 +218,7 @@ export default function CLevelPage() {
 
           {/* Depoimento secundário */}
           <div style={{ maxWidth: "720px", borderLeft: "2px solid rgba(5,38,46,0.12)", paddingLeft: "32px" }}>
-            <blockquote className="font-display" style={{ fontSize: "clamp(1rem, 1.8vw, 1.25rem)", fontWeight: 300, lineHeight: 1.6, color: "#05262e", margin: 0, padding: 0 }}>
+            <blockquote className="font-display" style={{ fontSize: "clamp(1rem, 1.8vw, 1.25rem)", fontWeight: 300, lineHeight: 1.6, color: "var(--color-ink)", margin: 0, padding: 0 }}>
               &ldquo;Como se todo aquele medo de empreender aliviasse. A Pira Labs apresenta possibilidades para encarar os desafios reais. É como se apresentasse o mapa do caminho das pedras, e ficasse mais fácil caminhar nessa jornada.&rdquo;
             </blockquote>
             <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 400, color: "#b0a596", marginTop: "12px" }}>
@@ -264,7 +264,7 @@ export default function CLevelPage() {
           </h2>
           <div style={{ maxWidth: "680px" }}>
             <p className="font-body" style={{ fontSize: "1rem", lineHeight: 1.75, fontWeight: 300, color: WHITE, marginBottom: "16px" }}>
-              O engajamento é desenhado por <span style={{ color: "#eb5c2e" }}>resultado</span>, com período, carga e critérios de verificação acordados antes do início. Sessões semanais até o primeiro marco acordado, quinzenais para acompanhamento e ajuste de rota.
+              O engajamento é desenhado por <span style={{ color: "var(--color-ember)" }}>resultado</span>, com período, carga e critérios de verificação acordados antes do início. Sessões semanais até o primeiro marco acordado, quinzenais para acompanhamento e ajuste de rota.
             </p>
             <p className="font-body" style={{ fontSize: "1rem", lineHeight: 1.75, fontWeight: 300, color: WHITE, marginBottom: "32px" }}>
               Quando o escopo exige continuidade, a extensão é pactuada antes do encerramento.

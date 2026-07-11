@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { FinalCTA } from '@/components/shared/FinalCTA'
 
+export const dynamic = 'force-static'
+
 export const metadata: Metadata = {
   title: 'Oxigênio IA Search | Pira Labs',
   description: 'Diagnóstico de presença em motores de IA. O que ChatGPT, Claude, Gemini e Perplexity respondem quando alguém pesquisa sobre o seu setor.',
@@ -92,7 +94,7 @@ export default function OxigenioIASearchPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <main>
 
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6', paddingTop: '6rem', paddingBottom: '0' }}>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', paddingTop: '6rem', paddingBottom: '0' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <ol className="flex items-center gap-2 flex-wrap">
             {[
@@ -118,7 +120,7 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S1 — HERO — Sand #e8e0d6
           ============================================================ */}
-      <section style={{ backgroundColor: '#e8e0d6', paddingTop: '3rem', paddingBottom: '6rem' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', paddingTop: '3rem', paddingBottom: '6rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-6"
@@ -129,7 +131,7 @@ export default function OxigenioIASearchPage() {
           <h1
             className="font-display font-semibold leading-tight mb-6"
             style={{
-              color: '#05262e',
+              color: 'var(--color-ink)',
               fontSize: 'clamp(2.375rem, 6.5vw, 4.5rem)', lineHeight: 1.05, letterSpacing: '-0.025em',
             }}
           >
@@ -137,7 +139,7 @@ export default function OxigenioIASearchPage() {
           </h1>
           <p
             className="font-body font-normal leading-relaxed mb-10 max-w-2xl"
-            style={{ color: '#05262e', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-ink)', fontSize: '1.125rem' }}
           >
             O Oxigênio IA Search é o diagnóstico que mostra o que ChatGPT, Claude,
             Gemini e Perplexity respondem quando alguém pesquisa sobre o seu setor,
@@ -150,15 +152,15 @@ export default function OxigenioIASearchPage() {
               href="/contato?origem=oxigenio-ia-search"
               className="font-body text-[13px] font-semibold uppercase tracking-wider px-6 py-3 inline-block"
               style={{
-                backgroundColor: '#eb5c2e',
-                color: '#F5F5F2',
+                backgroundColor: 'var(--color-ember)',
+                color: 'var(--color-white)',
               }}
             >
               Aplicar agora
             </a>
             <p
               className="font-body"
-              style={{ color: '#05262e', fontSize: '0.8125rem' }}
+              style={{ color: 'var(--color-ink)', fontSize: '0.8125rem' }}
             >
               5 vagas Fast · 3 vagas Full. Respondemos em até 1 dia útil.
             </p>
@@ -169,18 +171,18 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S2 — O QUE É E O QUE NÃO É — Ink #05262e
           ============================================================ */}
-      <section style={{ backgroundColor: '#05262e', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#e8e0d6' }}
+            style={{ color: 'var(--color-sand)' }}
           >
             Delimitação
           </p>
           <h2
             className="font-display font-semibold leading-tight mb-12"
             style={{
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -193,13 +195,13 @@ export default function OxigenioIASearchPage() {
             <div className="lg:pr-12" style={{ borderRight: '1px solid rgba(245,245,242,0.12)' }}>
               <p
                 className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-6"
-                style={{ color: '#e8e0d6' }}
+                style={{ color: 'var(--color-sand)' }}
               >
                 O que é
               </p>
               <p
                 className="font-body font-normal leading-relaxed mb-4"
-                style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
               >
                 O Oxigênio IA Search é um diagnóstico de presença em plataformas de
                 inteligência artificial: ChatGPT, Claude, Gemini e Perplexity. A Pira
@@ -210,13 +212,13 @@ export default function OxigenioIASearchPage() {
               </p>
               <p
                 className="font-body font-normal leading-relaxed mb-4"
-                style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
               >
                 Um estudo de Kamruzzaman, Nguyen e Kim, apresentado na EMNLP 2024, documentou um padrão consistente em modelos de linguagem de grande escala: em tarefas de recomendação e análise de mercado, esses modelos associam marcas globais estabelecidas a atributos positivos com frequência desproporcional, enquanto marcas locais aparecem em desvantagem. A leitura da Pira Labs a partir desse achado é direta: uma marca de serviços que não constrói sua presença nos motores de IA não disputa em igualdade com as que já têm visibilidade consolidada. A ausência não é neutra. É uma posição que outro ocupa.
               </p>
               <p
                 className="font-body font-normal leading-relaxed"
-                style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
               >
                 O produto termina com{' '}
                 <strong style={{ fontWeight: 600 }}>evidência literal, não com impressão.</strong>{' '}
@@ -229,13 +231,13 @@ export default function OxigenioIASearchPage() {
             <div className="lg:pl-12">
               <p
                 className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-6"
-                style={{ color: '#e8e0d6' }}
+                style={{ color: 'var(--color-sand)' }}
               >
                 O que não é
               </p>
               <p
                 className="font-body font-normal leading-relaxed"
-                style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+                style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
               >
                 <strong style={{ fontWeight: 600 }}>O Oxigênio IA Search não é SEO
                 técnico.</strong> Não otimiza meta tags, não rastreia backlinks e não
@@ -253,18 +255,18 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S3 — PARA QUEM — Teal #004757
           ============================================================ */}
-      <section style={{ backgroundColor: '#004757', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#e8e0d6' }}
+            style={{ color: 'var(--color-sand)' }}
           >
             Qualificação
           </p>
           <h2
             className="font-display font-semibold leading-tight mb-8"
             style={{
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -272,7 +274,7 @@ export default function OxigenioIASearchPage() {
           </h2>
           <p
             className="font-body font-normal leading-relaxed mb-12 max-w-3xl"
-            style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
           >
             Um estudo da Meta em parceria com a Fundação Dom Cabral, de 2026,
             identificou que 68,3% das grandes empresas e multinacionais analisadas
@@ -288,14 +290,14 @@ export default function OxigenioIASearchPage() {
             <div>
               <p
                 className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-8"
-                style={{ color: '#e8e0d6' }}
+                style={{ color: 'var(--color-sand)' }}
               >
                 Faz sentido para quem
               </p>
               <div className="flex flex-col gap-6">
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
                 >
                   Você sente que a empresa não aparece onde o cliente pesquisa, mas{' '}
                   <strong style={{ fontWeight: 600 }}>não tem evidência concreta</strong>{' '}
@@ -303,7 +305,7 @@ export default function OxigenioIASearchPage() {
                 </p>
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
                 >
                   Você investiu em site, conteúdo ou presença digital e{' '}
                   <strong style={{ fontWeight: 600 }}>não consegue explicar por que
@@ -312,7 +314,7 @@ export default function OxigenioIASearchPage() {
                 </p>
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
                 >
                   Você está em movimento: rebrand, novo produto, expansão de setor.{' '}
                   <strong style={{ fontWeight: 600 }}>Quer saber de qual ponto está
@@ -324,21 +326,21 @@ export default function OxigenioIASearchPage() {
             <div>
               <p
                 className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-8"
-                style={{ color: '#e8e0d6' }}
+                style={{ color: 'var(--color-sand)' }}
               >
                 Não faz sentido para quem
               </p>
               <div className="flex flex-col gap-6">
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
                 >
                   Você ainda não tem ICP minimamente definido. Sem esse recorte, as
                   queries não têm objeto e o diagnóstico não tem critério de avaliação.
                 </p>
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
                 >
                   Você não tem presença pública mínima: nenhum site, nenhum conteúdo
                   indexado, nenhuma menção verificável. O diagnóstico leria ausência
@@ -346,7 +348,7 @@ export default function OxigenioIASearchPage() {
                 </p>
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
                 >
                   Você está buscando execução imediata: alguém que crie conteúdo, ajuste
                   o site ou gerencie as suas redes. O Oxigênio IA Search não executa.
@@ -354,7 +356,7 @@ export default function OxigenioIASearchPage() {
                 </p>
                 <p
                   className="font-body font-normal leading-relaxed"
-                  style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
                 >
                   Você não pretende fazer nada com o resultado. O diagnóstico termina em
                   próximos passos específicos. Se não há intenção de agir, o investimento
@@ -369,18 +371,18 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S4 — FAST OU FULL — Ink #05262e
           ============================================================ */}
-      <section style={{ backgroundColor: '#05262e', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#e8e0d6' }}
+            style={{ color: 'var(--color-sand)' }}
           >
             Versões
           </p>
           <h2
             className="font-display font-semibold leading-tight mb-8"
             style={{
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -388,7 +390,7 @@ export default function OxigenioIASearchPage() {
           </h2>
           <p
             className="font-body font-normal leading-relaxed mb-12 max-w-3xl"
-            style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
           >
             No Oxigênio IA Search, a diferença entre a versão Fast e a versão Full não
             é qualidade. É profundidade e horizonte. O Fast entrega o que o seu ICP
@@ -400,7 +402,7 @@ export default function OxigenioIASearchPage() {
           </p>
           <p
             className="font-body font-normal leading-relaxed mb-10 max-w-3xl"
-            style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
           >
             Se você está mapeando o terreno pela primeira vez, o Fast resolve. Se você
             já sabe que tem um concorrente ganhando espaço que deveria ser seu, o Full
@@ -411,7 +413,7 @@ export default function OxigenioIASearchPage() {
             <table style={{ width: '100%', borderCollapse: 'collapse' }}>
               <caption
                 className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-left mb-4"
-                style={{ color: '#e8e0d6', captionSide: 'top', paddingBottom: '1rem' }}
+                style={{ color: 'var(--color-sand)', captionSide: 'top', paddingBottom: '1rem' }}
               >
                 Comparativo Fast e Full
               </caption>
@@ -419,17 +421,17 @@ export default function OxigenioIASearchPage() {
                 <tr>
                   <th
                     className="font-body font-normal text-left py-3 pr-8"
-                    style={{ color: '#e8e0d6', fontSize: '0.875rem', borderBottom: '1px solid rgba(245,245,242,0.12)', width: '35%' }}
+                    style={{ color: 'var(--color-sand)', fontSize: '0.875rem', borderBottom: '1px solid rgba(245,245,242,0.12)', width: '35%' }}
                   />
                   <th
                     className="font-body font-semibold text-left py-3 pr-8"
-                    style={{ color: '#F5F5F2', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                    style={{ color: 'var(--color-white)', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                   >
                     Fast
                   </th>
                   <th
                     className="font-body font-semibold text-left py-3"
-                    style={{ color: '#e8e0d6', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                    style={{ color: 'var(--color-sand)', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                   >
                     Full
                   </th>
@@ -448,19 +450,19 @@ export default function OxigenioIASearchPage() {
                   <tr key={i}>
                     <td
                       className="font-body font-normal py-4 pr-8"
-                      style={{ color: '#e8e0d6', fontSize: '0.875rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                      style={{ color: 'var(--color-sand)', fontSize: '0.875rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                     >
                       {label}
                     </td>
                     <td
                       className="font-body font-normal py-4 pr-8"
-                      style={{ color: '#F5F5F2', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                      style={{ color: 'var(--color-white)', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                     >
                       {fast}
                     </td>
                     <td
                       className="font-body font-normal py-4"
-                      style={{ color: '#F5F5F2', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                      style={{ color: 'var(--color-white)', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                     >
                       {full}
                     </td>
@@ -471,7 +473,7 @@ export default function OxigenioIASearchPage() {
           </div>
           <p
             className="font-body font-normal mt-8"
-            style={{ color: '#e8e0d6', fontSize: '0.8125rem' }}
+            style={{ color: 'var(--color-sand)', fontSize: '0.8125rem' }}
           >
             Dúvida entre Fast e Full? Diga no formulário. Na confirmação, indicamos
             qual faz mais sentido para o seu contexto.
@@ -482,7 +484,7 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S5 — COMO FUNCIONA — Sand #e8e0d6
           ============================================================ */}
-      <section style={{ backgroundColor: '#e8e0d6', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
@@ -493,7 +495,7 @@ export default function OxigenioIASearchPage() {
           <h2
             className="font-display font-semibold leading-tight mb-16"
             style={{
-              color: '#05262e',
+              color: 'var(--color-ink)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -544,13 +546,13 @@ export default function OxigenioIASearchPage() {
                 <div>
                   <p
                     className="font-display font-normal mb-2"
-                    style={{ color: '#05262e', fontSize: '1.125rem' }}
+                    style={{ color: 'var(--color-ink)', fontSize: '1.125rem' }}
                   >
                     {titulo}
                   </p>
                   <p
                     className="font-body font-normal leading-relaxed"
-                    style={{ color: '#05262e', fontSize: '1.125rem' }}
+                    style={{ color: 'var(--color-ink)', fontSize: '1.125rem' }}
                   >
                     {corpo}
                   </p>
@@ -564,18 +566,18 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S6 — QUEM CONDUZ — Ink #05262e
           ============================================================ */}
-      <section style={{ backgroundColor: '#05262e', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#e8e0d6' }}
+            style={{ color: 'var(--color-sand)' }}
           >
             Execução direta
           </p>
           <h2
             className="font-display font-semibold leading-tight mb-8"
             style={{
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -583,7 +585,7 @@ export default function OxigenioIASearchPage() {
           </h2>
           <p
             className="font-body font-normal leading-relaxed mb-12 max-w-3xl"
-            style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
           >
             <strong style={{ fontWeight: 600 }}>Não há equipe intermediária.</strong>{' '}
             Gabriela Aguiar e Celso Rielli conduzem a execução do diagnóstico e
@@ -592,7 +594,7 @@ export default function OxigenioIASearchPage() {
           </p>
           <p
             className="font-body font-normal leading-relaxed mb-16 max-w-3xl"
-            style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
           >
             A Pira Labs é uma consultoria boutique que usa o Creative Business
             Turnaround para nomear sua forma de atuação: aplicar a inteligência do
@@ -605,19 +607,19 @@ export default function OxigenioIASearchPage() {
             <div>
               <p
                 className="font-display font-normal mb-1"
-                style={{ color: '#F5F5F2', fontSize: '1.375rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.375rem' }}
               >
                 Gabriela Aguiar
               </p>
               <p
                 className="font-body font-semibold uppercase tracking-wider mb-4"
-                style={{ color: '#e8e0d6', fontSize: '0.8125rem' }}
+                style={{ color: 'var(--color-sand)', fontSize: '0.8125rem' }}
               >
                 CEO e Co-founder
               </p>
               <p
                 className="font-body font-normal leading-relaxed"
-                style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
               >
                 MIT Universal AI Foundational Modules (em andamento, 2026). Docente em
                 educação executiva. Responsável pela leitura institucional e de
@@ -630,19 +632,19 @@ export default function OxigenioIASearchPage() {
             <div>
               <p
                 className="font-display font-normal mb-1"
-                style={{ color: '#F5F5F2', fontSize: '1.375rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.375rem' }}
               >
                 Celso Rielli
               </p>
               <p
                 className="font-body font-semibold uppercase tracking-wider mb-4"
-                style={{ color: '#e8e0d6', fontSize: '0.8125rem' }}
+                style={{ color: 'var(--color-sand)', fontSize: '0.8125rem' }}
               >
                 COO e Co-founder
               </p>
               <p
                 className="font-body font-normal leading-relaxed"
-                style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
               >
                 MIT Applied AI Certificate Program (em andamento, 2026). MBA Insper.
                 Bacharelando em Direito (Mackenzie). Responsável pela leitura de
@@ -656,7 +658,7 @@ export default function OxigenioIASearchPage() {
             <a
               href="/sobre"
               className="font-body font-normal underline"
-              style={{ color: '#e8e0d6', fontSize: '0.9375rem' }}
+              style={{ color: 'var(--color-sand)', fontSize: '0.9375rem' }}
             >
               Saiba mais sobre os fundadores
             </a>
@@ -668,18 +670,18 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S7 — APLICAR — Ink #05262e
           ============================================================ */}
-      <section style={{ backgroundColor: '#05262e', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#e8e0d6' }}
+            style={{ color: 'var(--color-sand)' }}
           >
             Próximo passo
           </p>
           <h2
             className="font-display font-semibold leading-tight mb-12"
             style={{
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -689,7 +691,7 @@ export default function OxigenioIASearchPage() {
             <table style={{ width: '100%', borderCollapse: 'collapse', maxWidth: '36rem' }}>
               <caption
                 className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] text-left"
-                style={{ color: '#e8e0d6', captionSide: 'top', paddingBottom: '1rem' }}
+                style={{ color: 'var(--color-sand)', captionSide: 'top', paddingBottom: '1rem' }}
               >
                 Resumo das versões
               </caption>
@@ -698,13 +700,13 @@ export default function OxigenioIASearchPage() {
                   <th style={{ borderBottom: '1px solid rgba(245,245,242,0.12)', paddingBottom: '0.75rem', width: '40%' }} />
                   <th
                     className="font-body font-semibold text-left pb-3"
-                    style={{ color: '#F5F5F2', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                    style={{ color: 'var(--color-white)', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                   >
                     Fast
                   </th>
                   <th
                     className="font-body font-semibold text-left pb-3 pl-6"
-                    style={{ color: '#e8e0d6', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                    style={{ color: 'var(--color-sand)', fontSize: '1.125rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                   >
                     Full
                   </th>
@@ -719,19 +721,19 @@ export default function OxigenioIASearchPage() {
                   <tr key={i}>
                     <td
                       className="font-body font-normal py-3 pr-6"
-                      style={{ color: '#e8e0d6', fontSize: '0.875rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                      style={{ color: 'var(--color-sand)', fontSize: '0.875rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                     >
                       {label}
                     </td>
                     <td
                       className="font-body font-normal py-3 pr-6"
-                      style={{ color: '#F5F5F2', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                      style={{ color: 'var(--color-white)', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                     >
                       {fast}
                     </td>
                     <td
                       className="font-body font-normal py-3 pl-6"
-                      style={{ color: '#F5F5F2', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
+                      style={{ color: 'var(--color-white)', fontSize: '0.9375rem', borderBottom: '1px solid rgba(245,245,242,0.12)' }}
                     >
                       {full}
                     </td>
@@ -745,15 +747,15 @@ export default function OxigenioIASearchPage() {
               href="/contato?origem=oxigenio-ia-search"
               className="font-body text-[13px] font-semibold uppercase tracking-wider px-8 py-4 inline-block"
               style={{
-                backgroundColor: '#eb5c2e',
-                color: '#F5F5F2',
+                backgroundColor: 'var(--color-ember)',
+                color: 'var(--color-white)',
               }}
             >
               Aplicar agora
             </a>
             <p
               className="font-body font-normal"
-              style={{ color: '#e8e0d6', fontSize: '0.8125rem' }}
+              style={{ color: 'var(--color-sand)', fontSize: '0.8125rem' }}
             >
               Quanto mais contexto você compartilhar na aplicação, mais útil é a
               primeira resposta. Se o seu caso não encaixa no escopo, dizemos antes
@@ -766,18 +768,18 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S8 — TRÊS CAMINHOS — Teal #004757
           ============================================================ */}
-      <section style={{ backgroundColor: '#004757', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#e8e0d6' }}
+            style={{ color: 'var(--color-sand)' }}
           >
             Depois do diagnóstico
           </p>
           <h2
             className="font-display font-semibold leading-tight mb-6"
             style={{
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -786,7 +788,7 @@ export default function OxigenioIASearchPage() {
           </h2>
           <p
             className="font-body font-normal leading-relaxed mb-12 max-w-3xl"
-            style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+            style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
           >
             A sessão de leitura não fecha o ciclo: ela abre a rota. O que fazer
             depois depende do que o diagnóstico encontrou.
@@ -817,13 +819,13 @@ export default function OxigenioIASearchPage() {
               >
                 <p
                   className="font-display font-normal mb-3"
-                  style={{ color: '#F5F5F2', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-white)', fontSize: '1.125rem' }}
                 >
                   <strong style={{ fontWeight: 600 }}>{titulo}</strong>
                 </p>
                 <p
                   className="font-body font-normal leading-relaxed max-w-3xl"
-                  style={{ color: '#e8e0d6', fontSize: '1.125rem' }}
+                  style={{ color: 'var(--color-sand)', fontSize: '1.125rem' }}
                 >
                   {corpo}
                 </p>
@@ -836,7 +838,7 @@ export default function OxigenioIASearchPage() {
       {/* ============================================================
           S9 — FAQ — Sand #e8e0d6
           ============================================================ */}
-      <section style={{ backgroundColor: '#e8e0d6', paddingTop: '5rem', paddingBottom: '5rem' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
@@ -847,7 +849,7 @@ export default function OxigenioIASearchPage() {
           <h2
             className="font-display font-semibold leading-tight mb-12"
             style={{
-              color: '#05262e',
+              color: 'var(--color-ink)',
               fontSize: 'clamp(1.875rem, 4.4vw, 3rem)', lineHeight: 1.1, letterSpacing: '-0.02em',
             }}
           >
@@ -890,13 +892,13 @@ export default function OxigenioIASearchPage() {
               >
                 <summary
                   className="font-display font-normal cursor-pointer list-none py-5"
-                  style={{ color: '#05262e', fontSize: '1.0625rem' }}
+                  style={{ color: 'var(--color-ink)', fontSize: '1.0625rem' }}
                 >
                   {pergunta}
                 </summary>
                 <p
                   className="font-body font-normal leading-relaxed pb-6"
-                  style={{ color: '#05262e', fontSize: '1.125rem', maxWidth: '48rem' }}
+                  style={{ color: 'var(--color-ink)', fontSize: '1.125rem', maxWidth: '48rem' }}
                 >
                   {resposta}
                 </p>

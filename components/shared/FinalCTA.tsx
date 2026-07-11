@@ -18,9 +18,9 @@ export function FinalCTA({
   className = "",
   theme = "dark",
 }: FinalCTAProps) {
-  const bg      = theme === "light" ? "#e8e0d6" : "#05262e"
-  const headingColor = theme === "light" ? "#05262e" : "#F5F5F2"
-  const microColor   = theme === "light" ? "#1A5568" : "#e8e0d6"
+  const bg      = theme === "light" ? "var(--color-sand)" : "var(--color-ink)"
+  const headingColor = theme === "light" ? "var(--color-ink)" : "var(--color-white)"
+  const microColor   = theme === "light" ? "#1A5568" : "var(--color-sand)"
   const ctaVariant   = "primary" as const
   const ctaTheme     = theme === "light" ? "light" : "dark" as const
 

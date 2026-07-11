@@ -43,7 +43,7 @@ export default function NewsletterForm() {
       <div className="max-w-xl">
         <p
           className="font-body"
-          style={{ color: "#05262e", fontSize: "18px", lineHeight: "1.6" }}
+          style={{ color: "var(--color-ink)", fontSize: "18px", lineHeight: "1.6" }}
         >
           Falta um passo. Enviamos um e-mail de confirmação. Clique no link para
           concluir sua inscrição.
@@ -62,10 +62,10 @@ export default function NewsletterForm() {
 
   const inputStyle: React.CSSProperties = {
     width: "100%",
-    backgroundColor: "#F5F5F2",
-    border: "1px solid #05262e",
+    backgroundColor: "var(--color-white)",
+    border: "1px solid var(--color-ink)",
     borderRadius: "0",
-    color: "#05262e",
+    color: "var(--color-ink)",
     fontSize: "16px",
     padding: "0.75rem 1rem",
     outline: "none",
@@ -150,7 +150,7 @@ export default function NewsletterForm() {
             required
             style={{
               marginTop: "3px",
-              accentColor: "#eb5c2e",
+              accentColor: "var(--color-ember)",
               width: "16px",
               height: "16px",
               flexShrink: 0,
@@ -161,7 +161,7 @@ export default function NewsletterForm() {
             className="font-body"
             style={{
               fontSize: "14px",
-              color: "#05262e",
+              color: "var(--color-ink)",
               lineHeight: "1.55",
               cursor: "pointer",
             }}
@@ -201,8 +201,8 @@ export default function NewsletterForm() {
             fontSize: "15px",
             letterSpacing: "0.14em",
             padding: "0.75rem 1.5rem",
-            backgroundColor: checked && email ? "#eb5c2e" : "#b0a596",
-            color: "#F5F5F2",
+            backgroundColor: checked && email ? "var(--color-ember)" : "#b0a596",
+            color: "var(--color-white)",
             border: "none",
             borderRadius: "0",
             minHeight: "44px",

@@ -64,13 +64,13 @@ export default function ContatoPage() {
 
       {/* CONTATO-2 + 3 · Texto introdutório + Formulário Fillout */}
       <Section variant="ink" paddingY="lg">
-        <p className="font-body mb-8 max-w-xl" style={{ color: '#e8e0d6' }}>
+        <p className="font-body mb-8 max-w-xl" style={{ color: 'var(--color-sand)' }}>
           Quanto mais contexto você compartilhar agora, mais útil é a resposta.
         </p>
         <Suspense
           fallback={
             <div className="p-10 text-center" style={{ border: "1px solid rgba(245,245,242,0.12)" }}>
-              <p className="font-body text-sm" style={{ color: "#e8e0d6" }}>
+              <p className="font-body text-sm" style={{ color: "var(--color-sand)" }}>
                 Carregando formulário...
               </p>
             </div>
@@ -82,7 +82,7 @@ export default function ContatoPage() {
 
       {/* CONTATO-4 · Contato direto */}
       <Section variant="ink" paddingY="lg">
-        <h2 className="type-h3" style={{ color: '#F5F5F2', marginBottom: '2rem' }}>
+        <h2 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '2rem' }}>
           Contato direto
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
@@ -94,7 +94,7 @@ export default function ContatoPage() {
             <a
               href={`mailto:${SOCIAL.EMAIL}`}
               className="font-body transition-colors"
-              style={{ color: '#F5F5F2' }}
+              style={{ color: 'var(--color-white)' }}
               aria-label="Enviar email para a Pira Labs"
             >
               {SOCIAL.EMAIL}
@@ -106,7 +106,7 @@ export default function ContatoPage() {
             <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: '#b0a596' }}>
               Localização
             </p>
-            <p className="font-body" style={{ color: '#F5F5F2' }}>São Paulo, Brasil</p>
+            <p className="font-body" style={{ color: 'var(--color-white)' }}>São Paulo, Brasil</p>
           </div>
 
           {/* LinkedIn */}
@@ -121,7 +121,7 @@ export default function ContatoPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm font-body transition-colors"
-                  style={{ color: '#e8e0d6' }}
+                  style={{ color: 'var(--color-sand)' }}
                   aria-label="LinkedIn da Pira Labs (abre em nova aba)"
                 >
                   Pira Labs
@@ -134,7 +134,7 @@ export default function ContatoPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm font-body transition-colors"
-                  style={{ color: '#e8e0d6' }}
+                  style={{ color: 'var(--color-sand)' }}
                   aria-label="LinkedIn de Gabriela Aguiar (abre em nova aba)"
                 >
                   Gabriela Aguiar
@@ -147,7 +147,7 @@ export default function ContatoPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm font-body transition-colors"
-                  style={{ color: '#e8e0d6' }}
+                  style={{ color: 'var(--color-sand)' }}
                   aria-label="LinkedIn de Celso Rielli (abre em nova aba)"
                 >
                   Celso Rielli

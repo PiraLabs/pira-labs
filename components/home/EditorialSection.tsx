@@ -1,17 +1,17 @@
 import Link from 'next/link'
 import { buscarPostsSubstack } from "@/lib/substack-rss"
 
-/* HOME-9 · Antes, Pira · fundo Teal #004757
+/* HOME-9 · Antes, Pira · fundo Teal var(--color-teal)
    Server component async · fetch RSS via lib/substack-rss (revalidate 3600)
    Sem imagem decorativa (Eixo 2) · sem posts hardcoded (v15: não inventar)
-   Hover por CSS puro · um Ember: a vírgula de "Antes, Pira" (#eb5c2e sobre Teal)
+   Hover por CSS puro · um Ember: a vírgula de "Antes, Pira" (var(--color-ember) sobre Teal)
    Fallback feed vazio: sem cards, só link do Substack */
 
-const TEAL = "#004757"
-const WHITE = "#F5F5F2"
-const SAND = "#e8e0d6"
+const TEAL = "var(--color-teal)"
+const WHITE = "var(--color-white)"
+const SAND = "var(--color-sand)"
 const TAUPE = "#b0a596"
-const EMBER = "#eb5c2e"
+const EMBER = "var(--color-ember)"
 
 export async function EditorialSection() {
   const posts = await buscarPostsSubstack(4)

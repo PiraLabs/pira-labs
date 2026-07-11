@@ -35,7 +35,7 @@ export function LogoVideo({ hasVideo = false, className = "" }: LogoVideoProps) 
 
   return (
     <div
-      className={`relative overflow-hidden rounded-lg bg-deep-teal ${className}`}
+      className={`relative overflow-hidden rounded-lg bg-ink ${className}`}
       style={{ aspectRatio: "16/9" }}
     >
       {showVideo ? (

@@ -7,7 +7,7 @@ export function HeroSection() {
       id="hero"
       aria-label="Pira Labs · Creative Business Turnaround"
       style={{
-        backgroundColor: '#e8e0d6',
+        backgroundColor: 'var(--color-sand)',
         position: 'relative',
         overflow: 'hidden',
         minHeight: 'clamp(480px, 60vw, 680px)',
@@ -32,7 +32,7 @@ export function HeroSection() {
           <h1
             className="font-display"
             style={{
-              color: '#05262e',
+              color: 'var(--color-ink)',
               fontSize: 'clamp(54px, 10.9vw, 120px)',
               lineHeight: 1.0,
               letterSpacing: '-0.035em',
@@ -48,7 +48,7 @@ export function HeroSection() {
           <p
             className="font-body"
             style={{
-              color: '#05262e',
+              color: 'var(--color-ink)',
               fontSize: '18px',
               lineHeight: 1.6,
               marginBottom: '20px',

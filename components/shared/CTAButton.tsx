@@ -37,7 +37,7 @@ export function CTAButton({
 
   const getTertiaryColor = () => {
     if (variant !== 'tertiary') return undefined
-    return theme === 'dark' ? '#e8e0d6' : '#1A5568'
+    return theme === 'dark' ? 'var(--color-sand)' : '#1A5568'
   }
 
   const content = (

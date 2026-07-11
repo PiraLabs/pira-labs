@@ -1,5 +1,5 @@
-const INK     = "#05262e"
-const SAND    = "#e8e0d6"
+const INK     = "var(--color-ink)"
+const SAND    = "var(--color-sand)"
 const TEALMID = "#1A5568"
 
 const SIGNALS = [

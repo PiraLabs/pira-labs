@@ -63,17 +63,17 @@ export default function PoliticaPrivacidadePage() {
       </Section>
 
       <Section variant="ink" paddingY="lg">
-        <div className="max-w-2xl font-body leading-relaxed space-y-8" style={{ color: "#e8e0d6" }}>
+        <div className="max-w-2xl font-body leading-relaxed space-y-8" style={{ color: "var(--color-sand)" }}>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>1. Quem somos</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>1. Quem somos</h2>
             <p className="mb-4">
               A Pira Labs é uma consultoria especializada em Creative Business Turnaround
               para empresas de serviços. Operamos em conformidade com a Lei Geral de Proteção de
               Dados Pessoais (Lei nº 13.709/2018, LGPD).
             </p>
-            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "#004757", color: "#e8e0d6" }}>
-              <p className="font-semibold" style={{ color: "#F5F5F2" }}>Controladora dos dados:</p>
+            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "var(--color-teal)", color: "var(--color-sand)" }}>
+              <p className="font-semibold" style={{ color: "var(--color-white)" }}>Controladora dos dados:</p>
               <p>Pira Labs Consultoria Ltda.</p>
               <p>CNPJ: 46.954.891/0001-16</p>
               <p>Rua Curuzu, 117, Alto da Lapa, São Paulo/SP, CEP 05084-020</p>
@@ -83,7 +83,7 @@ export default function PoliticaPrivacidadePage() {
                 <a
                   href="mailto:inspira@piralabs.com.br"
                   className="underline transition-colors"
-                  style={{ color: "#e8e0d6" }}
+                  style={{ color: "var(--color-sand)" }}
                 >
                   inspira@piralabs.com.br
                 </a>
@@ -92,10 +92,10 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-4" style={{ color: "#F5F5F2" }}>2. Dados que coletamos</h2>
+            <h2 className="type-h3 mb-4" style={{ color: "var(--color-white)" }}>2. Dados que coletamos</h2>
             <div className="space-y-5">
               <div>
-                <h3 className="font-semibold mb-2" style={{ color: "#F5F5F2", fontSize: "1rem" }}>
+                <h3 className="font-semibold mb-2" style={{ color: "var(--color-white)", fontSize: "1rem" }}>
                   2.1 Dados fornecidos diretamente por você
                 </h3>
                 <p className="mb-2">
@@ -112,7 +112,7 @@ export default function PoliticaPrivacidadePage() {
                 </p>
               </div>
               <div>
-                <h3 className="font-semibold mb-2" style={{ color: "#F5F5F2", fontSize: "1rem" }}>
+                <h3 className="font-semibold mb-2" style={{ color: "var(--color-white)", fontSize: "1rem" }}>
                   2.2 Dados coletados automaticamente
                 </h3>
                 <p className="mb-2">
@@ -132,7 +132,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>3. Como usamos seus dados</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>3. Como usamos seus dados</h2>
             <ul className="space-y-1 list-disc list-inside mb-4">
               <li>Responder às suas mensagens e solicitações de contato</li>
               <li>Analisar o desempenho e a usabilidade do site</li>
@@ -146,16 +146,16 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-4" style={{ color: "#F5F5F2" }}>4. Cookies</h2>
+            <h2 className="type-h3 mb-4" style={{ color: "var(--color-white)" }}>4. Cookies</h2>
             <p className="mb-4">Utilizamos os seguintes cookies:</p>
             <div className="overflow-x-auto mb-4">
               <table className="w-full text-sm border-collapse">
                 <thead>
                   <tr style={{ borderBottom: "1px solid rgba(245,245,242,0.12)" }}>
-                    <th className="text-left py-3 pr-4 font-medium" style={{ color: "#F5F5F2" }}>Cookie</th>
-                    <th className="text-left py-3 pr-4 font-medium" style={{ color: "#F5F5F2" }}>Tipo</th>
-                    <th className="text-left py-3 pr-4 font-medium" style={{ color: "#F5F5F2" }}>Finalidade</th>
-                    <th className="text-left py-3 font-medium" style={{ color: "#F5F5F2" }}>Duração</th>
+                    <th className="text-left py-3 pr-4 font-medium" style={{ color: "var(--color-white)" }}>Cookie</th>
+                    <th className="text-left py-3 pr-4 font-medium" style={{ color: "var(--color-white)" }}>Tipo</th>
+                    <th className="text-left py-3 pr-4 font-medium" style={{ color: "var(--color-white)" }}>Finalidade</th>
+                    <th className="text-left py-3 font-medium" style={{ color: "var(--color-white)" }}>Duração</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -186,7 +186,7 @@ export default function PoliticaPrivacidadePage() {
             </div>
             <p className="mb-2">
               Você pode gerenciar suas preferências de cookies a qualquer momento pela nossa{" "}
-              <Link href="/cookies" className="underline transition-colors" style={{ color: "#e8e0d6" }}>
+              <Link href="/cookies" className="underline transition-colors" style={{ color: "var(--color-sand)" }}>
                 Política de Cookies
               </Link>
               .
@@ -198,21 +198,21 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               5. Compartilhamento de dados
             </h2>
             <p className="mb-3">Seus dados podem ser compartilhados com:</p>
             <ul className="space-y-2 list-disc list-inside mb-3">
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Fillout</strong> (fillout.com): plataforma de
+                <strong style={{ color: "var(--color-white)" }}>Fillout</strong> (fillout.com): plataforma de
                 formulários que processa as submissões de contato
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Google</strong> (analytics.google.com): análise
+                <strong style={{ color: "var(--color-white)" }}>Google</strong> (analytics.google.com): análise
                 de tráfego via Google Analytics
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Vercel</strong> (vercel.com): infraestrutura de
+                <strong style={{ color: "var(--color-white)" }}>Vercel</strong> (vercel.com): infraestrutura de
                 hospedagem do site
               </li>
             </ul>
@@ -224,7 +224,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               6. Base legal para o tratamento
             </h2>
             <p className="mb-3">
@@ -232,46 +232,46 @@ export default function PoliticaPrivacidadePage() {
             </p>
             <ul className="space-y-2 list-disc list-inside">
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Execução de contrato ou procedimentos preliminares</strong>{" "}
+                <strong style={{ color: "var(--color-white)" }}>Execução de contrato ou procedimentos preliminares</strong>{" "}
                 (art. 7º, V): para responder às suas solicitações de contato, pois o preenchimento do formulário representa procedimento preliminar à eventual contratação
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Consentimento</strong> (art. 7º, I): para
+                <strong style={{ color: "var(--color-white)" }}>Consentimento</strong> (art. 7º, I): para
                 cookies analíticos e comunicações opcionais, coletado via banner de cookies, podendo ser revogado a qualquer momento
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Legítimo interesse</strong> (art. 7º, IX): para
+                <strong style={{ color: "var(--color-white)" }}>Legítimo interesse</strong> (art. 7º, IX): para
                 análise de desempenho do site e melhoria da experiência, desde que não prevaleçam interesses ou direitos fundamentais do titular
               </li>
             </ul>
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>7. Seus direitos</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>7. Seus direitos</h2>
             <p className="mb-3">Como titular dos dados, você tem direito a:</p>
             <ul className="space-y-2 list-disc list-inside mb-3">
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Confirmar</strong> a existência de tratamento
+                <strong style={{ color: "var(--color-white)" }}>Confirmar</strong> a existência de tratamento
                 dos seus dados
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Acessar</strong> os dados que mantemos sobre
+                <strong style={{ color: "var(--color-white)" }}>Acessar</strong> os dados que mantemos sobre
                 você
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Corrigir</strong> dados incompletos, inexatos ou
+                <strong style={{ color: "var(--color-white)" }}>Corrigir</strong> dados incompletos, inexatos ou
                 desatualizados
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Solicitar a anonimização, bloqueio ou eliminação</strong>{" "}
+                <strong style={{ color: "var(--color-white)" }}>Solicitar a anonimização, bloqueio ou eliminação</strong>{" "}
                 de dados desnecessários ou tratados em desconformidade
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Revogar o consentimento</strong> a qualquer
+                <strong style={{ color: "var(--color-white)" }}>Revogar o consentimento</strong> a qualquer
                 momento, sem prejuízo à licitude dos tratamentos anteriores
               </li>
               <li>
-                <strong style={{ color: "#F5F5F2" }}>Solicitar a portabilidade</strong> dos seus
+                <strong style={{ color: "var(--color-white)" }}>Solicitar a portabilidade</strong> dos seus
                 dados
               </li>
             </ul>
@@ -280,7 +280,7 @@ export default function PoliticaPrivacidadePage() {
               <a
                 href="mailto:inspira@piralabs.com.br"
                 className="underline transition-colors"
-                style={{ color: "#e8e0d6" }}
+                style={{ color: "var(--color-sand)" }}
               >
                 inspira@piralabs.com.br
               </a>
@@ -289,13 +289,13 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-4" style={{ color: "#F5F5F2" }}>8. Retenção dos dados</h2>
+            <h2 className="type-h3 mb-4" style={{ color: "var(--color-white)" }}>8. Retenção dos dados</h2>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse">
                 <thead>
                   <tr style={{ borderBottom: "1px solid rgba(245,245,242,0.12)" }}>
-                    <th className="text-left py-3 pr-6 font-medium" style={{ color: "#F5F5F2" }}>Dado</th>
-                    <th className="text-left py-3 font-medium" style={{ color: "#F5F5F2" }}>
+                    <th className="text-left py-3 pr-6 font-medium" style={{ color: "var(--color-white)" }}>Dado</th>
+                    <th className="text-left py-3 font-medium" style={{ color: "var(--color-white)" }}>
                       Prazo de retenção
                     </th>
                   </tr>
@@ -324,7 +324,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>9. Segurança</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>9. Segurança</h2>
             <p className="mb-3">
               Adotamos medidas técnicas e organizacionais adequadas para proteger seus dados contra
               acesso não autorizado, perda, alteração ou divulgação indevida. Isso inclui:
@@ -340,7 +340,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>10. Links externos</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>10. Links externos</h2>
             <p>
               Nosso site pode conter links para outros sites. Esta Política de Privacidade se aplica
               exclusivamente ao piralabs.com.br. Não nos responsabilizamos pelas práticas de
@@ -349,7 +349,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               11. Tratamento de dados em projetos contratados
             </h2>
             <p>
@@ -358,7 +358,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               12. Alterações nesta política
             </h2>
             <p>
@@ -369,31 +369,31 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               13. Contato e canal de comunicação com titulares
             </h2>
             <p className="mb-3">
               Para dúvidas, solicitações ou exercício dos seus direitos:
             </p>
-            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "#004757", color: "#e8e0d6" }}>
+            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "var(--color-teal)", color: "var(--color-sand)" }}>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>Encarregado pelo tratamento de dados:</strong> Celso Rielli da Gama
+                <strong style={{ color: "var(--color-white)" }}>Encarregado pelo tratamento de dados:</strong> Celso Rielli da Gama
               </p>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>E-mail:</strong>{" "}
+                <strong style={{ color: "var(--color-white)" }}>E-mail:</strong>{" "}
                 <a
                   href="mailto:inspira@piralabs.com.br"
                   className="underline transition-colors"
-                  style={{ color: "#e8e0d6" }}
+                  style={{ color: "var(--color-sand)" }}
                 >
                   inspira@piralabs.com.br
                 </a>
               </p>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>Site:</strong> piralabs.com.br
+                <strong style={{ color: "var(--color-white)" }}>Site:</strong> piralabs.com.br
               </p>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>Endereço:</strong> Rua Curuzu, 117, Alto da Lapa, São Paulo/SP, CEP 05084-020
+                <strong style={{ color: "var(--color-white)" }}>Endereço:</strong> Rua Curuzu, 117, Alto da Lapa, São Paulo/SP, CEP 05084-020
               </p>
             </div>
             <p className="mt-3">Respondemos em até 15 dias úteis.</p>

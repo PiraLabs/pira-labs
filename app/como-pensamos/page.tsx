@@ -102,10 +102,10 @@ export default function ComoPensamos() {
         <div className="pt-20 md:pt-24 mb-6 md:mb-10">
           <div className="container-site">
             <Breadcrumbs items={breadcrumbs} />
-            <h1 className="font-display font-semibold mb-4" style={{ color: "#F5F5F2", fontSize: "clamp(2.375rem, 6.5vw, 4.5rem)", lineHeight: 1.05, letterSpacing: "-0.025em" }}>
-              Toda empresa de serviços tem uma <span style={{ color: "#eb5c2e" }}>janela</span>. Quase ninguém a vê fechar.
+            <h1 className="font-display font-semibold mb-4" style={{ color: "var(--color-white)", fontSize: "clamp(2.375rem, 6.5vw, 4.5rem)", lineHeight: 1.05, letterSpacing: "-0.025em" }}>
+              Toda empresa de serviços tem uma <span style={{ color: "var(--color-ember)" }}>janela</span>. Quase ninguém a vê fechar.
             </h1>
-            <p className="font-body leading-relaxed max-w-2xl" style={{ color: "#e8e0d6", fontSize: "clamp(1.125rem, 1.6vw, 1.375rem)", lineHeight: 1.5 }}>
+            <p className="font-body leading-relaxed max-w-2xl" style={{ color: "var(--color-sand)", fontSize: "clamp(1.125rem, 1.6vw, 1.375rem)", lineHeight: 1.5 }}>
               As teses, referências e vocabulário que orientam cada diagnóstico e cada execução.
             </p>
             <p className="font-display" style={{
@@ -114,7 +114,7 @@ export default function ComoPensamos() {
               fontSize: "clamp(1.125rem, 2vw, 1.375rem)",
               lineHeight: 1.3,
               letterSpacing: "-0.01em",
-              color: "#e8e0d6",
+              color: "var(--color-sand)",
               maxWidth: "640px",
               marginTop: "24px",
             }}>
@@ -127,13 +127,13 @@ export default function ComoPensamos() {
       {/* Abertura */}
       <Section variant="ink" paddingY="lg">
         <div className="max-w-3xl space-y-6">
-          <p className="font-body leading-relaxed" style={{ color: "#F5F5F2", fontSize: "1.125rem" }}>
+          <p className="font-body leading-relaxed" style={{ color: "var(--color-white)", fontSize: "1.125rem" }}>
             A maioria das intervenções chega tarde. O problema já virou crise, as opções já diminuíram, o custo de cada decisão já subiu. E o que resta é conter o dano.
           </p>
-          <p className="font-body leading-relaxed" style={{ color: "#F5F5F2", fontSize: "1.125rem" }}>
+          <p className="font-body leading-relaxed" style={{ color: "var(--color-white)", fontSize: "1.125rem" }}>
             Não é que as empresas não vissem os sinais. É que havia sempre algo mais urgente do que parar para lê-los. O modelo funcionava. A receita entrava. A operação girava.
           </p>
-          <p className="font-body leading-relaxed" style={{ color: "#F5F5F2", fontSize: "1.125rem" }}>
+          <p className="font-body leading-relaxed" style={{ color: "var(--color-white)", fontSize: "1.125rem" }}>
             Até o dia em que o esforço para manter tudo rodando começou a custar mais do que o resultado que produzia.
           </p>
           <div style={{ borderTop: "1px solid rgba(245,245,242,0.12)", marginTop: "40px", paddingTop: "40px" }}>
@@ -143,11 +143,11 @@ export default function ComoPensamos() {
               fontSize: "clamp(1.875rem, 4.4vw, 3rem)",
               lineHeight: 1.1,
               letterSpacing: "-0.02em",
-              color: "#e8e0d6",
+              color: "var(--color-sand)",
               maxWidth: "680px",
               marginBottom: "24px",
             }}>
-              O trabalho feito no tempo certo gera um resultado que o mesmo trabalho feito <span style={{ color: "#eb5c2e" }}>tarde</span> não gera mais.
+              O trabalho feito no tempo certo gera um resultado que o mesmo trabalho feito <span style={{ color: "var(--color-ember)" }}>tarde</span> não gera mais.
             </p>
             <p className="font-body" style={{ color: "#b0a596", fontSize: "0.875rem", lineHeight: 1.55 }}>
               Não como princípio abstrato. Como constatação de quem trabalhou dentro de operações reais e viu a janela de oportunidade se fechar.
@@ -159,7 +159,7 @@ export default function ComoPensamos() {
       {/* Teses */}
       <Section variant="teal" paddingY="lg">
         <div className="max-w-3xl" style={{ display: "flex", flexDirection: "column", gap: "0" }}>
-          <p className="font-body font-semibold uppercase" style={{ color: "#e8e0d6", fontSize: "0.75rem", letterSpacing: "0.14em", marginBottom: "64px" }}>
+          <p className="font-body font-semibold uppercase" style={{ color: "var(--color-sand)", fontSize: "0.75rem", letterSpacing: "0.14em", marginBottom: "64px" }}>
             TESES
           </p>
 
@@ -207,17 +207,17 @@ export default function ComoPensamos() {
           ] as { num: string; title: string | null; body: React.ReactNode[] }[]).map((tese, i) => (
             <div key={i} style={{ borderTop: "1px solid rgba(245,245,242,0.12)", paddingTop: "48px", paddingBottom: "48px" }}>
               {/* Índice de seção — MICRO em fluxo, acima do título (Eixo 6, v2 linha 315). Sand sobre Teal por contraste e Eixo 5. */}
-              <p className="font-body font-semibold" style={{ color: "#e8e0d6", fontSize: "0.75rem", letterSpacing: "0.14em", marginBottom: "16px" }}>
+              <p className="font-body font-semibold" style={{ color: "var(--color-sand)", fontSize: "0.75rem", letterSpacing: "0.14em", marginBottom: "16px" }}>
                 {tese.num}
               </p>
 
               {/* Título — Tese 3 especial */}
               {i === 2 ? (
-                <h3 style={{ fontFamily: "var(--font-atyp-display), sans-serif", fontWeight: 600, fontSize: "clamp(1.875rem, 4.4vw, 3rem)", lineHeight: 1.1, letterSpacing: "-0.02em", color: "#F5F5F2", marginBottom: "24px" }}>
-                  IA não corrige bagunça. Escala <span style={{ color: "#eb5c2e" }}>bagunça</span>.
+                <h3 style={{ fontFamily: "var(--font-atyp-display), sans-serif", fontWeight: 600, fontSize: "clamp(1.875rem, 4.4vw, 3rem)", lineHeight: 1.1, letterSpacing: "-0.02em", color: "var(--color-white)", marginBottom: "24px" }}>
+                  IA não corrige bagunça. Escala <span style={{ color: "var(--color-ember)" }}>bagunça</span>.
                 </h3>
               ) : (
-                <h3 style={{ fontFamily: "var(--font-atyp-display), sans-serif", fontWeight: 600, fontSize: "clamp(1.875rem, 4.4vw, 3rem)", lineHeight: 1.1, letterSpacing: "-0.02em", color: "#F5F5F2", marginBottom: "24px" }}>
+                <h3 style={{ fontFamily: "var(--font-atyp-display), sans-serif", fontWeight: 600, fontSize: "clamp(1.875rem, 4.4vw, 3rem)", lineHeight: 1.1, letterSpacing: "-0.02em", color: "var(--color-white)", marginBottom: "24px" }}>
                   {tese.title}
                 </h3>
               )}
@@ -225,7 +225,7 @@ export default function ComoPensamos() {
               {/* Corpo */}
               <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
                 {tese.body.map((par, j) => (
-                  <p key={j} className="font-body leading-relaxed" style={{ color: "#F5F5F2", fontSize: "1.125rem" }}>
+                  <p key={j} className="font-body leading-relaxed" style={{ color: "var(--color-white)", fontSize: "1.125rem" }}>
                     {par}
                   </p>
                 ))}
@@ -235,7 +235,7 @@ export default function ComoPensamos() {
 
           {/* Linha de ponte para Referências */}
           <div style={{ borderTop: "1px solid rgba(245,245,242,0.12)", paddingTop: "40px", paddingBottom: "8px" }}>
-            <p className="font-body" style={{ color: "#e8e0d6", fontSize: "0.875rem", lineHeight: 1.55 }}>
+            <p className="font-body" style={{ color: "var(--color-sand)", fontSize: "0.875rem", lineHeight: 1.55 }}>
               As referências abaixo não são decoração. São o repertório que torna cada tese verificável.
             </p>
           </div>
@@ -245,7 +245,7 @@ export default function ComoPensamos() {
       {/* Referências */}
       <Section variant="ink" paddingY="lg">
         <div className="max-w-3xl space-y-10">
-          <p className="font-body font-semibold uppercase" style={{ color: "#e8e0d6", fontSize: "0.75rem", letterSpacing: "0.14em" }}>
+          <p className="font-body font-semibold uppercase" style={{ color: "var(--color-sand)", fontSize: "0.75rem", letterSpacing: "0.14em" }}>
             REFERÊNCIAS
           </p>
           <p style={{
@@ -254,7 +254,7 @@ export default function ComoPensamos() {
             fontSize: "clamp(1.4375rem, 2.9vw, 2rem)",
             lineHeight: 1.2,
             letterSpacing: "-0.01em",
-            color: "#e8e0d6",
+            color: "var(--color-sand)",
             maxWidth: "600px",
             marginBottom: "48px",
           }}>
@@ -284,8 +284,8 @@ export default function ComoPensamos() {
               },
             ].map(({ title, body }, i) => (
               <div key={i} className="space-y-2 pl-6" style={{ borderLeft: "2px solid rgba(245,245,242,0.12)" }}>
-                <p className="font-body font-semibold leading-snug" style={{ fontSize: "1.125rem", color: "#F5F5F2" }}>{title}</p>
-                <p className="font-body leading-relaxed" style={{ color: "#e8e0d6", fontSize: "1.125rem" }}>{body}</p>
+                <p className="font-body font-semibold leading-snug" style={{ fontSize: "1.125rem", color: "var(--color-white)" }}>{title}</p>
+                <p className="font-body leading-relaxed" style={{ color: "var(--color-sand)", fontSize: "1.125rem" }}>{body}</p>
               </div>
             ))}
           </div>
@@ -293,13 +293,13 @@ export default function ComoPensamos() {
       </Section>
 
       {/* Vocabulário — fundo Sand */}
-      <section style={{ backgroundColor: "#e8e0d6" }} className="py-16 md:py-24">
+      <section style={{ backgroundColor: "var(--color-sand)" }} className="py-16 md:py-24">
         <div className="container-site">
           <div className="max-w-3xl space-y-10">
-            <p className="font-body font-semibold uppercase" style={{ color: "#05262e", fontSize: "0.75rem", letterSpacing: "0.14em", marginBottom: "16px" }}>
+            <p className="font-body font-semibold uppercase" style={{ color: "var(--color-ink)", fontSize: "0.75rem", letterSpacing: "0.14em", marginBottom: "16px" }}>
               VOCABULÁRIO
             </p>
-            <p className="font-body leading-relaxed" style={{ color: "#05262e", fontSize: "1.125rem" }}>
+            <p className="font-body leading-relaxed" style={{ color: "var(--color-ink)", fontSize: "1.125rem" }}>
               A Pira usa algumas palavras de forma específica. O significado que damos a elas não é o uso de mercado.
             </p>
             <div className="space-y-8">
@@ -313,9 +313,9 @@ export default function ComoPensamos() {
               ].map(({ term, def, tier }, i) => (
                 <div key={i} style={{ borderTop: "1px solid rgba(5,38,46,0.12)", paddingTop: "24px", paddingBottom: "8px" }}>
                   {tier === 1 ? (
-                    <p style={{ fontFamily: "var(--font-atyp-display), sans-serif", fontWeight: 400, fontSize: "clamp(1.125rem, 2vw, 1.375rem)", lineHeight: 1.3, color: "#05262e", marginBottom: "8px" }}>{term}</p>
+                    <p style={{ fontFamily: "var(--font-atyp-display), sans-serif", fontWeight: 400, fontSize: "clamp(1.125rem, 2vw, 1.375rem)", lineHeight: 1.3, color: "var(--color-ink)", marginBottom: "8px" }}>{term}</p>
                   ) : (
-                    <p style={{ fontFamily: "var(--font-atyp-text), sans-serif", fontWeight: 600, fontSize: "1.125rem", color: "#05262e", marginBottom: "6px" }}>{term}</p>
+                    <p style={{ fontFamily: "var(--font-atyp-text), sans-serif", fontWeight: 600, fontSize: "1.125rem", color: "var(--color-ink)", marginBottom: "6px" }}>{term}</p>
                   )}
                   <p className="font-body leading-relaxed" style={{ color: "#1A5568", fontSize: "1.125rem" }}>{def}</p>
                 </div>

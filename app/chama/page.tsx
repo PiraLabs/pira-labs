@@ -138,7 +138,7 @@ export default function ChamaPage() {
         {/* ============================================================
             S1 — HERO — Sand #e8e0d6
             ============================================================ */}
-        <section style={{ backgroundColor: '#e8e0d6', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-sand)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
             <nav aria-label="Breadcrumb" style={{ marginBottom: '3rem' }}>
               <ol className="flex items-center gap-2 flex-wrap">
@@ -153,22 +153,22 @@ export default function ChamaPage() {
                     {href ? (
                       <a href={href} className="font-body hover:underline" style={{ color: '#1A5568', fontSize: '0.75rem' }}>{label}</a>
                     ) : (
-                      <span className="font-body" style={{ color: '#05262e', fontSize: '0.75rem' }} aria-current="page">{label}</span>
+                      <span className="font-body" style={{ color: 'var(--color-ink)', fontSize: '0.75rem' }} aria-current="page">{label}</span>
                     )}
                   </li>
                 ))}
               </ol>
             </nav>
-            <p className="font-body uppercase mb-6" style={{ ...EYEBROW, color: '#05262e' }}>
+            <p className="font-body uppercase mb-6" style={{ ...EYEBROW, color: 'var(--color-ink)' }}>
               Palestras, workshops, aulas e mentorias
             </p>
             <h1
               className="font-display mb-8"
-              style={{ color: '#05262e', fontSize: 'clamp(2rem, 10.5vw, 6rem)', lineHeight: 1.0, letterSpacing: '-0.03em', fontWeight: 600, maxWidth: '15ch' }}
+              style={{ color: 'var(--color-ink)', fontSize: 'clamp(2rem, 10.5vw, 6rem)', lineHeight: 1.0, letterSpacing: '-0.03em', fontWeight: 600, maxWidth: '15ch' }}
             >
               Conhecimento é a chama que move, não que informa.
             </h1>
-            <p className="font-body mb-10" style={{ ...BODY, color: '#05262e', maxWidth: READING }}>
+            <p className="font-body mb-10" style={{ ...BODY, color: 'var(--color-ink)', maxWidth: READING }}>
               Gabriela Aguiar e Celso Rielli conduzem palestras, workshops, aulas e mentorias
               sobre IA aplicada, futuro do trabalho e transformação de empresas de serviços,
               para eventos, programas de MBA e educação executiva, com conteúdo que parte de
@@ -177,7 +177,7 @@ export default function ChamaPage() {
             <a
               href={`/contato?origem=${ORIGINS.CHAMA}`}
               className="font-body uppercase inline-flex items-center gap-2 group transition-transform hover:scale-[1.02]"
-              style={{ ...EYEBROW, backgroundColor: '#eb5c2e', color: '#F5F5F2', padding: '1rem 2rem' }}
+              style={{ ...EYEBROW, backgroundColor: 'var(--color-ember)', color: 'var(--color-white)', padding: '1rem 2rem' }}
             >
               Conversar sobre o seu contexto
               <span className="transition-transform group-hover:translate-x-1">→</span>
@@ -188,33 +188,33 @@ export default function ChamaPage() {
         {/* ============================================================
             S2 — POR QUE CONHECIMENTO SEM CONSEQUÊNCIA NÃO FUNCIONA — Teal #004757
             ============================================================ */}
-        <section style={{ backgroundColor: '#004757', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-teal)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#e8e0d6' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-sand)' }}>
               O problema do mercado
             </p>
-            <h2 className="font-display mb-10" style={{ ...H2, color: '#F5F5F2' }}>
-              Quem não opera não sente a <span style={{ color: '#eb5c2e' }}>consequência</span>.
+            <h2 className="font-display mb-10" style={{ ...H2, color: 'var(--color-white)' }}>
+              Quem não opera não sente a <span style={{ color: 'var(--color-ember)' }}>consequência</span>.
             </h2>
             <div className="flex flex-col gap-6" style={{ maxWidth: READING }}>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Existe um padrão no mercado de palestras e workshops que qualquer contratante
                 experiente já viveu. O conteúdo é bom. A pessoa no palco é articulada. A
                 audiência sai motivada. Duas semanas depois, nada mudou.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Não porque a audiência não prestou atenção. Porque o conteúdo não nasceu de
                 uma decisão que alguém precisou tomar com risco real. Veio de pesquisa, de
                 tendência, de caso alheio. Educa. Informa. Não muda comportamento porque não
                 nasceu de prática.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Conhecimento com consequência é diferente. É o que vem de quem faz agora, não
                 de quem fez antes. De quem errou o caminho e corrigiu enquanto tinha cliente
                 esperando. De quem aplicou a ferramenta, viu o que não funcionou e refez com o
                 resultado visível na operação.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Conteúdo nascido de prática real, com risco e consequência visível, é o tipo de
                 conteúdo que muda como as pessoas pensam depois que saem da sala.
               </p>
@@ -225,24 +225,24 @@ export default function ChamaPage() {
         {/* ============================================================
             S3 — O DIFERENCIAL DA CHAMA — Ink #05262e
             ============================================================ */}
-        <section style={{ backgroundColor: '#05262e', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-ink)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#e8e0d6' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-sand)' }}>
               Por que faz diferença
             </p>
-            <h2 className="font-display mb-10" style={{ ...H2, color: '#F5F5F2' }}>
+            <h2 className="font-display mb-10" style={{ ...H2, color: 'var(--color-white)' }}>
               Falamos de dentro, não de fora.
             </h2>
             <div className="flex flex-col gap-6" style={{ maxWidth: READING }}>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 A Pira Labs está em operação. Gabriela e Celso trabalham com empresas de
                 serviços agora, com as mesmas pressões, os mesmos gargalos e as mesmas janelas
                 de oportunidade que muitas lideranças na sala enfrentam.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Isso não é credencial decorativa. É lastro.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Quando Gabriela fala sobre sinais fracos e antecipação, está falando sobre o
                 que leu em ecossistemas globais de inovação, incluindo formação em IA pelo MIT
                 e passagens por ecossistemas como Plug and Play, e trouxe para diagnósticos
@@ -251,7 +251,7 @@ export default function ChamaPage() {
                 reais e decisão em andamento, com formação em andamento no MIT Applied AI
                 Certificate Program e MBA pelo Insper.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Em projetos anteriores à Pira Labs, esse julgamento produziu resultado
                 verificável: margem operacional de -64% para +15% em seis meses numa
                 multinacional do setor de bebidas, e escala de receita de R$16M para R$163M em
@@ -261,23 +261,23 @@ export default function ChamaPage() {
             <div style={{ marginTop: '3.5rem', marginBottom: '3.5rem' }}>
               <p
                 className="font-display"
-                style={{ color: '#eb5c2e', fontSize: 'clamp(2.75rem, 9vw, 5.5rem)', lineHeight: 1.0, letterSpacing: '-0.03em', fontWeight: 700 }}
+                style={{ color: 'var(--color-ember)', fontSize: 'clamp(2.75rem, 9vw, 5.5rem)', lineHeight: 1.0, letterSpacing: '-0.03em', fontWeight: 700 }}
               >
                 R$16M → R$163M
               </p>
-              <p className="font-body" style={{ ...DESC, color: '#e8e0d6', marginTop: '0.75rem' }}>
+              <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)', marginTop: '0.75rem' }}>
                 Receita em 24 meses, operação de comunicação.
               </p>
             </div>
             <div className="flex flex-col gap-6" style={{ maxWidth: READING }}>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Um estudo da Meta em parceria com a Fundação Dom Cabral, de 2026, identificou
                 que 68,3% das grandes empresas e multinacionais analisadas não possuem núcleo
                 dedicado à governança de IA. O que Gabriela e Celso trazem para a sala não é a
                 notícia desse dado. É a leitura de o que fazer com ele antes que a janela de
                 oportunidade se feche.
               </p>
-              <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>
+              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 O conteúdo parte de onde a audiência está. Chega onde ela precisa ir.
               </p>
             </div>
@@ -287,15 +287,15 @@ export default function ChamaPage() {
         {/* ============================================================
             S4 — FORMATOS — Sand #e8e0d6
             ============================================================ */}
-        <section style={{ backgroundColor: '#e8e0d6', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-sand)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#05262e' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-ink)' }}>
               Como trabalhamos
             </p>
-            <h2 className="font-display mb-6" style={{ ...H2, color: '#05262e' }}>
+            <h2 className="font-display mb-6" style={{ ...H2, color: 'var(--color-ink)' }}>
               Um formato para cada <span style={{ color: '#C4421A' }}>contexto</span>.
             </h2>
-            <p className="font-body mb-12" style={{ ...BODY, color: '#05262e', maxWidth: READING }}>
+            <p className="font-body mb-12" style={{ ...BODY, color: 'var(--color-ink)', maxWidth: READING }}>
               O formato certo depende do que a audiência precisa fazer diferente depois. Não do
               que o evento precisa parecer.
             </p>
@@ -305,16 +305,16 @@ export default function ChamaPage() {
             >
               {formatos.map(({ titulo, corpo }) => (
                 <div key={titulo} style={{ borderTop: '1px solid rgba(5,38,46,0.12)', paddingTop: '1.5rem' }}>
-                  <p className="font-display mb-3" style={{ ...ITEM, color: '#05262e' }}>{titulo}</p>
-                  <p className="font-body" style={{ ...DESC, color: '#05262e' }}>{corpo}</p>
+                  <p className="font-display mb-3" style={{ ...ITEM, color: 'var(--color-ink)' }}>{titulo}</p>
+                  <p className="font-body" style={{ ...DESC, color: 'var(--color-ink)' }}>{corpo}</p>
                 </div>
               ))}
             </div>
             <div style={{ marginTop: '3rem' }}>
               <a
                 href={`/contato?origem=${ORIGINS.CHAMA}`}
-                className="font-body uppercase inline-flex items-center gap-2 group transition-colors hover:bg-[#05262e]/5"
-                style={{ ...EYEBROW, color: '#05262e', border: '1px solid #05262e', padding: '1rem 2rem' }}
+                className="font-body uppercase inline-flex items-center gap-2 group transition-colors hover:bg-ink/5"
+                style={{ ...EYEBROW, color: 'var(--color-ink)', border: '1px solid var(--color-ink)', padding: '1rem 2rem' }}
               >
                 Conversar sobre o seu contexto
                 <span className="transition-transform group-hover:translate-x-1">→</span>
@@ -326,13 +326,13 @@ export default function ChamaPage() {
         {/* ============================================================
             S5 — TEMAS GABRIELA — Ink #05262e
             ============================================================ */}
-        <section style={{ backgroundColor: '#05262e', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-ink)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#e8e0d6' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-sand)' }}>
               Gabriela Aguiar
             </p>
-            <h2 className="font-display mb-12" style={{ ...H2, color: '#F5F5F2' }}>
-              Mercado, futuro e <span style={{ color: '#eb5c2e' }}>liderança</span>.
+            <h2 className="font-display mb-12" style={{ ...H2, color: 'var(--color-white)' }}>
+              Mercado, futuro e <span style={{ color: 'var(--color-ember)' }}>liderança</span>.
             </h2>
             <div
               className="grid gap-x-8 gap-y-10"
@@ -340,13 +340,13 @@ export default function ChamaPage() {
             >
               {temasGabriela.map(({ titulo, desc }) => (
                 <div key={titulo} style={{ borderLeft: '1px solid rgba(245,245,242,0.12)', paddingLeft: '1.25rem' }}>
-                  <h3 className="font-display mb-2" style={{ ...ITEM, color: '#F5F5F2' }}>{titulo}</h3>
-                  <p className="font-body" style={{ ...DESC, color: '#e8e0d6' }}>{desc}</p>
+                  <h3 className="font-display mb-2" style={{ ...ITEM, color: 'var(--color-white)' }}>{titulo}</h3>
+                  <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)' }}>{desc}</p>
                 </div>
               ))}
             </div>
             <div style={{ borderTop: '1px solid rgba(245,245,242,0.12)', marginTop: '3.5rem', paddingTop: '2.5rem' }}>
-              <p className="font-body uppercase mb-8" style={{ ...EYEBROW, color: '#e8e0d6' }}>
+              <p className="font-body uppercase mb-8" style={{ ...EYEBROW, color: 'var(--color-sand)' }}>
                 Exclusivos Gabriela Aguiar
               </p>
               <div
@@ -355,8 +355,8 @@ export default function ChamaPage() {
               >
                 {exclusivosGabriela.map(({ titulo, desc }) => (
                   <div key={titulo} style={{ borderLeft: '1px solid rgba(245,245,242,0.12)', paddingLeft: '1.25rem' }}>
-                    <h3 className="font-display mb-2" style={{ ...ITEM, color: '#F5F5F2' }}>{titulo}</h3>
-                    <p className="font-body" style={{ ...DESC, color: '#e8e0d6' }}>{desc}</p>
+                    <h3 className="font-display mb-2" style={{ ...ITEM, color: 'var(--color-white)' }}>{titulo}</h3>
+                    <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)' }}>{desc}</p>
                   </div>
                 ))}
               </div>
@@ -365,7 +365,7 @@ export default function ChamaPage() {
               <a
                 href={`/contato?origem=${ORIGINS.CHAMA}`}
                 className="font-body uppercase inline-flex items-center gap-2 group transition-colors hover:bg-white/10"
-                style={{ ...EYEBROW, color: '#F5F5F2', border: '1px solid #F5F5F2', padding: '1rem 2rem' }}
+                style={{ ...EYEBROW, color: 'var(--color-white)', border: '1px solid var(--color-white)', padding: '1rem 2rem' }}
               >
                 Conversar sobre o seu contexto
                 <span className="transition-transform group-hover:translate-x-1">→</span>
@@ -377,23 +377,23 @@ export default function ChamaPage() {
         {/* ============================================================
             S6 — TEMAS CELSO + COMPARTILHADOS — Teal #004757
             ============================================================ */}
-        <section style={{ backgroundColor: '#004757', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-teal)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#e8e0d6' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-sand)' }}>
               Celso Rielli
             </p>
-            <h2 className="font-display mb-12" style={{ ...H2, color: '#F5F5F2' }}>
-              Operação e <span style={{ color: '#eb5c2e' }}>IA aplicada</span>.
+            <h2 className="font-display mb-12" style={{ ...H2, color: 'var(--color-white)' }}>
+              Operação e <span style={{ color: 'var(--color-ember)' }}>IA aplicada</span>.
             </h2>
             <div
               className="grid gap-x-8 gap-y-10"
               style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))' }}
             >
               <div style={{ borderLeft: '1px solid rgba(245,245,242,0.12)', paddingLeft: '1.25rem' }}>
-                <h3 className="font-display mb-2" style={{ ...ITEM, color: '#F5F5F2' }}>
+                <h3 className="font-display mb-2" style={{ ...ITEM, color: 'var(--color-white)' }}>
                   Empreendendo com IA: criação de agentes e engenharia de prompts
                 </h3>
-                <p className="font-body" style={{ ...DESC, color: '#e8e0d6' }}>
+                <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)' }}>
                   Como construir e operar agentes de inteligência artificial em contextos de
                   serviços com restrições reais de tempo, orçamento e equipe. Quem participa
                   consegue identificar onde a IA amplia capacidade e onde só adiciona ruído.
@@ -401,17 +401,17 @@ export default function ChamaPage() {
                 </p>
               </div>
               <div style={{ borderLeft: '1px solid rgba(245,245,242,0.12)', paddingLeft: '1.25rem' }}>
-                <h3 className="font-display mb-2" style={{ ...ITEM, color: '#F5F5F2' }}>
+                <h3 className="font-display mb-2" style={{ ...ITEM, color: 'var(--color-white)' }}>
                   IA aplicada ao jurídico
                 </h3>
-                <p className="font-body" style={{ ...DESC, color: '#e8e0d6' }}>
+                <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)' }}>
                   Como escritórios de advocacia, áreas jurídicas corporativas e instituições de
                   ensino de Direito podem usar inteligência artificial em fluxos de trabalho
                   reais sem comprometer segurança e responsabilidade profissional. Quem
                   participa consegue mapear onde a IA entra e onde não deve entrar no próprio
                   contexto. Tema conduzido por Celso Rielli.
                 </p>
-                <p className="font-body" style={{ fontSize: '0.8125rem', lineHeight: 1.5, fontWeight: 400, color: '#e8e0d6', marginTop: '0.75rem', fontStyle: 'italic' }}>
+                <p className="font-body" style={{ fontSize: '0.8125rem', lineHeight: 1.5, fontWeight: 400, color: 'var(--color-sand)', marginTop: '0.75rem', fontStyle: 'italic' }}>
                   Celso Rielli é bacharelando em Direito (Mackenzie). Este conteúdo é de natureza
                   técnico-operacional, não presta consultoria jurídica, não emite parecer jurídico,
                   não define estratégia de caso e não substitui a atuação de advogadas e advogados
@@ -419,7 +419,7 @@ export default function ChamaPage() {
                 </p>
               </div>
             </div>
-            <p className="font-body" style={{ ...BODY, color: '#e8e0d6', maxWidth: READING, marginTop: '3rem', marginBottom: '2.5rem' }}>
+            <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)', maxWidth: READING, marginTop: '3rem', marginBottom: '2.5rem' }}>
               Os temas a seguir podem ser apresentados por Celso Rielli individualmente ou em
               conjunto com Gabriela Aguiar, conforme o contexto do evento:
             </p>
@@ -429,8 +429,8 @@ export default function ChamaPage() {
             >
               {temasCompartilhados.map(({ titulo, desc }) => (
                 <div key={titulo} style={{ borderLeft: '1px solid rgba(245,245,242,0.12)', paddingLeft: '1.25rem' }}>
-                  <h3 className="font-display mb-2" style={{ ...ITEM, color: '#F5F5F2' }}>{titulo}</h3>
-                  <p className="font-body" style={{ ...DESC, color: '#e8e0d6' }}>{desc}</p>
+                  <h3 className="font-display mb-2" style={{ ...ITEM, color: 'var(--color-white)' }}>{titulo}</h3>
+                  <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)' }}>{desc}</p>
                 </div>
               ))}
             </div>
@@ -438,7 +438,7 @@ export default function ChamaPage() {
               <a
                 href={`/contato?origem=${ORIGINS.CHAMA}`}
                 className="font-body uppercase inline-flex items-center gap-2 group transition-colors hover:bg-white/10"
-                style={{ ...EYEBROW, color: '#F5F5F2', border: '1px solid #F5F5F2', padding: '1rem 2rem' }}
+                style={{ ...EYEBROW, color: 'var(--color-white)', border: '1px solid var(--color-white)', padding: '1rem 2rem' }}
               >
                 Conversar sobre o seu contexto
                 <span className="transition-transform group-hover:translate-x-1">→</span>
@@ -450,15 +450,15 @@ export default function ChamaPage() {
         {/* ============================================================
             S7 — ONDE JÁ ESTIVEMOS — Sand #e8e0d6
             ============================================================ */}
-        <section style={{ backgroundColor: '#e8e0d6', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-sand)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#05262e' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-ink)' }}>
               Histórico
             </p>
-            <h2 className="font-display mb-6" style={{ ...H2, color: '#05262e' }}>
+            <h2 className="font-display mb-6" style={{ ...H2, color: 'var(--color-ink)' }}>
               Ambientes onde Gabriela e Celso já levaram essa <span style={{ color: '#C4421A' }}>perspectiva</span>.
             </h2>
-            <p className="font-body mb-10" style={{ ...BODY, color: '#05262e', maxWidth: READING }}>
+            <p className="font-body mb-10" style={{ ...BODY, color: 'var(--color-ink)', maxWidth: READING }}>
               O mesmo princípio em todos os formatos: conteúdo com consequência, que parte de
               caso real e chega num próximo passo verificável para quem está na sala. Eventos de
               liderança, programas de MBA, aceleradoras, conferências de inovação e programas de
@@ -469,7 +469,7 @@ export default function ChamaPage() {
                 <span
                   key={item}
                   className="font-body"
-                  style={{ color: '#05262e', fontSize: '0.9375rem', fontWeight: 400, borderBottom: '1px solid rgba(5,38,46,0.12)', paddingBottom: '2px' }}
+                  style={{ color: 'var(--color-ink)', fontSize: '0.9375rem', fontWeight: 400, borderBottom: '1px solid rgba(5,38,46,0.12)', paddingBottom: '2px' }}
                 >
                   {item}
                 </span>
@@ -481,13 +481,13 @@ export default function ChamaPage() {
         {/* ============================================================
             S8 — COMO FUNCIONA — Ink #05262e
             ============================================================ */}
-        <section style={{ backgroundColor: '#05262e', ...PAD }}>
+        <section style={{ backgroundColor: 'var(--color-ink)', ...PAD }}>
           <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
-            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: '#e8e0d6' }}>
+            <p className="font-body uppercase mb-4" style={{ ...EYEBROW, color: 'var(--color-sand)' }}>
               Processo
             </p>
-            <h2 className="font-display mb-16" style={{ ...H2, color: '#F5F5F2' }}>
-              Do contato à <span style={{ color: '#eb5c2e' }}>execução</span>.
+            <h2 className="font-display mb-16" style={{ ...H2, color: 'var(--color-white)' }}>
+              Do contato à <span style={{ color: 'var(--color-ember)' }}>execução</span>.
             </h2>
             <div className="flex flex-col gap-10" style={{ maxWidth: '860px' }}>
               {processo.map(({ num, titulo, corpo }) => (
@@ -502,8 +502,8 @@ export default function ChamaPage() {
                     {num}
                   </span>
                   <div>
-                    <h3 className="font-display mb-2" style={{ ...ITEM, color: '#F5F5F2' }}>{titulo}</h3>
-                    <p className="font-body" style={{ ...BODY, color: '#e8e0d6' }}>{corpo}</p>
+                    <h3 className="font-display mb-2" style={{ ...ITEM, color: 'var(--color-white)' }}>{titulo}</h3>
+                    <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>{corpo}</p>
                   </div>
                 </div>
               ))}

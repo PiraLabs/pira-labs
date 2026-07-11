@@ -77,7 +77,7 @@ function FooterColumn({
         style={{
           fontSize: '10px',
           fontWeight: 700,
-          color: '#F5F5F2',
+          color: 'var(--color-white)',
           fontFamily: 'inherit',
         }}
       >
@@ -90,7 +90,7 @@ function FooterColumn({
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         className="md:hidden w-full flex items-center justify-between py-3 uppercase tracking-widest"
-        style={{ fontSize: '10px', fontWeight: 700, color: '#F5F5F2' }}
+        style={{ fontSize: '10px', fontWeight: 700, color: 'var(--color-white)' }}
       >
         {heading}
         <span
@@ -107,7 +107,7 @@ function FooterColumn({
         {links.map((link) => {
           const baseStyle: React.CSSProperties = {
             fontSize: link.sub ? '12px' : '13px',
-            color: link.sub ? '#e8e0d6' : '#e8e0d6',
+            color: link.sub ? 'var(--color-sand)' : 'var(--color-sand)',
             textDecoration: 'none',
             paddingLeft: link.sub ? '12px' : '0',
             display: 'block',
@@ -115,7 +115,7 @@ function FooterColumn({
             fontWeight: 300,
           }
 
-          const hoverColor = '#F5F5F2'
+          const hoverColor = 'var(--color-white)'
 
           return (
             <li key={link.href}>
@@ -130,7 +130,7 @@ function FooterColumn({
                   onMouseLeave={e => (e.currentTarget.style.color = baseStyle.color as string)}
                 >
                   {link.label === 'Antes, Pira' ? (
-                    <>Antes<span style={{ color: '#eb5c2e' }}>,</span> Pira</>
+                    <>Antes<span style={{ color: 'var(--color-ember)' }}>,</span> Pira</>
                   ) : link.label}
                   <span className="sr-only"> (abre em nova aba)</span>
                 </a>
@@ -143,7 +143,7 @@ function FooterColumn({
                   onMouseLeave={e => (e.currentTarget.style.color = baseStyle.color as string)}
                 >
                   {link.label === 'Antes, Pira' ? (
-                    <>Antes<span style={{ color: '#eb5c2e' }}>,</span> Pira</>
+                    <>Antes<span style={{ color: 'var(--color-ember)' }}>,</span> Pira</>
                   ) : link.label}
                 </Link>
               )}
@@ -157,7 +157,7 @@ function FooterColumn({
 
 export function Footer() {
   return (
-    <footer role="contentinfo" style={{ backgroundColor: '#05262e' }} className="pt-16 pb-8 md:pt-20 md:pb-10">
+    <footer role="contentinfo" style={{ backgroundColor: 'var(--color-ink)' }} className="pt-16 pb-8 md:pt-20 md:pb-10">
       <div className="container-site">
         {/* Logo */}
         <Link
@@ -187,13 +187,13 @@ export function Footer() {
             style={{
               fontSize: 'clamp(32px, 4vw, 52px)',
               fontWeight: 300,
-              color: '#e8e0d6',
+              color: 'var(--color-sand)',
               letterSpacing: '-0.02em',
               lineHeight: 1.1,
             }}
           >
             Liberamos o{" "}
-            <span style={{ color: "#eb5c2e" }}>próximo</span>
+            <span style={{ color: "var(--color-ember)" }}>próximo</span>
             {" "}nível.
           </p>
         </div>
@@ -204,13 +204,13 @@ export function Footer() {
         {/* Links legais */}
         <div
           className="flex flex-wrap justify-center gap-4 mb-6"
-          style={{ fontSize: '12px', color: '#e8e0d6' }}
+          style={{ fontSize: '12px', color: 'var(--color-sand)' }}
         >
           <Link
             href="/politica-privacidade"
             style={{ color: 'inherit', textDecoration: 'none', transition: 'color 0.2s' }}
-            onMouseEnter={e => (e.currentTarget.style.color = '#F5F5F2')}
-            onMouseLeave={e => (e.currentTarget.style.color = '#e8e0d6')}
+            onMouseEnter={e => (e.currentTarget.style.color = 'var(--color-white)')}
+            onMouseLeave={e => (e.currentTarget.style.color = 'var(--color-sand)')}
           >
             Política de Privacidade
           </Link>
@@ -218,8 +218,8 @@ export function Footer() {
           <Link
             href="/termos"
             style={{ color: 'inherit', textDecoration: 'none', transition: 'color 0.2s' }}
-            onMouseEnter={e => (e.currentTarget.style.color = '#F5F5F2')}
-            onMouseLeave={e => (e.currentTarget.style.color = '#e8e0d6')}
+            onMouseEnter={e => (e.currentTarget.style.color = 'var(--color-white)')}
+            onMouseLeave={e => (e.currentTarget.style.color = 'var(--color-sand)')}
           >
             Termos de Uso
           </Link>
@@ -227,8 +227,8 @@ export function Footer() {
           <Link
             href="/cookies"
             style={{ color: 'inherit', textDecoration: 'none', transition: 'color 0.2s' }}
-            onMouseEnter={e => (e.currentTarget.style.color = '#F5F5F2')}
-            onMouseLeave={e => (e.currentTarget.style.color = '#e8e0d6')}
+            onMouseEnter={e => (e.currentTarget.style.color = 'var(--color-white)')}
+            onMouseLeave={e => (e.currentTarget.style.color = 'var(--color-sand)')}
           >
             Política de Cookies
           </Link>

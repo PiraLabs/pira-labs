@@ -1,12 +1,12 @@
 import { CTAButton } from '@/components/shared/CTAButton'
 
-/* HOME · Creative Business Turnaround · fundo Ink #05262e
+/* HOME · Creative Business Turnaround · fundo Ink var(--color-ink)
    Server Component puro — sem animação, sem 'use client'. */
 
-const INK   = "#05262e"
-const WHITE = "#F5F5F2"
-const SAND  = "#e8e0d6"
-const EMBER = "#eb5c2e"
+const INK   = "var(--color-ink)"
+const WHITE = "var(--color-white)"
+const SAND  = "var(--color-sand)"
+const EMBER = "var(--color-ember)"
 
 const bodyStyle: React.CSSProperties = {
   fontFamily: "var(--font-atyp-text), sans-serif",

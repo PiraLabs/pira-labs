@@ -47,12 +47,12 @@ export const metadata: Metadata = {
   },
 };
 
-const INK       = "#05262e"
-const TEAL      = "#004757"
-const SAND      = "#e8e0d6"
-const WHITE     = "#F5F5F2"
+const INK       = "var(--color-ink)"
+const TEAL      = "var(--color-teal)"
+const SAND      = "var(--color-sand)"
+const WHITE     = "var(--color-white)"
 const TAUPE     = "#b0a596"
-const EMBER     = "#eb5c2e"
+const EMBER     = "var(--color-ember)"
 const EMBERDEEP = "#C4421A"
 
 const SECTION_PAD = "clamp(5rem, 10vw, 7.5rem) clamp(1.5rem, 4vw, 5rem)"

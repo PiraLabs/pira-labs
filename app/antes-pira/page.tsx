@@ -65,16 +65,16 @@ export default async function AntesPiraPage() {
       />
 
       {/* BREADCRUMB */}
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6', padding: PAD_BREAD }}>
-        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#05262e' }}>
-          <li><a href="/" style={{ color: '#05262e', textDecoration: 'none' }}>Home</a></li>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: PAD_BREAD }}>
+        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-ink)' }}>
+          <li><a href="/" style={{ color: 'var(--color-ink)', textDecoration: 'none' }}>Home</a></li>
           <li style={{ color: '#1A5568' }}>/</li>
           <li style={{ color: '#1A5568' }}>Antes, Pira</li>
         </ol>
       </nav>
 
       {/* S1 — HERO | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: PAD }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: PAD }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -82,7 +82,7 @@ export default async function AntesPiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '24px',
           }}>
             Publicação editorial · Substack
@@ -93,7 +93,7 @@ export default async function AntesPiraPage() {
             fontSize: 'clamp(2.375rem, 6.5vw, 4.5rem)',
             lineHeight: 1.1,
             letterSpacing: '-0.025em',
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '32px',
             maxWidth: '800px',
           }}>
@@ -104,7 +104,7 @@ export default async function AntesPiraPage() {
             fontWeight: 400,
             fontSize: '1.125rem',
             lineHeight: 1.6,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '560px',
           }}>
             A publicação editorial da Pira Labs. Teses, estudos e o que aprendemos operando, incluindo o que não funcionou.
@@ -113,7 +113,7 @@ export default async function AntesPiraPage() {
       </section>
 
       {/* S2 — SOBRE A PUBLICAÇÃO | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: PAD }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: PAD }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -121,7 +121,7 @@ export default async function AntesPiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             A publicação
@@ -131,20 +131,20 @@ export default async function AntesPiraPage() {
             fontWeight: 400,
             fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)',
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
           }}>
-            O que não cabe em post. O que não sai sem <span style={{ color: '#eb5c2e' }}>argumento</span>.
+            O que não cabe em post. O que não sai sem <span style={{ color: 'var(--color-ember)' }}>argumento</span>.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Antes, Pira é a publicação editorial da Pira Labs. Vive no Substack porque é lá que conteúdo de profundidade encontra quem escolhe ler.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Publicamos teses sobre Creative Business Turnaround, estudos sobre o modelo de trabalho em empresas de serviços, observações sobre IA aplicada à operação, governança de risco em ambientes de IA, e o que aprendemos operando, incluindo o que não funcionou.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Cada edição assina Gabriela, Celso ou ambos, dependendo do tema. A periodicidade é determinada pela existência de algo que mereça ser publicado, não por calendário fixo.
             </p>
           </div>
@@ -162,8 +162,8 @@ export default async function AntesPiraPage() {
                 fontSize: '0.8125rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                backgroundColor: '#eb5c2e',
+                color: 'var(--color-white)',
+                backgroundColor: 'var(--color-ember)',
                 padding: '14px 28px',
                 textDecoration: 'none',
               }}
@@ -181,8 +181,8 @@ export default async function AntesPiraPage() {
                 fontSize: '0.8125rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                border: '1px solid #F5F5F2',
+                color: 'var(--color-white)',
+                border: '1px solid var(--color-white)',
                 padding: '14px 28px',
                 textDecoration: 'none',
               }}
@@ -194,7 +194,7 @@ export default async function AntesPiraPage() {
       </section>
 
       {/* S3 — EDIÇÕES RECENTES | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: PAD }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: PAD }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -202,7 +202,7 @@ export default async function AntesPiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '24px',
           }}>
             Edições recentes
@@ -212,7 +212,7 @@ export default async function AntesPiraPage() {
             fontWeight: 400,
             fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)',
             lineHeight: 1.15,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -251,7 +251,7 @@ export default async function AntesPiraPage() {
                         fontSize: 'clamp(1.125rem, 2vw, 1.5rem)',
                         lineHeight: 1.25,
                         letterSpacing: '-0.01em',
-                        color: '#05262e',
+                        color: 'var(--color-ink)',
                         textDecoration: 'none',
                         display: 'block',
                       }}
@@ -265,7 +265,7 @@ export default async function AntesPiraPage() {
                       fontWeight: 400,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#05262e',
+                      color: 'var(--color-ink)',
                       marginBottom: '16px',
                       maxWidth: '640px',
                       display: '-webkit-box',
@@ -319,7 +319,7 @@ export default async function AntesPiraPage() {
                 fontWeight: 400,
                 fontSize: '1rem',
                 lineHeight: 1.7,
-                color: '#05262e',
+                color: 'var(--color-ink)',
               }}>
                 As edições mais recentes estão disponíveis diretamente no Substack.
               </p>
@@ -347,14 +347,14 @@ export default async function AntesPiraPage() {
       </section>
 
       {/* S4 — CTA FINAL | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: PAD, textAlign: 'center' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: PAD, textAlign: 'center' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h2 style={{
             fontFamily: 'AtypDisplay, sans-serif',
             fontWeight: 300,
             fontSize: 'clamp(1.75rem, 3.5vw, 2.75rem)',
             lineHeight: 1.2,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '40px',
           }}>
             Conteúdo que não existe para performar. Existe para pensar junto.
@@ -371,8 +371,8 @@ export default async function AntesPiraPage() {
                 fontSize: '0.8125rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                backgroundColor: '#eb5c2e',
+                color: 'var(--color-white)',
+                backgroundColor: 'var(--color-ember)',
                 padding: '16px 40px',
                 textDecoration: 'none',
               }}
@@ -390,8 +390,8 @@ export default async function AntesPiraPage() {
                 fontSize: '0.8125rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                border: '1px solid #F5F5F2',
+                color: 'var(--color-white)',
+                border: '1px solid var(--color-white)',
                 padding: '16px 40px',
                 textDecoration: 'none',
               }}

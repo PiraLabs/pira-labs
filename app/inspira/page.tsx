@@ -113,7 +113,7 @@ export default function InspiraPage() {
       />
 
       {/* BREADCRUMB */}
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6', padding: '12px 0' }}>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: '12px 0' }}>
         <div className="container-site">
           <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
             <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Home</a></li>
@@ -124,7 +124,7 @@ export default function InspiraPage() {
       </nav>
 
       {/* S1 — HERO | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -140,7 +140,7 @@ export default function InspiraPage() {
           <h1 className="type-display" style={{
             fontWeight: 600,
             lineHeight: 1.1,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '32px',
             maxWidth: '800px',
           }}>
@@ -152,7 +152,7 @@ export default function InspiraPage() {
             fontWeight: 300,
             fontSize: '1.125rem',
             lineHeight: 1.6,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '600px',
             marginBottom: '40px',
           }}>
@@ -170,8 +170,8 @@ export default function InspiraPage() {
                 fontSize: '15px',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                backgroundColor: '#eb5c2e',
+                color: 'var(--color-white)',
+                backgroundColor: 'var(--color-ember)',
                 padding: '0.75rem 1.5rem',
                 borderRadius: 0,
                 textDecoration: 'none',
@@ -183,7 +183,7 @@ export default function InspiraPage() {
               fontFamily: 'AtypText, sans-serif',
               fontWeight: 300,
               fontSize: '0.75rem',
-              color: '#05262e',
+              color: 'var(--color-ink)',
               marginTop: '12px',
             }}>
               Investimento sob consulta. A conversa de calibragem vem antes da proposta.
@@ -193,7 +193,7 @@ export default function InspiraPage() {
       </section>
 
       {/* S2 — O QUE É O INSPIRA | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -201,7 +201,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O método
@@ -209,33 +209,33 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
           }}>
             Seis leituras. Uma{' '}
-            <span style={{ color: '#eb5c2e' }}>síntese</span>.
+            <span style={{ color: 'var(--color-ember)' }}>síntese</span>.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O INSPIRA não parte de hipótese. Parte de escuta. Antes de qualquer recomendação, seis camadas do negócio são lidas em sequência: de onde a empresa vem e o que declara querer, como aparece para o mercado, como as pessoas e os papéis reais funcionam na prática, como a governança realmente opera, onde a tensão econômica está concentrada, e o que tudo isso revela quando lido junto.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               <strong style={{ fontWeight: 600 }}>Nenhuma recomendação é feita antes de todas as seis camadas estarem integradas.</strong> Não porque seja protocolo. Porque o problema declarado raramente é o problema real. A empresa que chega com problema de vendas frequentemente tem problema de precificação. A que chega com problema de equipe frequentemente tem problema de modelo. O INSPIRA lê o sistema inteiro para não tratar o sintoma.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Em projetos anteriores à Pira Labs, os fundadores atuaram em operações que produziram resultados verificáveis: margem operacional de -64% para +15% em seis meses em uma operação da multinacional do setor de bebidas, e escala de receita de R$16M para R$163M em 24 meses em uma operação de comunicação. O INSPIRA é a metodologia que sistematizou esse julgamento.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O resultado não é relatório para apresentar na reunião de board. É a clareza de onde o problema realmente está, por que está lá e o que muda quando ele é resolvido. <strong style={{ fontWeight: 600 }}>O diagnóstico é de propriedade do cliente.</strong> O que a empresa faz com ele, e com quem faz, é decisão pós-diagnóstico.
             </p>
-            <blockquote style={{ borderLeft: '2px solid #eb5c2e', paddingLeft: '32px', marginTop: '48px' }}>
+            <blockquote style={{ borderLeft: '2px solid var(--color-ember)', paddingLeft: '32px', marginTop: '48px' }}>
               <p className="type-h2" style={{
                 fontFamily: 'AtypDisplay, sans-serif',
                 fontWeight: 300,
                 fontStyle: 'italic',
                 lineHeight: 1.25,
-                color: '#F5F5F2',
+                color: 'var(--color-white)',
                 marginBottom: '20px',
               }}>
                 &#8220;O INSPIRA sempre termina com ação. Não com relatório para arquivar.&#8221;
@@ -246,7 +246,7 @@ export default function InspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
               }}>
                 Gabriela Aguiar, CEO e Co-founder da Pira Labs
               </p>
@@ -256,7 +256,7 @@ export default function InspiraPage() {
       </section>
 
       {/* S3 — AS SEIS CAMADAS + PROPULSÃO | Teal — bloco único com divisor interno */}
-      <section style={{ backgroundColor: '#004757', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
 
           {/* Sub-bloco: seis camadas */}
@@ -266,7 +266,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O diagnóstico
@@ -274,7 +274,7 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '24px',
             maxWidth: '700px',
           }}>
@@ -285,7 +285,7 @@ export default function InspiraPage() {
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             maxWidth: '720px',
             marginBottom: '64px',
           }}>
@@ -326,7 +326,7 @@ export default function InspiraPage() {
                     fontWeight: 600,
                     lineHeight: 1.0,
                     letterSpacing: '0.01em',
-                    color: '#F5F5F2',
+                    color: 'var(--color-white)',
                     margin: 0,
                   }}>
                     {camada.nome}
@@ -337,7 +337,7 @@ export default function InspiraPage() {
                   fontWeight: 300,
                   fontSize: '1rem',
                   lineHeight: 1.7,
-                  color: '#e8e0d6',
+                  color: 'var(--color-sand)',
                   maxWidth: '560px',
                 }}>
                   {camada.texto}
@@ -356,7 +356,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O output
@@ -364,18 +364,18 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '24px',
             maxWidth: '700px',
           }}>
-            <span style={{ color: '#eb5c2e' }}>Propulsão</span>: do diagnóstico à rota.
+            <span style={{ color: 'var(--color-ember)' }}>Propulsão</span>: do diagnóstico à rota.
           </h2>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             maxWidth: '720px',
           }}>
             A Propulsão é o módulo final do INSPIRA. Não é resumo executivo. É a rota que conecta o que o cliente declarou querer com o que o diagnóstico encontrou, e especifica o que muda se a rota for executada.
@@ -384,7 +384,7 @@ export default function InspiraPage() {
       </section>
 
       {/* S4 — O OUTPUT | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -400,7 +400,7 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -420,7 +420,7 @@ export default function InspiraPage() {
                   fontFamily: 'AtypDisplay, sans-serif',
                   fontWeight: 600,
                   fontSize: '1.125rem',
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   marginBottom: '12px',
                 }}>
                   {item.titulo}
@@ -430,7 +430,7 @@ export default function InspiraPage() {
                   fontWeight: 300,
                   fontSize: '1rem',
                   lineHeight: 1.7,
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                 }}>
                   {item.texto}
                 </p>
@@ -442,7 +442,7 @@ export default function InspiraPage() {
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '720px',
             marginTop: '48px',
             paddingTop: '40px',
@@ -454,7 +454,7 @@ export default function InspiraPage() {
       </section>
 
       {/* S5 — PARA QUEM É | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -462,7 +462,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Qualificação
@@ -470,7 +470,7 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -486,7 +486,7 @@ export default function InspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Para quem é
@@ -498,13 +498,13 @@ export default function InspiraPage() {
                   'A empresa investiu em tecnologia ou em IA e o resultado foi acelerar o ruído que já existia. O relatório “The GenAI Divide: State of AI in Business 2025”, do MIT Media Lab, iniciativa NANDA, publicado em julho de 2025, identificou que 95% dos pilotos de IA generativa estagnam na fase piloto, sem impacto mensurável no resultado financeiro. Sem método antes da ferramenta, a tecnologia tende a escalar o problema.',
                 ].map((texto, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#F5F5F2', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
+                    <span style={{ color: 'var(--color-white)', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
                     <p style={{
                       fontFamily: 'AtypText, sans-serif',
                       fontWeight: 300,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#F5F5F2',
+                      color: 'var(--color-white)',
                     }}>
                       {texto}
                     </p>
@@ -521,7 +521,7 @@ export default function InspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Não faz sentido se
@@ -533,13 +533,13 @@ export default function InspiraPage() {
                   'Quem busca validação de decisão já tomada. O INSPIRA não confirma o que o fundador já decidiu. Lê o sistema e diz o que encontrou, mesmo quando é diferente do esperado.',
                 ].map((texto, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#e8e0d6', marginTop: '4px', flexShrink: 0 }}>&#183;</span>
+                    <span style={{ color: 'var(--color-sand)', marginTop: '4px', flexShrink: 0 }}>&#183;</span>
                     <p style={{
                       fontFamily: 'AtypText, sans-serif',
                       fontWeight: 300,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#e8e0d6',
+                      color: 'var(--color-sand)',
                     }}>
                       {texto}
                     </p>
@@ -562,8 +562,8 @@ export default function InspiraPage() {
                 fontSize: '13px',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#F5F5F2',
-                border: '1px solid #F5F5F2',
+                color: 'var(--color-white)',
+                border: '1px solid var(--color-white)',
                 padding: '0.75rem 1.5rem',
                 borderRadius: 0,
                 textDecoration: 'none',
@@ -576,7 +576,7 @@ export default function InspiraPage() {
       </section>
 
       {/* S6 — COMO COMEÇA | Teal */}
-      <section style={{ backgroundColor: '#004757', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-teal)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -584,7 +584,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Processo
@@ -592,24 +592,24 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '32px',
             maxWidth: '700px',
           }}>
             Três etapas antes do{' '}
-            <span style={{ color: '#eb5c2e' }}>diagnóstico</span>.
+            <span style={{ color: 'var(--color-ember)' }}>diagnóstico</span>.
           </h2>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             maxWidth: '680px',
             marginBottom: '80px',
           }}>
             Gabriela Aguiar conduz o INSPIRA do início ao fim. Com mais de uma década em ecossistemas globais de inovação e diagnósticos reais de empresas de serviços no Brasil, é ela quem verifica as condições, propõe o escopo e integra as seis camadas em síntese. MIT Universal AI Foundational Modules (em andamento, 2026). O INSPIRA é a metodologia de diagnóstico da Pira Labs dentro do{' '}
-            <a href="/creative-business-turnaround" style={{ color: '#F5F5F2', textDecoration: 'underline' }}>
+            <a href="/creative-business-turnaround" style={{ color: 'var(--color-white)', textDecoration: 'underline' }}>
               Creative Business Turnaround
             </a>.
           </p>
@@ -634,7 +634,7 @@ export default function InspiraPage() {
                     fontFamily: 'AtypDisplay, sans-serif',
                     fontWeight: 600,
                     fontSize: '1.125rem',
-                    color: '#F5F5F2',
+                    color: 'var(--color-white)',
                     marginBottom: '12px',
                   }}>
                     {etapa.titulo}
@@ -644,7 +644,7 @@ export default function InspiraPage() {
                     fontWeight: 300,
                     fontSize: '0.9375rem',
                     lineHeight: 1.7,
-                    color: '#e8e0d6',
+                    color: 'var(--color-sand)',
                   }}>
                     {etapa.texto}
                   </p>
@@ -656,7 +656,7 @@ export default function InspiraPage() {
       </section>
 
       {/* S7 — FAQ | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: '120px 80px' }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: '120px 80px' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -672,7 +672,7 @@ export default function InspiraPage() {
           <h2 className="type-h1" style={{
             fontWeight: 400,
             lineHeight: 1.15,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
@@ -693,7 +693,7 @@ export default function InspiraPage() {
                   fontFamily: 'AtypText, sans-serif',
                   fontWeight: 400,
                   fontSize: '1rem',
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   padding: '24px 0',
                   cursor: 'pointer',
                   listStyle: 'none',
@@ -709,7 +709,7 @@ export default function InspiraPage() {
                   fontWeight: 300,
                   fontSize: '0.9375rem',
                   lineHeight: 1.7,
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   paddingBottom: '24px',
                   maxWidth: '680px',
                 }}>
@@ -724,12 +724,12 @@ export default function InspiraPage() {
       <ClientBenefits />
 
       {/* FINALCTA | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: '120px 80px', textAlign: 'center' }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: '120px 80px', textAlign: 'center' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h2 className="type-h2" style={{
             fontWeight: 300,
             lineHeight: 1.2,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '40px',
           }}>
             O INSPIRA começa quando a conversa começa.
@@ -745,8 +745,8 @@ export default function InspiraPage() {
               fontSize: '15px',
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
-              color: '#F5F5F2',
-              backgroundColor: '#eb5c2e',
+              color: 'var(--color-white)',
+              backgroundColor: 'var(--color-ember)',
               padding: '0.75rem 1.5rem',
               borderRadius: 0,
               textDecoration: 'none',
@@ -758,7 +758,7 @@ export default function InspiraPage() {
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 300,
             fontSize: '0.75rem',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginTop: '16px',
           }}>
             A conversa de calibragem não é venda. É verificação.

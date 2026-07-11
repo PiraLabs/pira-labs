@@ -44,18 +44,18 @@ export default async function AntesPiraArquivoPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* BREADCRUMB */}
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6', padding: PAD_BREAD }}>
-        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#05262e' }}>
-          <li><a href="/" style={{ color: '#05262e', textDecoration: 'none' }}>Home</a></li>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: PAD_BREAD }}>
+        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-ink)' }}>
+          <li><a href="/" style={{ color: 'var(--color-ink)', textDecoration: 'none' }}>Home</a></li>
           <li style={{ color: '#1A5568' }}>/</li>
-          <li><a href="/antes-pira" style={{ color: '#05262e', textDecoration: 'none' }}>Antes, Pira</a></li>
+          <li><a href="/antes-pira" style={{ color: 'var(--color-ink)', textDecoration: 'none' }}>Antes, Pira</a></li>
           <li style={{ color: '#1A5568' }}>/</li>
           <li style={{ color: '#1A5568' }}>Arquivo</li>
         </ol>
       </nav>
 
       {/* HERO | Sand */}
-      <section style={{ backgroundColor: '#e8e0d6', padding: PAD }}>
+      <section style={{ backgroundColor: 'var(--color-sand)', padding: PAD }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -63,7 +63,7 @@ export default async function AntesPiraArquivoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '24px',
           }}>
             Antes, Pira
@@ -74,7 +74,7 @@ export default async function AntesPiraArquivoPage() {
             fontSize: 'clamp(2.375rem, 6.5vw, 4.5rem)',
             lineHeight: 1.1,
             letterSpacing: '-0.025em',
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '32px',
             maxWidth: '800px',
           }}>
@@ -85,7 +85,7 @@ export default async function AntesPiraArquivoPage() {
             fontWeight: 400,
             fontSize: '1.125rem',
             lineHeight: 1.6,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '560px',
           }}>
             O arquivo completo da publicação editorial da Pira Labs.
@@ -94,7 +94,7 @@ export default async function AntesPiraArquivoPage() {
       </section>
 
       {/* LISTA COMPLETA | Ink */}
-      <section style={{ backgroundColor: '#05262e', padding: PAD }}>
+      <section style={{ backgroundColor: 'var(--color-ink)', padding: PAD }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto' }}>
           {posts.length > 0 ? (
             <div style={{ maxWidth: '800px', display: 'flex', flexDirection: 'column' }}>
@@ -128,7 +128,7 @@ export default async function AntesPiraArquivoPage() {
                         fontSize: 'clamp(1.125rem, 2vw, 1.5rem)',
                         lineHeight: 1.25,
                         letterSpacing: '-0.01em',
-                        color: '#F5F5F2',
+                        color: 'var(--color-white)',
                         textDecoration: 'none',
                         display: 'block',
                       }}
@@ -142,7 +142,7 @@ export default async function AntesPiraArquivoPage() {
                       fontWeight: 400,
                       fontSize: '0.9375rem',
                       lineHeight: 1.7,
-                      color: '#e8e0d6',
+                      color: 'var(--color-sand)',
                       marginBottom: '16px',
                       maxWidth: '640px',
                       display: '-webkit-box',
@@ -163,7 +163,7 @@ export default async function AntesPiraArquivoPage() {
                       fontSize: '0.75rem',
                       letterSpacing: '0.14em',
                       textTransform: 'uppercase',
-                      color: '#e8e0d6',
+                      color: 'var(--color-sand)',
                       textDecoration: 'none',
                     }}
                   >
@@ -178,7 +178,7 @@ export default async function AntesPiraArquivoPage() {
               fontFamily: 'AtypText, sans-serif',
               fontWeight: 400,
               fontSize: '1rem',
-              color: '#e8e0d6',
+              color: 'var(--color-sand)',
             }}>
               As edições estão disponíveis diretamente no Substack.
             </p>
@@ -195,7 +195,7 @@ export default async function AntesPiraArquivoPage() {
                 fontSize: '0.8125rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 textDecoration: 'none',
               }}
             >

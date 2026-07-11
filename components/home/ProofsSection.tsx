@@ -1,9 +1,9 @@
-const INK     = "#05262e"
-const WHITE   = "#F5F5F2"
-const SAND    = "#e8e0d6"
+const INK     = "var(--color-ink)"
+const WHITE   = "var(--color-white)"
+const SAND    = "var(--color-sand)"
 const TEALMID = "#1A5568"
 const TAUPE   = "#b0a596"
-const EMBER   = "#eb5c2e"
+const EMBER   = "var(--color-ember)"
 
 interface ProofBlock {
   metric: string

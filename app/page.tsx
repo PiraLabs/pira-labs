@@ -104,7 +104,7 @@ export default function HomePage() {
       {/* HOME-8 · ANTES, PIRA */}
       <EditorialSection />
       {/* HOME-8B · NEWSLETTER CTA */}
-      <section style={{ backgroundColor: "#e8e0d6", padding: "clamp(5rem,10vw,7.5rem) 1.5rem" }}>
+      <section style={{ backgroundColor: "var(--color-sand)", padding: "clamp(5rem,10vw,7.5rem) 1.5rem" }}>
         <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
           <div style={{ maxWidth: "640px" }}>
             <p
@@ -124,7 +124,7 @@ export default function HomePage() {
               style={{
                 fontSize: "18px",
                 fontFamily: "var(--font-atyp-text)",
-                color: "#05262e",
+                color: "var(--color-ink)",
                 lineHeight: "1.6",
                 marginBottom: "2rem",
               }}
@@ -136,8 +136,8 @@ export default function HomePage() {
               style={{
                 display: "inline-flex",
                 alignItems: "center",
-                backgroundColor: "#eb5c2e",
-                color: "#F5F5F2",
+                backgroundColor: "var(--color-ember)",
+                color: "var(--color-white)",
                 fontFamily: "var(--font-atyp-text)",
                 fontWeight: 600,
                 fontSize: "15px",

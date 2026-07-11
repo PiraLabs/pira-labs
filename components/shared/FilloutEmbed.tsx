@@ -14,10 +14,10 @@ export default function FilloutEmbed({ origin, title }: FilloutEmbedProps = {}) 
   if (isPlaceholder) {
     return (
       <div className="p-10 text-center" style={{ border: "1px solid rgba(245,245,242,0.12)" }}>
-        <p className="font-body text-sm" style={{ color: "#e8e0d6" }}>
+        <p className="font-body text-sm" style={{ color: "var(--color-sand)" }}>
           Formulário Fillout pendente de configuração.
           <br />
-          <code className="text-xs" style={{ color: "#e8e0d6" }}>NEXT_PUBLIC_FILLOUT_URL</code> não definido.
+          <code className="text-xs" style={{ color: "var(--color-sand)" }}>NEXT_PUBLIC_FILLOUT_URL</code> não definido.
         </p>
       </div>
     );

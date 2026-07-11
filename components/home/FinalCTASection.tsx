@@ -1,12 +1,12 @@
-/* HOME-11 · CTA Final · fundo Ink #05262e
+/* HOME-11 · CTA Final · fundo Ink var(--color-ink)
    Server component estático · frase de fecho White (sem Ember span, proibido)
    Botão RESPIRE = BTN-1 Ember sólido, hover por movimento (Eixo 6)
    Único Ember da seção = o botão (Schindler) */
 
-const INK = "#05262e"
-const WHITE = "#F5F5F2"
-const SAND = "#e8e0d6"
-const EMBER = "#eb5c2e"
+const INK = "var(--color-ink)"
+const WHITE = "var(--color-white)"
+const SAND = "var(--color-sand)"
+const EMBER = "var(--color-ember)"
 
 export function FinalCTASection() {
   return (

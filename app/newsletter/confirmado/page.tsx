@@ -53,7 +53,7 @@ export default function NewsletterConfirmadoPage() {
         <div className="max-w-xl">
           <p
             className="font-body"
-            style={{ color: "#05262e", fontSize: "18px", lineHeight: "1.6", marginBottom: "1.5rem" }}
+            style={{ color: "var(--color-ink)", fontSize: "18px", lineHeight: "1.6", marginBottom: "1.5rem" }}
           >
             Inscrição confirmada. A próxima edição chega assim que sair.
             Enquanto isso, o Substack{" "}

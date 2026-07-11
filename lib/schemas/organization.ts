@@ -67,7 +67,6 @@ export const organizationSchema = {
       sameAs: [
         "https://www.linkedin.com/in/celsorielli/",
         "https://www.wikidata.org/wiki/Q138846692",
-        "https://www.crunchbase.com/person/celso-gama",
       ],
       hasCredential: [
         {

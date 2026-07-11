@@ -132,7 +132,7 @@ export default function TranspiraJuridicoPage() {
       />
 
       {/* BREADCRUMB */}
-      <nav aria-label="Breadcrumb" style={{ backgroundColor: '#e8e0d6' }}>
+      <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site" style={{ paddingTop: '12px', paddingBottom: '12px' }}>
         <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
           <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Início</a></li>
@@ -145,7 +145,7 @@ export default function TranspiraJuridicoPage() {
       </nav>
 
       {/* S1 — HERO | Sand */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#e8e0d6' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -159,7 +159,7 @@ export default function TranspiraJuridicoPage() {
             TRANSPIRA JURÍDICO · Execução operacional de legal ops
           </p>
           <h1 className="type-display" style={{
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '32px',
             maxWidth: '800px',
             fontWeight: 700,
@@ -171,7 +171,7 @@ export default function TranspiraJuridicoPage() {
             fontWeight: 300,
             fontSize: '1.125rem',
             lineHeight: 1.6,
-            color: '#05262e',
+            color: 'var(--color-ink)',
             maxWidth: '600px',
             marginBottom: '40px',
           }}>
@@ -198,7 +198,7 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* S2 — O PROBLEMA | Ink */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#05262e' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-ink)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -206,43 +206,43 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O QUE O MERCADO NÃO RESOLVEU
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
             IA jurídica sem método escala o ruído que já{' '}
-            <span style={{ color: '#eb5c2e' }}>existia</span>.
+            <span style={{ color: 'var(--color-ember)' }}>existia</span>.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '24px', marginBottom: '48px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Escritórios de advocacia têm uma camada de complexidade que outras empresas de serviços não têm. <strong style={{ fontWeight: 600 }}>Confidencialidade rigorosa. Responsabilidade técnica intransferível do advogado.</strong> Volume de trabalho mecânico que cresceu nos últimos anos sem que a estrutura de entrega tenha acompanhado.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               A maioria das tentativas de IA jurídica entra pelo lado errado. <strong style={{ fontWeight: 600 }}>Ferramenta primeiro, processo depois.</strong> O relatório &#8220;The GenAI Divide: State of AI in Business 2025&#8221;, do MIT Media Lab, iniciativa NANDA, publicado em julho de 2025, identificou que <strong style={{ fontWeight: 600 }}>95% dos pilotos de IA generativa estagnam na fase piloto, sem impacto mensurável no resultado financeiro.</strong> No jurídico, a causa é a mesma: sem método antes da ferramenta, o resultado é mais uma camada de retrabalho sobre um fluxo que já estava quebrado.
             </p>
           </div>
           <div style={{ borderTop: '1px solid rgba(245,245,242,0.12)', paddingTop: '48px', marginTop: '8px', marginBottom: '8px' }}>
-            <p className="type-display" style={{ color: '#F5F5F2', fontWeight: 700, lineHeight: 1.0, marginBottom: '8px' }}>
+            <p className="type-display" style={{ color: 'var(--color-white)', fontWeight: 700, lineHeight: 1.0, marginBottom: '8px' }}>
               400h <span style={{ color: '#b0a596', fontWeight: 400 }}>→</span> 36h
             </p>
             <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '0.75rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#b0a596', marginBottom: '24px' }}>
               mensais · mesmo time · R$160k de capacidade adicional estimada pelo cliente
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2', marginBottom: '48px' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)', marginBottom: '48px' }}>
               Com o TRANSPIRA Jurídico, um escritório de advocacia executou em 36 horas mensais o que estimava que ocupava 400 horas da equipe. Não foi substituição. Foi o julgamento do advogado operando sem o peso do trabalho mecânico.
             </p>
           </div>
-          <blockquote style={{ borderLeft: '2px solid #eb5c2e', paddingLeft: '32px', marginTop: '0', maxWidth: '720px' }}>
+          <blockquote style={{ borderLeft: '2px solid var(--color-ember)', paddingLeft: '32px', marginTop: '0', maxWidth: '720px' }}>
             <p className="type-h2" style={{
               fontStyle: 'italic',
-              color: '#F5F5F2',
+              color: 'var(--color-white)',
               marginBottom: '16px',
               fontWeight: 300,
             }}>
@@ -263,7 +263,7 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* S3 — O QUE É | Teal */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#004757' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-teal)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -271,25 +271,25 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             O método
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '40px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
             Execução operacional de legal ops. Quem conduz entende de processo jurídico, não só de{' '}
-            <span style={{ color: '#eb5c2e' }}>ferramenta</span>.
+            <span style={{ color: 'var(--color-ember)' }}>ferramenta</span>.
           </h2>
           <div style={{ maxWidth: '720px', display: 'flex', flexDirection: 'column', gap: '20px', marginBottom: '48px' }}>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O TRANSPIRA Jurídico é a frente de execução da Pira Labs para operações jurídicas com <strong style={{ fontWeight: 600 }}>alto volume de trabalho mecânico repetitivo.</strong> Entra no fluxo de trabalho real do escritório ou departamento, identifica onde a IA amplifica capacidade e <strong style={{ fontWeight: 600 }}>executa essa amplificação sob supervisão humana obrigatória em cada entrega.</strong>
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               Não é diagnóstico. Não é relatório. <strong style={{ fontWeight: 600 }}>É o trabalho sendo feito de forma diferente,</strong> com a responsabilidade jurídica onde ela pertence: com o advogado habilitado do cliente.
             </p>
           </div>
@@ -300,12 +300,12 @@ export default function TranspiraJuridicoPage() {
               fontSize: '0.75rem',
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
-              color: '#e8e0d6',
+              color: 'var(--color-sand)',
               marginBottom: '16px',
             }}>
               COMO O TRANSPIRA JURÍDICO OPERA
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: '#F5F5F2' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O TRANSPIRA Jurídico tem dois modelos de atuação. O Modelo A constrói capacidade interna. O Modelo B apoia a execução operacional sob demanda. A escolha depende do que o escritório precisa agora.
             </p>
           </div>
@@ -313,7 +313,7 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* S4 — OS DOIS MODELOS | Sand */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#e8e0d6' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -327,7 +327,7 @@ export default function TranspiraJuridicoPage() {
             COMO TRABALHAMOS
           </p>
           <h2 className="type-h1" style={{
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
             fontWeight: 400,
@@ -338,7 +338,7 @@ export default function TranspiraJuridicoPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 
             {/* MODELO A */}
-            <div style={{ backgroundColor: '#F5F5F2', padding: 'clamp(24px, 4vw, 48px)', borderTop: '1px solid rgba(5,38,46,0.12)' }}>
+            <div style={{ backgroundColor: 'var(--color-white)', padding: 'clamp(24px, 4vw, 48px)', borderTop: '1px solid rgba(5,38,46,0.12)' }}>
               <p style={{
                 fontFamily: 'AtypText, sans-serif',
                 fontWeight: 600,
@@ -350,10 +350,10 @@ export default function TranspiraJuridicoPage() {
               }}>
                 MODELO A
               </p>
-              <h3 className="type-h3" style={{ color: '#05262e', marginBottom: '20px', fontWeight: 400 }}>
+              <h3 className="type-h3" style={{ color: 'var(--color-ink)', marginBottom: '20px', fontWeight: 400 }}>
                 Implementação junto ao time
               </h3>
-              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#05262e', marginBottom: '28px' }}>
+              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-ink)', marginBottom: '28px' }}>
                 O Modelo A é a primeira configuração do TRANSPIRA Jurídico para escritórios que querem construir capacidade interna. A Pira Labs entra no escritório, redesenha os fluxos de trabalho jurídico e implementa IA onde ela amplifica capacidade sem criar risco. A equipe aprende fazendo. No final, a operação roda sem depender da Pira Labs.
               </p>
               <p style={{
@@ -375,24 +375,24 @@ export default function TranspiraJuridicoPage() {
                   'Capacitação do time para operar o novo desenho',
                   'Gates de aprovação humana em cada etapa',
                 ].map((item) => (
-                  <li key={item} style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.875rem', lineHeight: 1.6, color: '#05262e', display: 'flex', gap: '10px' }}>
+                  <li key={item} style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.875rem', lineHeight: 1.6, color: 'var(--color-ink)', display: 'flex', gap: '10px' }}>
                     <span style={{ color: '#1A5568', flexShrink: 0 }}>·</span>
                     {item}
                   </li>
                 ))}
               </ul>
               <div style={{ borderTop: '1px solid rgba(5,38,46,0.12)', paddingTop: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: '#05262e' }}>
+                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: 'var(--color-ink)' }}>
                   <strong style={{ fontWeight: 600 }}>Para quem:</strong> escritórios que querem construir capacidade interna.
                 </p>
-                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: '#05262e' }}>
+                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: 'var(--color-ink)' }}>
                   <strong style={{ fontWeight: 600 }}>Duração típica:</strong> 12 a 20 semanas.
                 </p>
               </div>
             </div>
 
             {/* MODELO B */}
-            <div style={{ backgroundColor: '#F5F5F2', padding: 'clamp(24px, 4vw, 48px)', borderTop: '1px solid rgba(5,38,46,0.12)' }}>
+            <div style={{ backgroundColor: 'var(--color-white)', padding: 'clamp(24px, 4vw, 48px)', borderTop: '1px solid rgba(5,38,46,0.12)' }}>
               <p style={{
                 fontFamily: 'AtypText, sans-serif',
                 fontWeight: 600,
@@ -404,10 +404,10 @@ export default function TranspiraJuridicoPage() {
               }}>
                 MODELO B
               </p>
-              <h3 className="type-h3" style={{ color: '#05262e', marginBottom: '20px', fontWeight: 400 }}>
+              <h3 className="type-h3" style={{ color: 'var(--color-ink)', marginBottom: '20px', fontWeight: 400 }}>
                 Capacidade operacional assistida sob demanda
               </h3>
-              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#05262e', marginBottom: '28px' }}>
+              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-ink)', marginBottom: '28px' }}>
                 O Modelo B é a segunda configuração do TRANSPIRA Jurídico para escritórios com volume alto de atividade mecânica repetitiva. A Pira Labs apoia a execução operacional de legal ops sob orientação do escritório. Todo material produzido é insumo operacional para revisão e validação do advogado habilitado do próprio escritório.
               </p>
               <p style={{
@@ -429,17 +429,17 @@ export default function TranspiraJuridicoPage() {
                   'Organização e sistematização de documentação interna',
                   'Preparação de materiais preliminares para revisão e validação do advogado',
                 ].map((item) => (
-                  <li key={item} style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.875rem', lineHeight: 1.6, color: '#05262e', display: 'flex', gap: '10px' }}>
+                  <li key={item} style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.875rem', lineHeight: 1.6, color: 'var(--color-ink)', display: 'flex', gap: '10px' }}>
                     <span style={{ color: '#1A5568', flexShrink: 0 }}>·</span>
                     {item}
                   </li>
                 ))}
               </ul>
               <div style={{ borderTop: '1px solid rgba(5,38,46,0.12)', paddingTop: '20px', display: 'flex', flexDirection: 'column', gap: '6px' }}>
-                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: '#05262e' }}>
+                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: 'var(--color-ink)' }}>
                   <strong style={{ fontWeight: 600 }}>Para quem:</strong> escritórios com volume alto de atividade mecânica repetitiva.
                 </p>
-                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: '#05262e' }}>
+                <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.8125rem', color: 'var(--color-ink)' }}>
                   <strong style={{ fontWeight: 600 }}>Duração:</strong> por projeto, escopo definido antes de começar. Investimento sob consulta.
                 </p>
               </div>
@@ -453,7 +453,7 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* S5 — PARA QUEM É + CTA INTERMEDIÁRIO | Ink */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#05262e' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-ink)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -461,19 +461,19 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             PARA QUEM É O TRANSPIRA JURÍDICO
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '64px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
             Escritórios e departamentos jurídicos com volume. Decisores com autonomia real para mudar o funcionamento da{' '}
-            <span style={{ color: '#eb5c2e' }}>operação</span>.
+            <span style={{ color: 'var(--color-ember)' }}>operação</span>.
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20" style={{ maxWidth: '1000px' }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
@@ -485,8 +485,8 @@ export default function TranspiraJuridicoPage() {
                 { texto: <>Quem não veio do INSPIRA Jurídico pode fazer o diagnóstico <strong style={{ fontWeight: 600 }}>como parte da abertura do projeto.</strong></> },
               ].map((item, i) => (
                 <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                  <span style={{ color: '#F5F5F2', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
-                  <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#F5F5F2' }}>{item.texto}</p>
+                  <span style={{ color: 'var(--color-white)', marginTop: '4px', flexShrink: 0 }}>&#8594;</span>
+                  <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-white)' }}>{item.texto}</p>
                 </div>
               ))}
             </div>
@@ -497,21 +497,21 @@ export default function TranspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#e8e0d6',
+                color: 'var(--color-sand)',
                 marginBottom: '32px',
               }}>
                 Não faz sentido se
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
                 {[
-                  { texto: <>O escritório busca <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>terceirizar a responsabilidade jurídica.</strong> O TRANSPIRA Jurídico opera dentro da operação, não no lugar da equipe jurídica.</> },
-                  { texto: <>Não há advogado habilitado disponível para revisar cada entrega. <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>A supervisão humana não é protocolo. É condição de funcionamento.</strong></> },
-                  { texto: <>O objetivo é resultado <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>sem mudar o fluxo de trabalho que existe hoje.</strong> O TRANSPIRA Jurídico redesenha o fluxo.</> },
-                  { texto: <>O escritório está em <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>colapso operacional</strong> sem estrutura mínima para absorver mudança.</> },
+                  { texto: <>O escritório busca <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>terceirizar a responsabilidade jurídica.</strong> O TRANSPIRA Jurídico opera dentro da operação, não no lugar da equipe jurídica.</> },
+                  { texto: <>Não há advogado habilitado disponível para revisar cada entrega. <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>A supervisão humana não é protocolo. É condição de funcionamento.</strong></> },
+                  { texto: <>O objetivo é resultado <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>sem mudar o fluxo de trabalho que existe hoje.</strong> O TRANSPIRA Jurídico redesenha o fluxo.</> },
+                  { texto: <>O escritório está em <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>colapso operacional</strong> sem estrutura mínima para absorver mudança.</> },
                 ].map((item, i) => (
                   <div key={i} style={{ display: 'flex', gap: '16px' }}>
-                    <span style={{ color: '#e8e0d6', marginTop: '4px', flexShrink: 0 }}>·</span>
-                    <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#e8e0d6' }}>{item.texto}</p>
+                    <span style={{ color: 'var(--color-sand)', marginTop: '4px', flexShrink: 0 }}>·</span>
+                    <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-sand)' }}>{item.texto}</p>
                   </div>
                 ))}
               </div>
@@ -538,7 +538,7 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* S6 — QUEM CONDUZ | Teal */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#004757' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-teal)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -546,43 +546,43 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#e8e0d6',
+            color: 'var(--color-sand)',
             marginBottom: '24px',
           }}>
             Execução direta
           </p>
           <h2 className="type-h1" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '48px',
             maxWidth: '700px',
             fontWeight: 400,
           }}>
             Celso Rielli entra na operação. Sai quando o resultado acordado é{' '}
-            <span style={{ color: '#eb5c2e' }}>verificado</span>.
+            <span style={{ color: 'var(--color-ember)' }}>verificado</span>.
           </h2>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 300,
             fontSize: '1rem',
             lineHeight: 1.7,
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             maxWidth: '720px',
             marginBottom: '64px',
           }}>
             Não há equipe júnior entre o problema e a execução. Celso Rielli conduz o TRANSPIRA Jurídico do início ao fim.
           </p>
           <div style={{ maxWidth: '720px' }}>
-            <h3 className="type-h3" style={{ color: '#F5F5F2', marginBottom: '16px' }}>
+            <h3 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '16px' }}>
               Celso Rielli
             </h3>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#e8e0d6', marginBottom: '24px' }}>
-              COO e Co-founder da Pira Labs. <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper.</strong> Conduziu o projeto que resultou na evidência <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>400h&#8594;36h</strong> referenciada nesta página.
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-sand)', marginBottom: '24px' }}>
+              COO e Co-founder da Pira Labs. <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>Bacharelando em Direito (Mackenzie). MIT Applied AI Certificate Program, em andamento (2026). MBA pelo Insper.</strong> Conduziu o projeto que resultou na evidência <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>400h&#8594;36h</strong> referenciada nesta página.
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#e8e0d6', marginBottom: '40px' }}>
-              O diferencial não é a ferramenta. <strong style={{ fontWeight: 600, color: '#F5F5F2' }}>É quem opera a ferramenta entendendo o que está em jogo em cada decisão jurídica.</strong>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-sand)', marginBottom: '40px' }}>
+              O diferencial não é a ferramenta. <strong style={{ fontWeight: 600, color: 'var(--color-white)' }}>É quem opera a ferramenta entendendo o que está em jogo em cada decisão jurídica.</strong>
             </p>
             <div style={{ borderLeft: '2px solid rgba(232,224,214,0.12)', paddingLeft: '24px' }}>
-              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: '#e8e0d6' }}>
+              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.9375rem', lineHeight: 1.7, color: 'var(--color-sand)' }}>
                 A Pira Labs só utiliza ferramentas de IA no projeto após validação prévia das condições de uso, tratamento de dados e restrições de treinamento aplicáveis ao cliente. O TRANSPIRA Jurídico opera com NDA ou instrumento equivalente de confidencialidade assinado antes de qualquer acesso a documentos, sistemas ou informações do escritório.
               </p>
             </div>
@@ -591,7 +591,7 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* S7 — FAQ | Sand */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#e8e0d6' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site">
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -605,7 +605,7 @@ export default function TranspiraJuridicoPage() {
             Perguntas frequentes
           </p>
           <h2 className="type-h1" style={{
-            color: '#05262e',
+            color: 'var(--color-ink)',
             marginBottom: '64px',
             maxWidth: '700px',
             fontWeight: 400,
@@ -649,7 +649,7 @@ export default function TranspiraJuridicoPage() {
                   fontFamily: 'AtypText, sans-serif',
                   fontWeight: 400,
                   fontSize: '1rem',
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   padding: '24px 0',
                   cursor: 'pointer',
                   listStyle: 'none',
@@ -665,7 +665,7 @@ export default function TranspiraJuridicoPage() {
                   fontWeight: 300,
                   fontSize: '0.9375rem',
                   lineHeight: 1.7,
-                  color: '#05262e',
+                  color: 'var(--color-ink)',
                   paddingBottom: '24px',
                   maxWidth: '680px',
                 }}>
@@ -678,10 +678,10 @@ export default function TranspiraJuridicoPage() {
       </section>
 
       {/* FINALCTA | Ink */}
-      <section className="section-pt section-pb" style={{ backgroundColor: '#05262e', textAlign: 'center' }}>
+      <section className="section-pt section-pb" style={{ backgroundColor: 'var(--color-ink)', textAlign: 'center' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h2 className="type-h2" style={{
-            color: '#F5F5F2',
+            color: 'var(--color-white)',
             marginBottom: '40px',
             fontWeight: 400,
           }}>

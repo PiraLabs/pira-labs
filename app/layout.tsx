@@ -83,7 +83,7 @@ export default function RootLayout({
       className={`${atypDisplay.variable} ${atypText.variable}`}
       suppressHydrationWarning
     >
-      <body className="font-body text-sand antialiased" style={{ backgroundColor: "#05262e" }}>
+      <body className="font-body text-sand antialiased" style={{ backgroundColor: "var(--color-ink)" }}>
         <SkipLink />
         <Header />
         <main id="main-content">{children}</main>

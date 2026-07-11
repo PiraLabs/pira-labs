@@ -97,10 +97,10 @@ const signals = [
   { num: "05", title: "Perceived value disconnected from delivered value", text: "The work is good, but the client does not see what they are paying for. Renewal conversations are always difficult. The business feels it is worth more than it manages to charge." },
 ]
 
-const INK   = "#05262e"
-const TEAL  = "#004757"
-const SAND  = "#e8e0d6"
-const WHITE = "#F5F5F2"
+const INK   = "var(--color-ink)"
+const TEAL  = "var(--color-teal)"
+const SAND  = "var(--color-sand)"
+const WHITE = "var(--color-white)"
 const TAUPE = "#b0a596"
 
 export default function EnCBTPage() {
@@ -188,7 +188,7 @@ export default function EnCBTPage() {
                 <tr>
                   <th className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: TAUPE, textAlign: "left", padding: "12px 16px 12px 0", borderBottom: "1px solid rgba(232,224,214,0.15)" }}>Dimension</th>
                   <th className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: TAUPE, textAlign: "left", padding: "12px 16px", borderBottom: "1px solid rgba(232,224,214,0.15)" }}>Without intervention now</th>
-                  <th className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#eb5c2e", textAlign: "left", padding: "12px 0 12px 16px", borderBottom: "1px solid rgba(232,224,214,0.15)" }}>Creative Business Turnaround</th>
+                  <th className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-ember)", textAlign: "left", padding: "12px 0 12px 16px", borderBottom: "1px solid rgba(232,224,214,0.15)" }}>Creative Business Turnaround</th>
                 </tr>
               </thead>
               <tbody>

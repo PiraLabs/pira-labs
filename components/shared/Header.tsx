@@ -88,7 +88,7 @@ export function Header() {
     fontFamily: 'var(--font-atyp-text)',
     fontSize: '11px',
     fontWeight: 600,
-    color: '#F5F5F2',
+    color: 'var(--color-white)',
     opacity: active ? 1 : 0.4,
     letterSpacing: '0.06em',
     textDecoration: 'none',
@@ -98,7 +98,7 @@ export function Header() {
   const langToggle = (
     <div style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
       <Link href={ptHref} style={langStyle(!isEN)}>PT</Link>
-      <span style={{ color: '#F5F5F2', opacity: 0.3, fontSize: '11px' }}>/</span>
+      <span style={{ color: 'var(--color-white)', opacity: 0.3, fontSize: '11px' }}>/</span>
       <Link href={enHref} style={langStyle(isEN)}>EN</Link>
     </div>
   )
@@ -110,7 +110,7 @@ export function Header() {
           position: 'sticky',
           top: 0,
           zIndex: 50,
-          backgroundColor: '#05262e',
+          backgroundColor: 'var(--color-ink)',
           height: '64px',
           width: '100%',
         }}
@@ -170,13 +170,13 @@ export function Header() {
                     fontSize: 'clamp(11px, 1vw, 14px)',
                     textTransform: 'uppercase',
                     letterSpacing: '0.06em',
-                    color: openDropdown === item.label ? '#F5F5F2' : '#b0a596',
+                    color: openDropdown === item.label ? 'var(--color-white)' : '#b0a596',
                     whiteSpace: 'nowrap',
                     padding: '4px 0',
                     transition: 'opacity 0.15s ease',
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = '#F5F5F2')}
-                  onMouseLeave={(e) => (e.currentTarget.style.color = openDropdown === item.label ? '#F5F5F2' : '#b0a596')}
+                  onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
+                  onMouseLeave={(e) => (e.currentTarget.style.color = openDropdown === item.label ? 'var(--color-white)' : '#b0a596')}
                 >
                   {item.label}
                   <span style={{ fontSize: '10px', opacity: 0.6 }}>▾</span>
@@ -190,7 +190,7 @@ export function Header() {
                       top: '100%',
                       left: 0,
                       marginTop: '8px',
-                      backgroundColor: '#05262e',
+                      backgroundColor: 'var(--color-ink)',
                       border: '1px solid rgba(245,245,242,0.1)',
                       borderRadius: 0,
                       padding: '8px 0',
@@ -213,7 +213,7 @@ export function Header() {
                           textDecoration: 'none',
                         }}
                         onMouseEnter={(e) => {
-                          e.currentTarget.style.color = '#F5F5F2'
+                          e.currentTarget.style.color = 'var(--color-white)'
                           e.currentTarget.style.paddingLeft = '24px'
                         }}
                         onMouseLeave={(e) => {
@@ -238,13 +238,13 @@ export function Header() {
                 fontSize: 'clamp(11px, 1vw, 14px)',
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
-                color: pathname === '/chama' ? '#F5F5F2' : '#b0a596',
+                color: pathname === '/chama' ? 'var(--color-white)' : '#b0a596',
                 whiteSpace: 'nowrap',
                 textDecoration: 'none',
                 transition: 'color 0.15s ease',
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = '#F5F5F2')}
-              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/chama' ? '#F5F5F2' : '#b0a596')}
+              onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/chama' ? 'var(--color-white)' : '#b0a596')}
             >
               Chama
             </Link>
@@ -264,19 +264,19 @@ export function Header() {
               }}
               onMouseEnter={(e) => {
                 const spans = e.currentTarget.querySelectorAll('span')
-                spans[0].style.color = '#F5F5F2'
-                spans[2].style.color = '#F5F5F2'
+                spans[0].style.color = 'var(--color-white)'
+                spans[2].style.color = 'var(--color-white)'
               }}
               onMouseLeave={(e) => {
                 const isActive = pathname === '/antes-pira'
                 const spans = e.currentTarget.querySelectorAll('span')
-                spans[0].style.color = isActive ? '#F5F5F2' : '#b0a596'
-                spans[2].style.color = isActive ? '#F5F5F2' : '#b0a596'
+                spans[0].style.color = isActive ? 'var(--color-white)' : '#b0a596'
+                spans[2].style.color = isActive ? 'var(--color-white)' : '#b0a596'
               }}
             >
-              <span style={{ color: pathname === '/antes-pira' ? '#F5F5F2' : '#b0a596' }}>Antes</span>
-              <span style={{ color: '#eb5c2e' }}>,</span>
-              <span style={{ color: pathname === '/antes-pira' ? '#F5F5F2' : '#b0a596' }}> Pira</span>
+              <span style={{ color: pathname === '/antes-pira' ? 'var(--color-white)' : '#b0a596' }}>Antes</span>
+              <span style={{ color: 'var(--color-ember)' }}>,</span>
+              <span style={{ color: pathname === '/antes-pira' ? 'var(--color-white)' : '#b0a596' }}> Pira</span>
             </Link>
             {/* Newsletter — link direto */}
             <Link
@@ -287,13 +287,13 @@ export function Header() {
                 fontSize: 'clamp(11px, 1vw, 14px)',
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
-                color: pathname === '/newsletter' ? '#F5F5F2' : '#b0a596',
+                color: pathname === '/newsletter' ? 'var(--color-white)' : '#b0a596',
                 whiteSpace: 'nowrap',
                 textDecoration: 'none',
                 transition: 'color 0.15s ease',
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = '#F5F5F2')}
-              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/newsletter' ? '#F5F5F2' : '#b0a596')}
+              onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/newsletter' ? 'var(--color-white)' : '#b0a596')}
             >
               Newsletter
             </Link>
@@ -311,8 +311,8 @@ export function Header() {
               href={CTA_HREF}
               className="hidden md:inline-flex"
               style={{
-                backgroundColor: '#eb5c2e',
-                color: '#F5F5F2',
+                backgroundColor: 'var(--color-ember)',
+                color: 'var(--color-white)',
                 fontFamily: 'var(--font-atyp-text)',
                 fontWeight: 600,
                 fontSize: '12px',
@@ -339,9 +339,9 @@ export function Header() {
               style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '8px' }}
             >
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <rect y="4" width="24" height="2" fill="#F5F5F2" />
-                <rect y="11" width="24" height="2" fill="#F5F5F2" />
-                <rect y="18" width="24" height="2" fill="#F5F5F2" />
+                <rect y="4" width="24" height="2" fill="var(--color-white)" />
+                <rect y="11" width="24" height="2" fill="var(--color-white)" />
+                <rect y="18" width="24" height="2" fill="var(--color-white)" />
               </svg>
             </button>
           </div>

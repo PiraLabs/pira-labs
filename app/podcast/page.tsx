@@ -42,7 +42,7 @@ export default function Podcast() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <main style={{ padding: '120px 80px', backgroundColor: '#05262e', minHeight: '100vh', color: '#F5F5F2' }}><p>Em breve.</p></main>
+      <main style={{ padding: '120px 80px', backgroundColor: 'var(--color-ink)', minHeight: '100vh', color: 'var(--color-white)' }}><p>Em breve.</p></main>
     </>
   )
 }

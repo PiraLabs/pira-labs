@@ -62,10 +62,10 @@ export default function TermosPage() {
       </Section>
 
       <Section variant="ink" paddingY="lg">
-        <div className="max-w-2xl font-body leading-relaxed space-y-8" style={{ color: "#e8e0d6" }}>
+        <div className="max-w-2xl font-body leading-relaxed space-y-8" style={{ color: "var(--color-sand)" }}>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>1. Aceitação dos termos</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>1. Aceitação dos termos</h2>
             <p className="mb-2">
               Ao acessar e utilizar o site piralabs.com.br, você concorda com estes Termos de Uso.
               Se não concordar com qualquer disposição, recomendamos que não utilize o site.
@@ -77,9 +77,9 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>2. Quem somos</h2>
-            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "#004757", color: "#e8e0d6" }}>
-              <p className="font-semibold" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>2. Quem somos</h2>
+            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "var(--color-teal)", color: "var(--color-sand)" }}>
+              <p className="font-semibold" style={{ color: "var(--color-white)" }}>
                 Pira Labs Consultoria Ltda.
               </p>
               <p>CNPJ: 46.954.891/0001-16</p>
@@ -90,7 +90,7 @@ export default function TermosPage() {
                 <a
                   href="mailto:inspira@piralabs.com.br"
                   className="underline transition-colors"
-                  style={{ color: "#e8e0d6" }}
+                  style={{ color: "var(--color-sand)" }}
                 >
                   inspira@piralabs.com.br
                 </a>
@@ -99,7 +99,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>3. Uso permitido do site</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>3. Uso permitido do site</h2>
             <p className="mb-2">Você pode utilizar este site para:</p>
             <ul className="space-y-1 list-disc list-inside">
               <li>Conhecer os serviços e a metodologia da Pira Labs</li>
@@ -109,7 +109,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>4. Uso proibido</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>4. Uso proibido</h2>
             <p className="mb-2">É expressamente proibido:</p>
             <ul className="space-y-1 list-disc list-inside">
               <li>
@@ -128,7 +128,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               5. Propriedade intelectual
             </h2>
             <p className="mb-2">
@@ -140,7 +140,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               6. Serviços e contratação
             </h2>
             <p className="mb-2">
@@ -155,7 +155,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               7. Limitação de responsabilidade
             </h2>
             <p className="mb-2">
@@ -167,7 +167,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               8. Disponibilidade do site
             </h2>
             <p>
@@ -178,7 +178,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>9. Links externos</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>9. Links externos</h2>
             <p>
               O site pode conter links para sites de terceiros. Esses links são fornecidos para
               conveniência e não representam endosso do conteúdo desses sites. A Pira Labs não tem
@@ -187,13 +187,13 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>10. Privacidade</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>10. Privacidade</h2>
             <p>
               O tratamento dos seus dados pessoais é regido pela nossa{" "}
               <Link
                 href="/politica-privacidade"
                 className="underline transition-colors"
-                style={{ color: "#e8e0d6" }}
+                style={{ color: "var(--color-sand)" }}
               >
                 Política de Privacidade
               </Link>
@@ -202,7 +202,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               11. Alterações nestes termos
             </h2>
             <p>
@@ -213,7 +213,7 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>
               12. Lei aplicável e foro
             </h2>
             <p>
@@ -222,24 +222,24 @@ export default function TermosPage() {
           </div>
 
           <div>
-            <h2 className="type-h3 mb-3" style={{ color: "#F5F5F2" }}>13. Contato</h2>
+            <h2 className="type-h3 mb-3" style={{ color: "var(--color-white)" }}>13. Contato</h2>
             <p className="mb-3">Para dúvidas sobre estes Termos de Uso:</p>
-            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "#004757", color: "#e8e0d6" }}>
+            <div className="p-4 text-sm space-y-1" style={{ backgroundColor: "var(--color-teal)", color: "var(--color-sand)" }}>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>E-mail:</strong>{" "}
+                <strong style={{ color: "var(--color-white)" }}>E-mail:</strong>{" "}
                 <a
                   href="mailto:inspira@piralabs.com.br"
                   className="underline transition-colors"
-                  style={{ color: "#e8e0d6" }}
+                  style={{ color: "var(--color-sand)" }}
                 >
                   inspira@piralabs.com.br
                 </a>
               </p>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>Site:</strong> piralabs.com.br
+                <strong style={{ color: "var(--color-white)" }}>Site:</strong> piralabs.com.br
               </p>
               <p>
-                <strong style={{ color: "#F5F5F2" }}>Endereço:</strong> Rua Curuzu, 117, Alto da
+                <strong style={{ color: "var(--color-white)" }}>Endereço:</strong> Rua Curuzu, 117, Alto da
                 Lapa, São Paulo/SP, CEP 05084-020
               </p>
             </div>

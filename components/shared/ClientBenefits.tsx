@@ -1,8 +1,8 @@
-const TEAL = '#004757';
-const WHITE = '#F5F5F2';
-const SAND = '#e8e0d6';
+const TEAL = 'var(--color-teal)';
+const WHITE = 'var(--color-white)';
+const SAND = 'var(--color-sand)';
 const TAUPE = '#b0a596';
-const EMBER = '#eb5c2e';
+const EMBER = 'var(--color-ember)';
 
 export function ClientBenefits() {
   return (
