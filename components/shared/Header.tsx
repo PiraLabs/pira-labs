@@ -170,13 +170,13 @@ export function Header() {
                     fontSize: 'clamp(11px, 1vw, 14px)',
                     textTransform: 'uppercase',
                     letterSpacing: '0.06em',
-                    color: openDropdown === item.label ? 'var(--color-white)' : '#b0a596',
+                    color: openDropdown === item.label ? 'var(--color-white)' : 'var(--color-taupe)',
                     whiteSpace: 'nowrap',
                     padding: '4px 0',
                     transition: 'opacity 0.15s ease',
                   }}
                   onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
-                  onMouseLeave={(e) => (e.currentTarget.style.color = openDropdown === item.label ? 'var(--color-white)' : '#b0a596')}
+                  onMouseLeave={(e) => (e.currentTarget.style.color = openDropdown === item.label ? 'var(--color-white)' : 'var(--color-taupe)')}
                 >
                   {item.label}
                   <span style={{ fontSize: '10px', opacity: 0.6 }}>▾</span>
@@ -207,7 +207,7 @@ export function Header() {
                           padding: '10px 20px',
                           fontFamily: 'var(--font-atyp-text)',
                           fontSize: '13px',
-                          color: '#b0a596',
+                          color: 'var(--color-taupe)',
                           whiteSpace: 'nowrap',
                           transition: 'color 0.15s ease, padding-left 0.15s ease',
                           textDecoration: 'none',
@@ -217,7 +217,7 @@ export function Header() {
                           e.currentTarget.style.paddingLeft = '24px'
                         }}
                         onMouseLeave={(e) => {
-                          e.currentTarget.style.color = '#b0a596'
+                          e.currentTarget.style.color = 'var(--color-taupe)'
                           e.currentTarget.style.paddingLeft = '20px'
                         }}
                       >
@@ -238,13 +238,13 @@ export function Header() {
                 fontSize: 'clamp(11px, 1vw, 14px)',
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
-                color: pathname === '/chama' ? 'var(--color-white)' : '#b0a596',
+                color: pathname === '/chama' ? 'var(--color-white)' : 'var(--color-taupe)',
                 whiteSpace: 'nowrap',
                 textDecoration: 'none',
                 transition: 'color 0.15s ease',
               }}
               onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
-              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/chama' ? 'var(--color-white)' : '#b0a596')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/chama' ? 'var(--color-white)' : 'var(--color-taupe)')}
             >
               Chama
             </Link>
@@ -270,13 +270,13 @@ export function Header() {
               onMouseLeave={(e) => {
                 const isActive = pathname === '/antes-pira'
                 const spans = e.currentTarget.querySelectorAll('span')
-                spans[0].style.color = isActive ? 'var(--color-white)' : '#b0a596'
-                spans[2].style.color = isActive ? 'var(--color-white)' : '#b0a596'
+                spans[0].style.color = isActive ? 'var(--color-white)' : 'var(--color-taupe)'
+                spans[2].style.color = isActive ? 'var(--color-white)' : 'var(--color-taupe)'
               }}
             >
-              <span style={{ color: pathname === '/antes-pira' ? 'var(--color-white)' : '#b0a596' }}>Antes</span>
+              <span style={{ color: pathname === '/antes-pira' ? 'var(--color-white)' : 'var(--color-taupe)' }}>Antes</span>
               <span style={{ color: 'var(--color-ember)' }}>,</span>
-              <span style={{ color: pathname === '/antes-pira' ? 'var(--color-white)' : '#b0a596' }}> Pira</span>
+              <span style={{ color: pathname === '/antes-pira' ? 'var(--color-white)' : 'var(--color-taupe)' }}> Pira</span>
             </Link>
             {/* Newsletter — link direto */}
             <Link
@@ -287,13 +287,13 @@ export function Header() {
                 fontSize: 'clamp(11px, 1vw, 14px)',
                 textTransform: 'uppercase',
                 letterSpacing: '0.06em',
-                color: pathname === '/newsletter' ? 'var(--color-white)' : '#b0a596',
+                color: pathname === '/newsletter' ? 'var(--color-white)' : 'var(--color-taupe)',
                 whiteSpace: 'nowrap',
                 textDecoration: 'none',
                 transition: 'color 0.15s ease',
               }}
               onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--color-white)')}
-              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/newsletter' ? 'var(--color-white)' : '#b0a596')}
+              onMouseLeave={(e) => (e.currentTarget.style.color = pathname === '/newsletter' ? 'var(--color-white)' : 'var(--color-taupe)')}
             >
               Newsletter
             </Link>

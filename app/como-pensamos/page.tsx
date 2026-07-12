@@ -149,7 +149,7 @@ export default function ComoPensamos() {
             }}>
               O trabalho feito no tempo certo gera um resultado que o mesmo trabalho feito <span style={{ color: "var(--color-ember)" }}>tarde</span> não gera mais.
             </p>
-            <p className="font-body" style={{ color: "#b0a596", fontSize: "0.875rem", lineHeight: 1.55 }}>
+            <p className="font-body" style={{ color: "var(--color-taupe)", fontSize: "0.875rem", lineHeight: 1.55 }}>
               Não como princípio abstrato. Como constatação de quem trabalhou dentro de operações reais e viu a janela de oportunidade se fechar.
             </p>
           </div>
@@ -317,7 +317,7 @@ export default function ComoPensamos() {
                   ) : (
                     <p style={{ fontFamily: "var(--font-atyp-text), sans-serif", fontWeight: 600, fontSize: "1.125rem", color: "var(--color-ink)", marginBottom: "6px" }}>{term}</p>
                   )}
-                  <p className="font-body leading-relaxed" style={{ color: "#1A5568", fontSize: "1.125rem" }}>{def}</p>
+                  <p className="font-body leading-relaxed" style={{ color: "var(--color-teal-mid)", fontSize: "1.125rem" }}>{def}</p>
                 </div>
               ))}
             </div>

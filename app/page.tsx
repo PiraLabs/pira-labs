@@ -114,7 +114,7 @@ export default function HomePage() {
                 fontWeight: 600,
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",
-                color: "#b0a596",
+                color: "var(--color-taupe)",
                 marginBottom: "1rem",
               }}
             >

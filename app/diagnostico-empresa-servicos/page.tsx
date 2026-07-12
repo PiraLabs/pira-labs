@@ -123,7 +123,7 @@ export default function DiagnosticoEmpresaServicosPage() {
       {/* S2 · Corpo + seis perguntas (Sand) */}
       <section style={{ backgroundColor: SAND }} className="py-16 md:py-24">
         <div className="container-site">
-          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568", marginBottom: "32px" }}>
+          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "32px" }}>
             O momento certo
           </p>
           <div style={{ maxWidth: "720px", marginBottom: "48px" }}>
@@ -151,7 +151,7 @@ export default function DiagnosticoEmpresaServicosPage() {
                   alignItems: "baseline",
                 }}
               >
-                <span className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.14em", color: "#1A5568", flexShrink: 0, minWidth: "20px" }}>
+                <span className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.14em", color: "var(--color-teal-mid)", flexShrink: 0, minWidth: "20px" }}>
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <p className="font-body" style={{ fontSize: "0.9375rem", fontWeight: 300, lineHeight: 1.7, color: INK }}>

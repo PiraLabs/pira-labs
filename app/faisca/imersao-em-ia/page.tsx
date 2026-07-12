@@ -94,9 +94,9 @@ const INK       = "var(--color-ink)"
 const TEAL      = "var(--color-teal)"
 const SAND      = "var(--color-sand)"
 const WHITE     = "var(--color-white)"
-const TEALMID   = "#1A5568"
+const TEALMID   = "var(--color-teal-mid)"
 const EMBER     = "var(--color-ember)"
-const EMBERDEEP = "#C4421A"
+const EMBERDEEP = "var(--color-ember-deep)"
 
 const EYEBROW = {
   fontSize: "0.75rem",

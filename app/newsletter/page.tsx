@@ -74,7 +74,7 @@ export default function NewsletterPage() {
           {/* Coluna esquerda · ancoragem */}
           <div>
             <h2 className="type-h2" style={{ color: "var(--color-ink)", marginBottom: "1.5rem" }}>
-              O que a Pira Labs Consulting vê <span style={{ color: "#C4421A" }}>antes</span> de publicar.
+              O que a Pira Labs Consulting vê <span style={{ color: "var(--color-ember-deep)" }}>antes</span> de publicar.
             </h2>
             <p
               className="font-body"

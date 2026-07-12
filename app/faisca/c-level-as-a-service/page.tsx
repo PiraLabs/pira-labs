@@ -103,7 +103,7 @@ export default function CLevelPage() {
         <div className="mx-auto w-full max-w-[1280px] px-6 md:px-20 py-16 md:py-24">
 
           {/* Eyebrow + H2 */}
-          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568", marginBottom: "16px" }}>
+          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "16px" }}>
             Como funciona na prática
           </p>
           <h2 className="type-h1" style={{ color: INK, marginBottom: "48px" }}>
@@ -126,7 +126,7 @@ export default function CLevelPage() {
                 <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 600, color: INK, marginBottom: "2px" }}>
                   Kika Hernandes
                 </p>
-                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 300, color: "#b0a596" }}>
+                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 300, color: "var(--color-taupe)" }}>
                   Fundadora e CEO da Pipa ·{" "}
                   <a
                     href="https://www.instagram.com/pausapipa"
@@ -144,7 +144,7 @@ export default function CLevelPage() {
           {/* Grid: contexto + o que foi feito */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12" style={{ maxWidth: "960px", marginBottom: "64px" }}>
             <div>
-              <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568", marginBottom: "20px" }}>
+              <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "20px" }}>
                 O contexto
               </p>
               {/* Identidade resumida */}
@@ -162,7 +162,7 @@ export default function CLevelPage() {
             </div>
 
             <div>
-              <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568", marginBottom: "20px" }}>
+              <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "20px" }}>
                 O que foi feito
               </p>
               <ul style={{ listStyle: "none", padding: 0, margin: 0 }} className="space-y-3">
@@ -185,7 +185,7 @@ export default function CLevelPage() {
 
           {/* Resultados — escala de evidência */}
           <div style={{ marginBottom: "64px" }}>
-            <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568", marginBottom: "32px" }}>
+            <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "32px" }}>
               Resultados verificados
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8" style={{ maxWidth: "960px" }}>
@@ -193,7 +193,7 @@ export default function CLevelPage() {
                 <p className="font-display" style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 600, color: INK, lineHeight: 1, marginBottom: "8px", letterSpacing: "-0.02em" }}>
                   2 → 4
                 </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "#b0a596", lineHeight: 1.5 }}>
+                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-taupe)", lineHeight: 1.5 }}>
                   produtos no portfólio
                 </p>
               </div>
@@ -201,7 +201,7 @@ export default function CLevelPage() {
                 <p className="font-display" style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 600, color: INK, lineHeight: 1, marginBottom: "8px", letterSpacing: "-0.02em" }}>
                   +90%
                 </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "#b0a596", lineHeight: 1.5 }}>
+                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-taupe)", lineHeight: 1.5 }}>
                   ticket médio: de R$280 para R$530
                 </p>
               </div>
@@ -209,7 +209,7 @@ export default function CLevelPage() {
                 <p className="font-display" style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 600, color: INK, lineHeight: 1, marginBottom: "8px", letterSpacing: "-0.02em" }}>
                   Oxigênio
                 </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "#b0a596", lineHeight: 1.5 }}>
+                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-taupe)", lineHeight: 1.5 }}>
                   estruturação digital: Instagram e LinkedIn · site em breve
                 </p>
               </div>
@@ -221,7 +221,7 @@ export default function CLevelPage() {
             <blockquote className="font-display" style={{ fontSize: "clamp(1rem, 1.8vw, 1.25rem)", fontWeight: 300, lineHeight: 1.6, color: "var(--color-ink)", margin: 0, padding: 0 }}>
               &ldquo;Como se todo aquele medo de empreender aliviasse. A Pira Labs apresenta possibilidades para encarar os desafios reais. É como se apresentasse o mapa do caminho das pedras, e ficasse mais fácil caminhar nessa jornada.&rdquo;
             </blockquote>
-            <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 400, color: "#b0a596", marginTop: "12px" }}>
+            <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 400, color: "var(--color-taupe)", marginTop: "12px" }}>
               Kika Hernandes, fundadora e CEO da Pipa
             </p>
           </div>

@@ -104,12 +104,12 @@ export default function OxigenioIASearchPage() {
             ].map(({ label, href }, i) => (
               <li key={i} className="flex items-center gap-2">
                 {i > 0 && (
-                  <span className="font-body select-none" aria-hidden="true" style={{ color: '#1A5568', fontSize: '0.75rem' }}>·</span>
+                  <span className="font-body select-none" aria-hidden="true" style={{ color: 'var(--color-teal-mid)', fontSize: '0.75rem' }}>·</span>
                 )}
                 {href ? (
-                  <a href={href} className="font-body hover:underline" style={{ color: '#1A5568', fontSize: '0.75rem' }}>{label}</a>
+                  <a href={href} className="font-body hover:underline" style={{ color: 'var(--color-teal-mid)', fontSize: '0.75rem' }}>{label}</a>
                 ) : (
-                  <span className="font-body" style={{ color: '#1A5568', fontSize: '0.75rem' }} aria-current="page">{label}</span>
+                  <span className="font-body" style={{ color: 'var(--color-teal-mid)', fontSize: '0.75rem' }} aria-current="page">{label}</span>
                 )}
               </li>
             ))}
@@ -124,7 +124,7 @@ export default function OxigenioIASearchPage() {
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-6"
-            style={{ color: '#1A5568' }}
+            style={{ color: 'var(--color-teal-mid)' }}
           >
             Diagnóstico de presença em IA
           </p>
@@ -488,7 +488,7 @@ export default function OxigenioIASearchPage() {
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#1A5568' }}
+            style={{ color: 'var(--color-teal-mid)' }}
           >
             Processo
           </p>
@@ -536,7 +536,7 @@ export default function OxigenioIASearchPage() {
                 <span
                   className="font-display font-light leading-none"
                   style={{
-                    color: '#1A5568',
+                    color: 'var(--color-teal-mid)',
                     fontSize: 'clamp(3rem, 5vw, 4.5rem)',
                     lineHeight: 1,
                   }}
@@ -842,7 +842,7 @@ export default function OxigenioIASearchPage() {
         <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
           <p
             className="font-body text-[12px] font-semibold uppercase tracking-[0.14em] mb-4"
-            style={{ color: '#1A5568' }}
+            style={{ color: 'var(--color-teal-mid)' }}
           >
             Perguntas frequentes
           </p>

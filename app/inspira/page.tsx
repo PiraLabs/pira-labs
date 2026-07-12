@@ -115,8 +115,8 @@ export default function InspiraPage() {
       {/* BREADCRUMB */}
       <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: '12px 0' }}>
         <div className="container-site">
-          <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
-            <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Home</a></li>
+          <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-teal-mid)' }}>
+            <li><a href="/" style={{ color: 'var(--color-teal-mid)', textDecoration: 'none' }}>Home</a></li>
             <li className="select-none" aria-hidden="true">·</li>
             <li aria-current="page">INSPIRA</li>
           </ol>
@@ -132,7 +132,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Diagnóstico de Creative Business Turnaround
@@ -145,7 +145,7 @@ export default function InspiraPage() {
             maxWidth: '800px',
           }}>
             Quando você para de resolver o problema{' '}
-            <span style={{ color: '#C4421A' }}>errado</span>.
+            <span style={{ color: 'var(--color-ember-deep)' }}>errado</span>.
           </h1>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -316,7 +316,7 @@ export default function InspiraPage() {
                     fontWeight: 600,
                     fontSize: '0.875rem',
                     letterSpacing: '0.14em',
-                    color: '#b0a596',
+                    color: 'var(--color-taupe)',
                     flexShrink: 0,
                   }}>
                     {camada.num}
@@ -392,7 +392,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             O que você recebe
@@ -405,7 +405,7 @@ export default function InspiraPage() {
             maxWidth: '700px',
           }}>
             Uma rota. Não um{' '}
-            <span style={{ color: '#C4421A' }}>relatório</span>.
+            <span style={{ color: 'var(--color-ember-deep)' }}>relatório</span>.
           </h2>
           <div style={{ maxWidth: '800px', display: 'flex', flexDirection: 'column', gap: '40px' }}>
             {[
@@ -664,7 +664,7 @@ export default function InspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Perguntas frequentes
@@ -677,7 +677,7 @@ export default function InspiraPage() {
             maxWidth: '700px',
           }}>
             O que você ainda quer saber antes de{' '}
-            <span style={{ color: '#C4421A' }}>conversar</span>.
+            <span style={{ color: 'var(--color-ember-deep)' }}>conversar</span>.
           </h2>
           <div style={{ maxWidth: '800px', display: 'flex', flexDirection: 'column' }}>
             {[
@@ -702,7 +702,7 @@ export default function InspiraPage() {
                   alignItems: 'center',
                 }}>
                   {item.pergunta}
-                  <span style={{ color: '#1A5568', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
+                  <span style={{ color: 'var(--color-teal-mid)', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
                 </summary>
                 <p style={{
                   fontFamily: 'AtypText, sans-serif',

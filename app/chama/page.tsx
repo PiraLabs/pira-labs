@@ -148,10 +148,10 @@ export default function ChamaPage() {
                 ].map(({ label, href }, i) => (
                   <li key={i} className="flex items-center gap-2">
                     {i > 0 && (
-                      <span className="font-body" style={{ color: '#1A5568', fontSize: '0.75rem' }}>/</span>
+                      <span className="font-body" style={{ color: 'var(--color-teal-mid)', fontSize: '0.75rem' }}>/</span>
                     )}
                     {href ? (
-                      <a href={href} className="font-body hover:underline" style={{ color: '#1A5568', fontSize: '0.75rem' }}>{label}</a>
+                      <a href={href} className="font-body hover:underline" style={{ color: 'var(--color-teal-mid)', fontSize: '0.75rem' }}>{label}</a>
                     ) : (
                       <span className="font-body" style={{ color: 'var(--color-ink)', fontSize: '0.75rem' }} aria-current="page">{label}</span>
                     )}
@@ -293,7 +293,7 @@ export default function ChamaPage() {
               Como trabalhamos
             </p>
             <h2 className="font-display mb-6" style={{ ...H2, color: 'var(--color-ink)' }}>
-              Um formato para cada <span style={{ color: '#C4421A' }}>contexto</span>.
+              Um formato para cada <span style={{ color: 'var(--color-ember-deep)' }}>contexto</span>.
             </h2>
             <p className="font-body mb-12" style={{ ...BODY, color: 'var(--color-ink)', maxWidth: READING }}>
               O formato certo depende do que a audiência precisa fazer diferente depois. Não do
@@ -456,7 +456,7 @@ export default function ChamaPage() {
               Histórico
             </p>
             <h2 className="font-display mb-6" style={{ ...H2, color: 'var(--color-ink)' }}>
-              Ambientes onde Gabriela e Celso já levaram essa <span style={{ color: '#C4421A' }}>perspectiva</span>.
+              Ambientes onde Gabriela e Celso já levaram essa <span style={{ color: 'var(--color-ember-deep)' }}>perspectiva</span>.
             </h2>
             <p className="font-body mb-10" style={{ ...BODY, color: 'var(--color-ink)', maxWidth: READING }}>
               O mesmo princípio em todos os formatos: conteúdo com consequência, que parte de
@@ -497,7 +497,7 @@ export default function ChamaPage() {
                 >
                   <span
                     className="font-display"
-                    style={{ color: '#b0a596', fontSize: 'clamp(1.5rem, 2.5vw, 2rem)', lineHeight: 1, fontWeight: 500 }}
+                    style={{ color: 'var(--color-taupe)', fontSize: 'clamp(1.5rem, 2.5vw, 2rem)', lineHeight: 1, fontWeight: 500 }}
                   >
                     {num}
                   </span>

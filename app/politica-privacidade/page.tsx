@@ -160,7 +160,7 @@ export default function PoliticaPrivacidadePage() {
                 </thead>
                 <tbody>
                   <tr style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
-                    <td className="py-3 pr-4 font-mono text-xs" style={{ color: "#b0a596" }}>pira_consent</td>
+                    <td className="py-3 pr-4 font-mono text-xs" style={{ color: "var(--color-taupe)" }}>pira_consent</td>
                     <td className="py-3 pr-4">Essencial</td>
                     <td className="py-3 pr-4">
                       Armazena sua preferência de consentimento de cookies
@@ -168,7 +168,7 @@ export default function PoliticaPrivacidadePage() {
                     <td className="py-3">12 meses</td>
                   </tr>
                   <tr style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
-                    <td className="py-3 pr-4 font-mono text-xs" style={{ color: "#b0a596" }}>_ga, _ga_*</td>
+                    <td className="py-3 pr-4 font-mono text-xs" style={{ color: "var(--color-taupe)" }}>_ga, _ga_*</td>
                     <td className="py-3 pr-4">Analítico</td>
                     <td className="py-3 pr-4">
                       Google Analytics: análise de tráfego e comportamento no site
@@ -176,7 +176,7 @@ export default function PoliticaPrivacidadePage() {
                     <td className="py-3">2 anos</td>
                   </tr>
                   <tr style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
-                    <td className="py-3 pr-4 font-mono text-xs" style={{ color: "#b0a596" }}>Vercel Analytics</td>
+                    <td className="py-3 pr-4 font-mono text-xs" style={{ color: "var(--color-taupe)" }}>Vercel Analytics</td>
                     <td className="py-3 pr-4">Analítico</td>
                     <td className="py-3 pr-4">Analisa tráfego e uso do site de forma anonimizada</td>
                     <td className="py-3">Sessão</td>
@@ -400,7 +400,7 @@ export default function PoliticaPrivacidadePage() {
           </div>
 
           <div className="pt-4" style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
-            <p className="text-xs" style={{ color: "#b0a596" }}>
+            <p className="text-xs" style={{ color: "var(--color-taupe)" }}>
               Pira Labs Consultoria Ltda. · CNPJ 46.954.891/0001-16 · piralabs.com.br · São Paulo, Brasil
             </p>
           </div>

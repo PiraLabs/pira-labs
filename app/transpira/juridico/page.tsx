@@ -134,10 +134,10 @@ export default function TranspiraJuridicoPage() {
       {/* BREADCRUMB */}
       <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site" style={{ paddingTop: '12px', paddingBottom: '12px' }}>
-        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
-          <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Início</a></li>
+        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-teal-mid)' }}>
+          <li><a href="/" style={{ color: 'var(--color-teal-mid)', textDecoration: 'none' }}>Início</a></li>
           <li className="select-none" aria-hidden="true">·</li>
-          <li><a href="/transpira" style={{ color: '#1A5568', textDecoration: 'none' }}>TRANSPIRA</a></li>
+          <li><a href="/transpira" style={{ color: 'var(--color-teal-mid)', textDecoration: 'none' }}>TRANSPIRA</a></li>
           <li className="select-none" aria-hidden="true">·</li>
           <li aria-current="page">TRANSPIRA Jurídico</li>
         </ol>
@@ -153,7 +153,7 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             TRANSPIRA JURÍDICO · Execução operacional de legal ops
@@ -164,7 +164,7 @@ export default function TranspiraJuridicoPage() {
             maxWidth: '800px',
             fontWeight: 700,
           }}>
-            O trabalho <span style={{ color: '#C4421A' }}>mecânico</span> que consome sua equipe pode ser feito de outra forma.
+            O trabalho <span style={{ color: 'var(--color-ember-deep)' }}>mecânico</span> que consome sua equipe pode ser feito de outra forma.
           </h1>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -188,7 +188,7 @@ export default function TranspiraJuridicoPage() {
               fontFamily: 'AtypText, sans-serif',
               fontWeight: 300,
               fontSize: '0.75rem',
-              color: '#b0a596',
+              color: 'var(--color-taupe)',
               marginTop: '12px',
             }}>
               Investimento sob consulta. A conversa de qualificação vem antes da proposta.
@@ -230,9 +230,9 @@ export default function TranspiraJuridicoPage() {
           </div>
           <div style={{ borderTop: '1px solid rgba(245,245,242,0.12)', paddingTop: '48px', marginTop: '8px', marginBottom: '8px' }}>
             <p className="type-display" style={{ color: 'var(--color-white)', fontWeight: 700, lineHeight: 1.0, marginBottom: '8px' }}>
-              400h <span style={{ color: '#b0a596', fontWeight: 400 }}>→</span> 36h
+              400h <span style={{ color: 'var(--color-taupe)', fontWeight: 400 }}>→</span> 36h
             </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '0.75rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#b0a596', marginBottom: '24px' }}>
+            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '0.75rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--color-taupe)', marginBottom: '24px' }}>
               mensais · mesmo time · R$160k de capacidade adicional estimada pelo cliente
             </p>
             <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)', marginBottom: '48px' }}>
@@ -254,7 +254,7 @@ export default function TranspiraJuridicoPage() {
               fontSize: '0.75rem',
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
-              color: '#b0a596',
+              color: 'var(--color-taupe)',
             }}>
               Celso Rielli · COO e Co-founder da Pira Labs
             </p>
@@ -321,7 +321,7 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             COMO TRABALHAMOS
@@ -333,7 +333,7 @@ export default function TranspiraJuridicoPage() {
             fontWeight: 400,
           }}>
             Dois modelos. Um critério único: a responsabilidade jurídica não sai do{' '}
-            <span style={{ color: '#C4421A' }}>advogado</span>.
+            <span style={{ color: 'var(--color-ember-deep)' }}>advogado</span>.
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 
@@ -345,7 +345,7 @@ export default function TranspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#1A5568',
+                color: 'var(--color-teal-mid)',
                 marginBottom: '16px',
               }}>
                 MODELO A
@@ -362,7 +362,7 @@ export default function TranspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#1A5568',
+                color: 'var(--color-teal-mid)',
                 marginBottom: '12px',
               }}>
                 O QUE ENTRA NO MODELO A DO TRANSPIRA JURÍDICO
@@ -376,7 +376,7 @@ export default function TranspiraJuridicoPage() {
                   'Gates de aprovação humana em cada etapa',
                 ].map((item) => (
                   <li key={item} style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.875rem', lineHeight: 1.6, color: 'var(--color-ink)', display: 'flex', gap: '10px' }}>
-                    <span style={{ color: '#1A5568', flexShrink: 0 }}>·</span>
+                    <span style={{ color: 'var(--color-teal-mid)', flexShrink: 0 }}>·</span>
                     {item}
                   </li>
                 ))}
@@ -399,7 +399,7 @@ export default function TranspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#1A5568',
+                color: 'var(--color-teal-mid)',
                 marginBottom: '16px',
               }}>
                 MODELO B
@@ -416,7 +416,7 @@ export default function TranspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#1A5568',
+                color: 'var(--color-teal-mid)',
                 marginBottom: '12px',
               }}>
                 O QUE ENTRA NO MODELO B DO TRANSPIRA JURÍDICO
@@ -430,7 +430,7 @@ export default function TranspiraJuridicoPage() {
                   'Preparação de materiais preliminares para revisão e validação do advogado',
                 ].map((item) => (
                   <li key={item} style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.875rem', lineHeight: 1.6, color: 'var(--color-ink)', display: 'flex', gap: '10px' }}>
-                    <span style={{ color: '#1A5568', flexShrink: 0 }}>·</span>
+                    <span style={{ color: 'var(--color-teal-mid)', flexShrink: 0 }}>·</span>
                     {item}
                   </li>
                 ))}
@@ -446,7 +446,7 @@ export default function TranspiraJuridicoPage() {
             </div>
 
           </div>
-          <p style={{ marginTop: '24px', fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.75rem', color: '#b0a596' }}>
+          <p style={{ marginTop: '24px', fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '0.75rem', color: 'var(--color-taupe)' }}>
             * Mediante consulta e disponibilidade. Por sermos uma boutique, trabalhamos com agenda limitada de projetos simultâneos no Modelo B.
           </p>
         </div>
@@ -528,7 +528,7 @@ export default function TranspiraJuridicoPage() {
               fontFamily: 'AtypText, sans-serif',
               fontWeight: 400,
               fontSize: '0.75rem',
-              color: '#b0a596',
+              color: 'var(--color-taupe)',
               marginTop: '12px',
             }}>
               Conversa de qualificação mútua. Investimento sob consulta após alinhamento de escopo.
@@ -599,7 +599,7 @@ export default function TranspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Perguntas frequentes
@@ -611,7 +611,7 @@ export default function TranspiraJuridicoPage() {
             fontWeight: 400,
           }}>
             O que escritórios perguntam antes de{' '}
-            <span style={{ color: '#C4421A' }}>conversar</span>.
+            <span style={{ color: 'var(--color-ember-deep)' }}>conversar</span>.
           </h2>
           <div style={{ maxWidth: '800px', display: 'flex', flexDirection: 'column' }}>
             {[
@@ -658,7 +658,7 @@ export default function TranspiraJuridicoPage() {
                   alignItems: 'center',
                 }}>
                   {item.q}
-                  <span style={{ color: '#1A5568', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
+                  <span style={{ color: 'var(--color-teal-mid)', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
                 </summary>
                 <p style={{
                   fontFamily: 'AtypText, sans-serif',
@@ -705,7 +705,7 @@ export default function TranspiraJuridicoPage() {
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 400,
             fontSize: '0.75rem',
-            color: '#b0a596',
+            color: 'var(--color-taupe)',
             marginBottom: '32px',
           }}>
             Conversa inicial sem compromisso.
@@ -715,7 +715,7 @@ export default function TranspiraJuridicoPage() {
             fontWeight: 300,
             fontSize: '0.8125rem',
             lineHeight: 1.6,
-            color: '#b0a596',
+            color: 'var(--color-taupe)',
             maxWidth: '640px',
             margin: '0 auto',
           }}>

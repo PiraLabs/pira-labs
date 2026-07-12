@@ -22,7 +22,7 @@ export function PageHeader({ breadcrumbs, eyebrow, h1, lead, subtitle, theme = "
             style={{
               fontSize: "12px",
               letterSpacing: "0.14em",
-              color: isLight ? "#1A5568" : "#b0a596",
+              color: isLight ? "var(--color-teal-mid)" : "var(--color-taupe)",
               marginBottom: "1rem",
             }}
           >
@@ -52,7 +52,7 @@ export function PageHeader({ breadcrumbs, eyebrow, h1, lead, subtitle, theme = "
         {subtitle && (
           <p
             className="type-body max-w-2xl"
-            style={{ color: isLight ? "#1A5568" : "var(--color-sand)" }}
+            style={{ color: isLight ? "var(--color-teal-mid)" : "var(--color-sand)" }}
           >
             {subtitle}
           </p>

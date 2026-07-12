@@ -206,7 +206,7 @@ export default function SobrePage() {
             </p>
             <p className="font-body leading-relaxed text-lg" style={{ color: "var(--color-ink)" }}>
               Boutique não é eufemismo para pequeno. É{" "}
-              <span style={{ color: "#C4421A" }}>escolha</span>{" "}
+              <span style={{ color: "var(--color-ember-deep)" }}>escolha</span>{" "}
               deliberada. Cada projeto tem Gabriela e Celso do diagnóstico à entrega. Sem camada intermediária entre quem entende o problema e quem resolve.
             </p>
           </div>
@@ -391,11 +391,11 @@ export default function SobrePage() {
       {/* SOBRE-5 · Como as duas lentes trabalham juntas (Sand) */}
       <section className="bg-sand section-padding">
         <div className="container-site">
-          <p className="font-body font-semibold uppercase mb-4" style={{ fontSize: "12px", letterSpacing: "0.14em", color: "#1A5568" }}>
+          <p className="font-body font-semibold uppercase mb-4" style={{ fontSize: "12px", letterSpacing: "0.14em", color: "var(--color-teal-mid)" }}>
             O método das duas lentes
           </p>
           <h2 className="font-display font-semibold mb-10" style={{ fontSize: "clamp(30px, 4.4vw, 48px)", lineHeight: 1.1, color: "var(--color-ink)", letterSpacing: "-0.02em" }}>
-            Não é divisão de trabalho.<br />É <span style={{ color: "#C4421A" }}>metodologia.</span>
+            Não é divisão de trabalho.<br />É <span style={{ color: "var(--color-ember-deep)" }}>metodologia.</span>
           </h2>
           <div className="max-w-3xl mb-10 overflow-hidden" style={{ aspectRatio: "16/9", borderRadius: "0" }}>
             <Image

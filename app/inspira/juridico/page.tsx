@@ -117,10 +117,10 @@ export default function InspiraJuridicoPage() {
       {/* BREADCRUMB */}
       <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)' }}>
         <div className="container-site" style={{ paddingTop: '12px', paddingBottom: '12px' }}>
-        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
-          <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Home</a></li>
+        <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-teal-mid)' }}>
+          <li><a href="/" style={{ color: 'var(--color-teal-mid)', textDecoration: 'none' }}>Home</a></li>
           <li className="select-none" aria-hidden="true">·</li>
-          <li><a href="/inspira" style={{ color: '#1A5568', textDecoration: 'none' }}>INSPIRA</a></li>
+          <li><a href="/inspira" style={{ color: 'var(--color-teal-mid)', textDecoration: 'none' }}>INSPIRA</a></li>
           <li className="select-none" aria-hidden="true">·</li>
           <li aria-current="page">Jurídico</li>
         </ol>
@@ -136,7 +136,7 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             INSPIRA Jurídico · Diagnóstico de IA para escritórios e departamentos jurídicos
@@ -148,7 +148,7 @@ export default function InspiraJuridicoPage() {
             fontWeight: 700,
           }}>
             O que o seu escritório ainda não{' '}
-            <span style={{ color: '#C4421A' }}>vê</span> sobre si mesmo.
+            <span style={{ color: 'var(--color-ember-deep)' }}>vê</span> sobre si mesmo.
           </h1>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -172,7 +172,7 @@ export default function InspiraJuridicoPage() {
               fontFamily: 'AtypText, sans-serif',
               fontWeight: 400,
               fontSize: '0.75rem',
-              color: '#b0a596',
+              color: 'var(--color-taupe)',
               marginTop: '12px',
             }}>
               Investimento sob consulta. A conversa de calibragem vem antes da proposta.
@@ -212,9 +212,9 @@ export default function InspiraJuridicoPage() {
             </p>
             <div style={{ borderTop: '1px solid rgba(245,245,242,0.12)', paddingTop: '48px', marginTop: '8px', marginBottom: '8px' }}>
               <p className="type-display" style={{ color: 'var(--color-white)', fontWeight: 700, lineHeight: 1.0, marginBottom: '8px' }}>
-                400h <span style={{ color: '#b0a596', fontWeight: 400 }}>→</span> 36h
+                400h <span style={{ color: 'var(--color-taupe)', fontWeight: 400 }}>→</span> 36h
               </p>
-              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '0.75rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: '#b0a596', marginBottom: '24px' }}>
+              <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 400, fontSize: '0.75rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--color-taupe)', marginBottom: '24px' }}>
                 mensais · mesmo time · R$160k de capacidade adicional estimada pelo cliente
               </p>
               <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
@@ -288,7 +288,7 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Os entregáveis
@@ -299,7 +299,7 @@ export default function InspiraJuridicoPage() {
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            Cinco entregáveis. Diagnóstico que <span style={{ color: '#C4421A' }}>orienta</span>.
+            Cinco entregáveis. Diagnóstico que <span style={{ color: 'var(--color-ember-deep)' }}>orienta</span>.
           </h2>
           <div style={{ maxWidth: '960px' }}>
             {[
@@ -341,7 +341,7 @@ export default function InspiraJuridicoPage() {
                       fontSize: '0.75rem',
                       letterSpacing: '0.14em',
                       textTransform: 'uppercase',
-                      color: '#b0a596',
+                      color: 'var(--color-taupe)',
                       marginBottom: '16px',
                     }}>
                       {item.num}
@@ -547,7 +547,7 @@ export default function InspiraJuridicoPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#b0a596',
+                color: 'var(--color-taupe)',
                 textDecoration: 'none',
               }}
             >
@@ -566,7 +566,7 @@ export default function InspiraJuridicoPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Perguntas frequentes
@@ -577,7 +577,7 @@ export default function InspiraJuridicoPage() {
             maxWidth: '700px',
             fontWeight: 400,
           }}>
-            O que você ainda quer saber antes de <span style={{ color: '#C4421A' }}>conversar</span>.
+            O que você ainda quer saber antes de <span style={{ color: 'var(--color-ember-deep)' }}>conversar</span>.
           </h2>
           <div style={{ maxWidth: '800px', display: 'flex', flexDirection: 'column' }}>
             {[
@@ -620,7 +620,7 @@ export default function InspiraJuridicoPage() {
                   alignItems: 'center',
                 }}>
                   {item.pergunta}
-                  <span style={{ color: '#1A5568', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
+                  <span style={{ color: 'var(--color-teal-mid)', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
                 </summary>
                 <p style={{
                   fontFamily: 'AtypText, sans-serif',
@@ -667,7 +667,7 @@ export default function InspiraJuridicoPage() {
             fontFamily: 'AtypText, sans-serif',
             fontWeight: 400,
             fontSize: '0.75rem',
-            color: '#b0a596',
+            color: 'var(--color-taupe)',
             marginBottom: '32px',
           }}>
             Conversa inicial sem compromisso. Respondemos em até 2 dias úteis.
@@ -677,7 +677,7 @@ export default function InspiraJuridicoPage() {
             fontWeight: 300,
             fontSize: '0.8125rem',
             lineHeight: 1.6,
-            color: '#b0a596',
+            color: 'var(--color-taupe)',
             maxWidth: '640px',
             margin: '0 auto',
           }}>

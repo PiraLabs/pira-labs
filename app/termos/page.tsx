@@ -246,7 +246,7 @@ export default function TermosPage() {
           </div>
 
           <div className="pt-4" style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
-            <p className="text-xs" style={{ color: "#b0a596" }}>
+            <p className="text-xs" style={{ color: "var(--color-taupe)" }}>
               Pira Labs Consultoria Ltda. · CNPJ 46.954.891/0001-16 · piralabs.com.br · São Paulo, Brasil
             </p>
           </div>

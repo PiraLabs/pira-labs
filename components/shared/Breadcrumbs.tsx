@@ -11,7 +11,7 @@ type BreadcrumbsProps = {
 };
 
 export function Breadcrumbs({ items, theme = "dark" }: BreadcrumbsProps) {
-  const color = theme === "light" ? "#1A5568" : "var(--color-sand)";
+  const color = theme === "light" ? "var(--color-teal-mid)" : "var(--color-sand)";
 
   const schemaData = {
     "@context": "https://schema.org",

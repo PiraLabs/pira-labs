@@ -47,10 +47,10 @@ export default async function AntesPiraArquivoPage() {
       <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: PAD_BREAD }}>
         <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-ink)' }}>
           <li><a href="/" style={{ color: 'var(--color-ink)', textDecoration: 'none' }}>Home</a></li>
-          <li style={{ color: '#1A5568' }}>/</li>
+          <li style={{ color: 'var(--color-teal-mid)' }}>/</li>
           <li><a href="/antes-pira" style={{ color: 'var(--color-ink)', textDecoration: 'none' }}>Antes, Pira</a></li>
-          <li style={{ color: '#1A5568' }}>/</li>
-          <li style={{ color: '#1A5568' }}>Arquivo</li>
+          <li style={{ color: 'var(--color-teal-mid)' }}>/</li>
+          <li style={{ color: 'var(--color-teal-mid)' }}>Arquivo</li>
         </ol>
       </nav>
 
@@ -78,7 +78,7 @@ export default async function AntesPiraArquivoPage() {
             marginBottom: '32px',
             maxWidth: '800px',
           }}>
-            Todas as <span style={{ color: '#C4421A' }}>edições</span>.
+            Todas as <span style={{ color: 'var(--color-ember-deep)' }}>edições</span>.
           </h1>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -111,7 +111,7 @@ export default async function AntesPiraArquivoPage() {
                     fontFamily: 'AtypText, sans-serif',
                     fontWeight: 400,
                     fontSize: '0.75rem',
-                    color: '#b0a596',
+                    color: 'var(--color-taupe)',
                     marginBottom: '8px',
                     letterSpacing: '0.05em',
                   }}>

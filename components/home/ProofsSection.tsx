@@ -1,8 +1,8 @@
 const INK     = "var(--color-ink)"
 const WHITE   = "var(--color-white)"
 const SAND    = "var(--color-sand)"
-const TEALMID = "#1A5568"
-const TAUPE   = "#b0a596"
+const TEALMID = "var(--color-teal-mid)"
+const TAUPE   = "var(--color-taupe)"
 const EMBER   = "var(--color-ember)"
 
 interface ProofBlock {

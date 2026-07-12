@@ -10,7 +10,7 @@ import { buscarPostsSubstack } from "@/lib/substack-rss"
 const TEAL = "var(--color-teal)"
 const WHITE = "var(--color-white)"
 const SAND = "var(--color-sand)"
-const TAUPE = "#b0a596"
+const TAUPE = "var(--color-taupe)"
 const EMBER = "var(--color-ember)"
 
 export async function EditorialSection() {

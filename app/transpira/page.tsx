@@ -115,8 +115,8 @@ export default function TranspiraPage() {
       {/* BREADCRUMB */}
       <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: '12px 0' }}>
         <div className="container-site">
-          <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: '#1A5568' }}>
-            <li><a href="/" style={{ color: '#1A5568', textDecoration: 'none' }}>Home</a></li>
+          <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-teal-mid)' }}>
+            <li><a href="/" style={{ color: 'var(--color-teal-mid)', textDecoration: 'none' }}>Home</a></li>
             <li className="select-none" aria-hidden="true">·</li>
             <li aria-current="page">TRANSPIRA</li>
           </ol>
@@ -132,7 +132,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Execução de Creative Business Turnaround
@@ -145,7 +145,7 @@ export default function TranspiraPage() {
             maxWidth: '800px',
           }}>
             Quando o trabalho certo substitui o trabalho em{' '}
-            <span style={{ color: '#C4421A' }}>excesso</span>.
+            <span style={{ color: 'var(--color-ember-deep)' }}>excesso</span>.
           </h1>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -330,7 +330,7 @@ export default function TranspiraPage() {
                     fontWeight: 600,
                     fontSize: '0.875rem',
                     letterSpacing: '0.14em',
-                    color: '#b0a596',
+                    color: 'var(--color-taupe)',
                     flexShrink: 0,
                   }}>
                     {item.num}
@@ -371,7 +371,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Como entramos
@@ -383,7 +383,7 @@ export default function TranspiraPage() {
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
-            Dois modos de entrada. Um <span style={{ color: '#C4421A' }}>critério</span> de saída.
+            Dois modos de entrada. Um <span style={{ color: 'var(--color-ember-deep)' }}>critério</span> de saída.
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 400px), 1fr))', gap: '64px', maxWidth: '1000px', marginBottom: '64px' }}>
 
@@ -395,7 +395,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#1A5568',
+                color: 'var(--color-teal-mid)',
                 marginBottom: '12px',
               }}>
                 Configuração A
@@ -437,7 +437,7 @@ export default function TranspiraPage() {
                 fontSize: '0.75rem',
                 letterSpacing: '0.14em',
                 textTransform: 'uppercase',
-                color: '#1A5568',
+                color: 'var(--color-teal-mid)',
                 marginBottom: '12px',
               }}>
                 Configuração B
@@ -783,7 +783,7 @@ export default function TranspiraPage() {
             fontSize: '0.75rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
-            color: '#1A5568',
+            color: 'var(--color-teal-mid)',
             marginBottom: '24px',
           }}>
             Perguntas frequentes
@@ -795,7 +795,7 @@ export default function TranspiraPage() {
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
-            O que você ainda quer saber antes de <span style={{ color: '#C4421A' }}>conversar</span>.
+            O que você ainda quer saber antes de <span style={{ color: 'var(--color-ember-deep)' }}>conversar</span>.
           </h2>
           <div style={{ maxWidth: '800px', display: 'flex', flexDirection: 'column' }}>
             {[
@@ -838,7 +838,7 @@ export default function TranspiraPage() {
                   alignItems: 'center',
                 }}>
                   {item.pergunta}
-                  <span style={{ color: '#1A5568', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
+                  <span style={{ color: 'var(--color-teal-mid)', fontSize: '1.25rem', fontWeight: 300, flexShrink: 0, marginLeft: '16px' }}>+</span>
                 </summary>
                 <p style={{
                   fontFamily: 'AtypText, sans-serif',

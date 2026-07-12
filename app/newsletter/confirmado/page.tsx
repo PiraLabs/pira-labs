@@ -61,7 +61,7 @@ export default function NewsletterConfirmadoPage() {
               href="https://piralabs.substack.com"
               target="_blank"
               rel="noopener noreferrer"
-              style={{ color: "#1A5568", textDecoration: "underline" }}
+              style={{ color: "var(--color-teal-mid)", textDecoration: "underline" }}
             >
               &ldquo;Antes, Pira&rdquo;
             </a>{" "}

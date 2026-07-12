@@ -166,7 +166,7 @@ const eyebrow = (light = false): React.CSSProperties => ({
   fontWeight: 600,
   letterSpacing: "0.14em",
   textTransform: "uppercase" as const,
-  color: light ? "#1A5568" : "var(--color-sand)",
+  color: light ? "var(--color-teal-mid)" : "var(--color-sand)",
   marginBottom: "2rem",
   display: "block",
 });
@@ -253,7 +253,7 @@ export default function CreativeBusinessTurnaroundPage() {
               letterSpacing: "-0.01em",
             }}>
               <strong style={{ fontWeight: 600 }}>Creative Business Turnaround</strong> é o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes que a{" "}
-              <span style={{ color: "#C4421A" }}>janela</span> de oportunidade se feche.
+              <span style={{ color: "var(--color-ember-deep)" }}>janela</span> de oportunidade se feche.
             </p>
 
             <div className="space-y-5 mb-10">
@@ -349,7 +349,7 @@ export default function CreativeBusinessTurnaroundPage() {
             </p>
             <p className="font-body pt-2" style={{ fontSize: "0.875rem", fontWeight: 400, color: "var(--color-ink)" }}>
               Não tem certeza se o momento é agora?{" "}
-              <a href="/faisca/oxigenio-ia-search" style={{ fontWeight: 500, color: "#1A5568", textDecoration: "underline", textUnderlineOffset: "3px" }}>
+              <a href="/faisca/oxigenio-ia-search" style={{ fontWeight: 500, color: "var(--color-teal-mid)", textDecoration: "underline", textUnderlineOffset: "3px" }}>
                 O Oxigênio existe para isso.
               </a>{" "}
               Fast R$3.500 · Full R$5.300.
@@ -441,7 +441,7 @@ export default function CreativeBusinessTurnaroundPage() {
           <div className="max-w-3xl space-y-0">
             {/* INSPIRA */}
             <div className="py-10" style={{ borderTop: "1px solid rgba(5,38,46,0.12)" }}>
-              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568" }}>
+              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)" }}>
                 INSPIRA
               </p>
               <p className="font-display mb-4" style={{ fontSize: "1.25rem", fontWeight: 500, color: "var(--color-ink)" }}>
@@ -457,7 +457,7 @@ export default function CreativeBusinessTurnaroundPage() {
 
             {/* TRANSPIRA */}
             <div className="py-10" style={{ borderTop: "1px solid rgba(5,38,46,0.12)" }}>
-              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568" }}>
+              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)" }}>
                 TRANSPIRA
               </p>
               <p className="font-display mb-4" style={{ fontSize: "1.25rem", fontWeight: 500, color: "var(--color-ink)" }}>
@@ -473,7 +473,7 @@ export default function CreativeBusinessTurnaroundPage() {
 
             {/* RESPIRA */}
             <div className="py-10" style={{ borderTop: "1px solid rgba(5,38,46,0.12)" }}>
-              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568" }}>
+              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)" }}>
                 RESPIRA
               </p>
               <p className="font-display mb-4" style={{ fontSize: "1.25rem", fontWeight: 300, color: "var(--color-ink)", letterSpacing: "0.01em" }}>
@@ -487,7 +487,7 @@ export default function CreativeBusinessTurnaroundPage() {
 
             {/* Ponto de entrada */}
             <div className="py-10" style={{ borderTop: "1px solid rgba(5,38,46,0.12)", borderBottom: "1px solid rgba(5,38,46,0.12)" }}>
-              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568" }}>
+              <p className="font-body mb-1" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)" }}>
                 Ponto de entrada
               </p>
               <p className="font-body mb-6" style={bodyLight}>
@@ -517,9 +517,9 @@ export default function CreativeBusinessTurnaroundPage() {
               <div key={i} className="py-10" style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
                 <div className="grid grid-cols-1 md:grid-cols-[1.1fr_1fr] gap-5 md:gap-12 items-start">
                   <div>
-                    <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b0a596", marginBottom: "1rem" }}>{ev.tag}</p>
+                    <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-taupe)", marginBottom: "1rem" }}>{ev.tag}</p>
                     <p className="font-display" style={{ fontSize: "clamp(2.75rem, 6.5vw, 5rem)", fontWeight: 700, lineHeight: 1.0, letterSpacing: "-0.035em", color: "var(--color-white)" }}>{ev.numero}</p>
-                    <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 400, color: "#b0a596", marginTop: "0.75rem" }}>{ev.periodo}</p>
+                    <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 400, color: "var(--color-taupe)", marginTop: "0.75rem" }}>{ev.periodo}</p>
                   </div>
                   <p className="font-body" style={{ fontSize: "1.125rem", lineHeight: 1.6, fontWeight: 400, color: "var(--color-sand)" }}>{ev.contexto}</p>
                 </div>
@@ -527,7 +527,7 @@ export default function CreativeBusinessTurnaroundPage() {
             ))}
           </div>
 
-          <p className="font-body mb-10" style={{ fontSize: "0.875rem", color: "#b0a596", fontWeight: 400 }}>
+          <p className="font-body mb-10" style={{ fontSize: "0.875rem", color: "var(--color-taupe)", fontWeight: 400 }}>
             Estas não são cases da Pira Labs. São registros do julgamento calibrado por consequência real.
           </p>
 

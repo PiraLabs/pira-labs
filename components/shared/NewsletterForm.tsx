@@ -56,7 +56,7 @@ export default function NewsletterForm() {
     display: "block",
     fontSize: "12px",
     letterSpacing: "0.14em",
-    color: "#b0a596",
+    color: "var(--color-taupe)",
     marginBottom: "0.5rem",
   };
 
@@ -170,7 +170,7 @@ export default function NewsletterForm() {
             mês por e-mail, conforme a{" "}
             <a
               href="/politica-privacidade"
-              style={{ color: "#1A5568", textDecoration: "underline" }}
+              style={{ color: "var(--color-teal-mid)", textDecoration: "underline" }}
             >
               Política de Privacidade
             </a>
@@ -184,7 +184,7 @@ export default function NewsletterForm() {
             className="font-body"
             style={{
               fontSize: "14px",
-              color: "#C4421A",
+              color: "var(--color-ember-deep)",
               marginBottom: "1rem",
             }}
           >
@@ -201,7 +201,7 @@ export default function NewsletterForm() {
             fontSize: "15px",
             letterSpacing: "0.14em",
             padding: "0.75rem 1.5rem",
-            backgroundColor: checked && email ? "var(--color-ember)" : "#b0a596",
+            backgroundColor: checked && email ? "var(--color-ember)" : "var(--color-taupe)",
             color: "var(--color-white)",
             border: "none",
             borderRadius: "0",

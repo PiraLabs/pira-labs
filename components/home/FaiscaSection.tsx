@@ -1,6 +1,6 @@
 const INK     = "var(--color-ink)"
 const SAND    = "var(--color-sand)"
-const TEALMID = "#1A5568"
+const TEALMID = "var(--color-teal-mid)"
 
 interface Produto { nome: string; href: string }
 interface Bloco {

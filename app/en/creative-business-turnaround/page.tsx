@@ -101,7 +101,7 @@ const INK   = "var(--color-ink)"
 const TEAL  = "var(--color-teal)"
 const SAND  = "var(--color-sand)"
 const WHITE = "var(--color-white)"
-const TAUPE = "#b0a596"
+const TAUPE = "var(--color-taupe)"
 
 export default function EnCBTPage() {
   return (
@@ -144,7 +144,7 @@ export default function EnCBTPage() {
       {/* CBT-2 · Definition (Sand) */}
       <section style={{ backgroundColor: SAND }} className="py-16 md:py-24">
         <div className="container-site">
-          <p className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "#1A5568", marginBottom: "32px" }}>
+          <p className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "32px" }}>
             Definition
           </p>
           <div style={{ maxWidth: "720px" }}>
@@ -215,7 +215,7 @@ export default function EnCBTPage() {
       {/* CBT-3 · For whom (Sand) */}
       <section style={{ backgroundColor: SAND }} className="py-16 md:py-24">
         <div className="container-site">
-          <p className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "#1A5568", marginBottom: "32px" }}>
+          <p className="font-body" style={{ fontSize: "10px", fontWeight: 600, letterSpacing: "0.18em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "32px" }}>
             For whom
           </p>
           <h2 className="type-h1" style={{ color: INK, fontWeight: 600, marginBottom: "24px", maxWidth: "700px" }}>

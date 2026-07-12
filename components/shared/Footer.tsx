@@ -237,13 +237,13 @@ export function Footer() {
         {/* CNPJ e copyright */}
         <p
           className="text-center mb-1"
-          style={{ fontSize: '12px', color: '#b0a596' }}
+          style={{ fontSize: '12px', color: 'var(--color-taupe)' }}
         >
           Pira Labs Consultoria Ltda. · CNPJ 46.954.891/0001-16 · São Paulo, Brasil
         </p>
         <p
           className="text-center mb-6"
-          style={{ fontSize: '12px', color: '#b0a596' }}
+          style={{ fontSize: '12px', color: 'var(--color-taupe)' }}
           suppressHydrationWarning
         >
           © {new Date().getFullYear()} Pira Labs Consultoria Ltda. Todos os direitos reservados.

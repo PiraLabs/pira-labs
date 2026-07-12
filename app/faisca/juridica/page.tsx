@@ -135,7 +135,7 @@ export default function FaiscaJuridicaPage() {
       {/* J2 · Sand · O que está acontecendo */}
       <section style={{ backgroundColor: 'var(--color-sand)', padding: "80px 0" }}>
         <div className="container-site">
-          <p style={{ ...EYEBROW, color: "#1A5568", marginBottom: "24px" }}>
+          <p style={{ ...EYEBROW, color: "var(--color-teal-mid)", marginBottom: "24px" }}>
             O que está acontecendo
           </p>
           <h2
@@ -238,7 +238,7 @@ export default function FaiscaJuridicaPage() {
             {/* Card 1 */}
             <div
               style={{
-                backgroundColor: "#1A5568",
+                backgroundColor: "var(--color-teal-mid)",
                 borderRadius: "0",
                 padding: "32px",
                 display: "flex",
@@ -287,7 +287,7 @@ export default function FaiscaJuridicaPage() {
             {/* Card 2 */}
             <div
               style={{
-                backgroundColor: "#1A5568",
+                backgroundColor: "var(--color-teal-mid)",
                 borderRadius: "0",
                 padding: "32px",
                 display: "flex",
@@ -355,7 +355,7 @@ export default function FaiscaJuridicaPage() {
       {/* J5 · Sand · Para quem faz sentido */}
       <section style={{ backgroundColor: 'var(--color-sand)', padding: "80px 0" }}>
         <div className="container-site">
-          <p style={{ ...EYEBROW, color: "#1A5568", marginBottom: "32px" }}>
+          <p style={{ ...EYEBROW, color: "var(--color-teal-mid)", marginBottom: "32px" }}>
             Escopo
           </p>
           <h2
@@ -393,7 +393,7 @@ export default function FaiscaJuridicaPage() {
             ))}
           </div>
           <div style={{ maxWidth: "720px", marginTop: "64px" }}>
-            <p style={{ ...EYEBROW, color: "#1A5568", marginBottom: "32px" }}>
+            <p style={{ ...EYEBROW, color: "var(--color-teal-mid)", marginBottom: "32px" }}>
               Para quem não é
             </p>
             <p style={{ color: 'var(--color-ink)', fontSize: "15px", fontWeight: 300, lineHeight: 1.75, marginBottom: "24px" }}>

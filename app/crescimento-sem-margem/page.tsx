@@ -125,7 +125,7 @@ const INK   = "var(--color-ink)"
 const TEAL  = "var(--color-teal)"
 const SAND  = "var(--color-sand)"
 const WHITE = "var(--color-white)"
-const TAUPE = "#b0a596"
+const TAUPE = "var(--color-taupe)"
 
 export default function CrescimentoSemMargemPage() {
   return (
@@ -146,7 +146,7 @@ export default function CrescimentoSemMargemPage() {
       {/* S2 · Corpo + tabela de causas (Sand) */}
       <section style={{ backgroundColor: SAND }} className="py-16 md:py-24">
         <div className="container-site">
-          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#1A5568", marginBottom: "32px" }}>
+          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "32px" }}>
             O padrão
           </p>
           <div style={{ maxWidth: "720px", marginBottom: "48px" }}>

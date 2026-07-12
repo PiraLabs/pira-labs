@@ -51,9 +51,9 @@ const INK       = "var(--color-ink)"
 const TEAL      = "var(--color-teal)"
 const SAND      = "var(--color-sand)"
 const WHITE     = "var(--color-white)"
-const TAUPE     = "#b0a596"
+const TAUPE     = "var(--color-taupe)"
 const EMBER     = "var(--color-ember)"
-const EMBERDEEP = "#C4421A"
+const EMBERDEEP = "var(--color-ember-deep)"
 
 const SECTION_PAD = "clamp(5rem, 10vw, 7.5rem) clamp(1.5rem, 4vw, 5rem)"
 

@@ -68,8 +68,8 @@ export default async function AntesPiraPage() {
       <nav aria-label="Breadcrumb" style={{ backgroundColor: 'var(--color-sand)', padding: PAD_BREAD }}>
         <ol style={{ display: 'flex', gap: '8px', listStyle: 'none', margin: 0, padding: 0, fontSize: '0.75rem', color: 'var(--color-ink)' }}>
           <li><a href="/" style={{ color: 'var(--color-ink)', textDecoration: 'none' }}>Home</a></li>
-          <li style={{ color: '#1A5568' }}>/</li>
-          <li style={{ color: '#1A5568' }}>Antes, Pira</li>
+          <li style={{ color: 'var(--color-teal-mid)' }}>/</li>
+          <li style={{ color: 'var(--color-teal-mid)' }}>Antes, Pira</li>
         </ol>
       </nav>
 
@@ -97,7 +97,7 @@ export default async function AntesPiraPage() {
             marginBottom: '32px',
             maxWidth: '800px',
           }}>
-            Antes<span style={{ color: '#C4421A' }}>,</span> Pira.
+            Antes<span style={{ color: 'var(--color-ember-deep)' }}>,</span> Pira.
           </h1>
           <p style={{
             fontFamily: 'AtypText, sans-serif',
@@ -216,7 +216,7 @@ export default async function AntesPiraPage() {
             marginBottom: '64px',
             maxWidth: '700px',
           }}>
-            O que foi <span style={{ color: '#C4421A' }}>publicado</span>.
+            O que foi <span style={{ color: 'var(--color-ember-deep)' }}>publicado</span>.
           </h2>
 
           {posts.length > 0 ? (
@@ -234,7 +234,7 @@ export default async function AntesPiraPage() {
                     fontFamily: 'AtypText, sans-serif',
                     fontWeight: 400,
                     fontSize: '0.75rem',
-                    color: '#1A5568',
+                    color: 'var(--color-teal-mid)',
                     marginBottom: '8px',
                     letterSpacing: '0.05em',
                   }}>
@@ -286,7 +286,7 @@ export default async function AntesPiraPage() {
                       fontSize: '0.75rem',
                       letterSpacing: '0.14em',
                       textTransform: 'uppercase',
-                      color: '#1A5568',
+                      color: 'var(--color-teal-mid)',
                       textDecoration: 'none',
                     }}
                   >
@@ -304,7 +304,7 @@ export default async function AntesPiraPage() {
                     fontSize: '0.8125rem',
                     letterSpacing: '0.14em',
                     textTransform: 'uppercase',
-                    color: '#1A5568',
+                    color: 'var(--color-teal-mid)',
                     textDecoration: 'none',
                   }}
                 >
@@ -335,7 +335,7 @@ export default async function AntesPiraPage() {
                   fontSize: '0.8125rem',
                   letterSpacing: '0.14em',
                   textTransform: 'uppercase',
-                  color: '#1A5568',
+                  color: 'var(--color-teal-mid)',
                   textDecoration: 'none',
                 }}
               >

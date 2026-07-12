@@ -22,7 +22,7 @@ export function HeroSection() {
               fontWeight: 600,
               letterSpacing: '0.14em',
               textTransform: 'uppercase',
-              color: '#1A5568',
+              color: 'var(--color-teal-mid)',
               marginBottom: '24px',
             }}
           >
@@ -65,7 +65,7 @@ export function HeroSection() {
           <p
             className="font-body"
             style={{
-              color: '#1A5568',
+              color: 'var(--color-teal-mid)',
               fontSize: '18px',
               lineHeight: 1.6,
               marginBottom: '40px',

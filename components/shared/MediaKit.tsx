@@ -33,7 +33,7 @@ export function MediaKit({
 
       {appearances.length > 0 && (
         <div className="mb-6">
-          <p className="font-body font-semibold uppercase mb-3" style={{ fontSize: "12px", letterSpacing: "0.14em", color: "#b0a596" }}>
+          <p className="font-body font-semibold uppercase mb-3" style={{ fontSize: "12px", letterSpacing: "0.14em", color: "var(--color-taupe)" }}>
             Aparições recentes
           </p>
           <ul className="space-y-2">
@@ -45,13 +45,13 @@ export function MediaKit({
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-body transition-colors"
-                    style={{ color: "#b0a596" }}
+                    style={{ color: "var(--color-taupe)" }}
                   >
                     {item.label}
                     <span className="sr-only"> (abre em nova aba)</span>
                   </a>
                 ) : (
-                  <span className="text-sm font-body" style={{ color: "#b0a596" }}>{item.label}</span>
+                  <span className="text-sm font-body" style={{ color: "var(--color-taupe)" }}>{item.label}</span>
                 )}
               </li>
             ))}
@@ -66,7 +66,7 @@ export function MediaKit({
             target="_blank"
             rel="noopener noreferrer"
             className="font-body"
-            style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b0a596", textDecoration: "none" }}
+            style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-taupe)", textDecoration: "none" }}
           >
             Download de bios e fotos em alta resolução
             <span className="sr-only"> (abre em nova aba)</span>
@@ -77,7 +77,7 @@ export function MediaKit({
           target="_blank"
           rel="noopener noreferrer"
           className="font-body inline-flex items-center gap-2"
-          style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b0a596", textDecoration: "none" }}
+          style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-taupe)", textDecoration: "none" }}
           aria-label="LinkedIn Pira Labs (abre em nova aba)"
         >
           LinkedIn Pira Labs
@@ -90,7 +90,7 @@ export function MediaKit({
           target="_blank"
           rel="noopener noreferrer"
           className="font-body inline-flex items-center gap-2"
-          style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b0a596", textDecoration: "none" }}
+          style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-taupe)", textDecoration: "none" }}
           aria-label="LinkedIn Gabriela Aguiar (abre em nova aba)"
         >
           LinkedIn Gabriela Aguiar
@@ -103,7 +103,7 @@ export function MediaKit({
           target="_blank"
           rel="noopener noreferrer"
           className="font-body inline-flex items-center gap-2"
-          style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#b0a596", textDecoration: "none" }}
+          style={{ fontSize: "12px", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-taupe)", textDecoration: "none" }}
           aria-label="LinkedIn Celso Rielli (abre em nova aba)"
         >
           LinkedIn Celso Rielli

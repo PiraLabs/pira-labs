@@ -6,7 +6,7 @@ import Image from "next/image"
 
 const INK     = "var(--color-ink)"
 const SAND    = "var(--color-sand)"
-const TEALMID = "#1A5568"
+const TEALMID = "var(--color-teal-mid)"
 const EMBER   = "var(--color-ember)"
 
 export function FoundersSection() {
@@ -73,7 +73,7 @@ export function FoundersSection() {
               color: INK,
             }}
           >
-            Consultoria <span style={{ color: "#C4421A" }}>boutique</span> por decisão.
+            Consultoria <span style={{ color: "var(--color-ember-deep)" }}>boutique</span> por decisão.
           </h2>
           <p
             className="font-body"

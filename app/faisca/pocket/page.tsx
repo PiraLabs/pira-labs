@@ -112,7 +112,7 @@ export default function PocketPage() {
       {/* P2 · O que é + Ficha técnica + CTA (Sand) */}
       <section style={{ backgroundColor: 'var(--color-sand)' }} className="py-16 md:py-24">
         <div className="container-site">
-          <p className="font-body" style={{ ...EYEBROW, color: "#1A5568", marginBottom: "24px" }}>
+          <p className="font-body" style={{ ...EYEBROW, color: "var(--color-teal-mid)", marginBottom: "24px" }}>
             O QUE É
           </p>
           <h2 className="type-h1" style={{ fontWeight: 400, color: 'var(--color-ink)', marginBottom: "24px", lineHeight: 1.4 }}>
@@ -131,7 +131,7 @@ export default function PocketPage() {
               <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: 'var(--color-ink)', marginBottom: "8px" }}>
                 INVESTIMENTO
               </p>
-              <p className="font-display" style={{ fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 600, lineHeight: 1, color: "#C4421A", letterSpacing: "-0.02em" }}>
+              <p className="font-display" style={{ fontSize: "clamp(2rem, 4vw, 3rem)", fontWeight: 600, lineHeight: 1, color: "var(--color-ember-deep)", letterSpacing: "-0.02em" }}>
                 R$ 3.900
               </p>
             </div>
@@ -312,11 +312,11 @@ export default function PocketPage() {
       {/* P5 · Quem conduz (Sand) */}
       <section style={{ backgroundColor: 'var(--color-sand)' }} className="py-16 md:py-24">
         <div className="container-site">
-          <p className="font-body" style={{ ...EYEBROW, color: "#1A5568", marginBottom: "32px" }}>
+          <p className="font-body" style={{ ...EYEBROW, color: "var(--color-teal-mid)", marginBottom: "32px" }}>
             CONDUÇÃO
           </p>
           <h2 className="type-h1" style={{ color: 'var(--color-ink)', fontWeight: 600, marginBottom: "40px", lineHeight: 1.1 }}>
-            Quem <span style={{ color: "#C4421A" }}>conduz</span>
+            Quem <span style={{ color: "var(--color-ember-deep)" }}>conduz</span>
           </h2>
 
           <div style={{ borderBottom: "1px solid rgba(5,38,46,0.12)", paddingBottom: "32px", marginBottom: "32px" }}>

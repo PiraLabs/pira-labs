@@ -88,7 +88,7 @@ export default function ContatoPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
           {/* Email */}
           <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: '#b0a596' }}>
+            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
               Email
             </p>
             <a
@@ -103,7 +103,7 @@ export default function ContatoPage() {
 
           {/* Localização */}
           <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: '#b0a596' }}>
+            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
               Localização
             </p>
             <p className="font-body" style={{ color: 'var(--color-white)' }}>São Paulo, Brasil</p>
@@ -111,7 +111,7 @@ export default function ContatoPage() {
 
           {/* LinkedIn */}
           <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: '#b0a596' }}>
+            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
               LinkedIn
             </p>
             <ul className="space-y-2">
@@ -159,10 +159,10 @@ export default function ContatoPage() {
 
           {/* Imprensa */}
           <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: '#b0a596' }}>
+            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
               Imprensa e parcerias
             </p>
-            <p className="font-body leading-relaxed" style={{ fontSize: '14px', color: '#b0a596' }}>
+            <p className="font-body leading-relaxed" style={{ fontSize: '14px', color: 'var(--color-taupe)' }}>
               Para imprensa e parcerias institucionais, o email acima é o canal
               principal.
             </p>
