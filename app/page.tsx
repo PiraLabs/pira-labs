@@ -1,15 +1,15 @@
 
 
 import type { Metadata } from "next";
-import { HeroSectionClient } from "@/components/home/HeroSectionClient";
-import { SystemSectionClient } from "@/components/home/SystemSectionClient";
-import { SignalsSectionClient } from "@/components/home/SignalsSectionClient";
-import { CBTSectionClient } from "@/components/home/CBTSectionClient";
-import { FaiscaSectionClient } from "@/components/home/FaiscaSectionClient"
-import { ProofsSectionClient } from "@/components/home/ProofsSectionClient"
-import { FoundersSectionClient } from "@/components/home/FoundersSectionClient"
+import { HeroSection } from "@/components/home/HeroSection";
+import { SystemSection } from "@/components/home/SystemSection";
+import { SignalsSection } from "@/components/home/SignalsSection";
+import { CBTSection } from "@/components/home/CBTSection";
+import { FaiscaSection } from "@/components/home/FaiscaSection"
+import { ProofsSection } from "@/components/home/ProofsSection"
+import { FoundersSection } from "@/components/home/FoundersSection"
 import { EditorialSection } from "@/components/home/EditorialSection"
-import { FAQSectionClient } from "@/components/home/FAQSectionClient";
+import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCTASection } from "@/components/home/FinalCTASection";
 import { organizationSchema } from "@/lib/schemas/organization";
 import { websiteSchema } from "@/lib/schemas/website";
@@ -81,25 +81,25 @@ export default function HomePage() {
       />
 
       {/* HOME-1 · HERO */}
-      <HeroSectionClient />
+      <HeroSection />
 
       {/* HOME-2 · SINAIS */}
-      <SignalsSectionClient />
+      <SignalsSection />
 
       {/* HOME-3 · CBT CATEGORIA */}
-      <CBTSectionClient />
+      <CBTSection />
 
       {/* HOME-4 · PROVAS */}
-      <ProofsSectionClient />
+      <ProofsSection />
 
       {/* HOME-5 · FUNDADORES */}
-      <FoundersSectionClient />
+      <FoundersSection />
 
       {/* HOME-6 · SISTEMA (funde Método + Sistema) */}
-      <SystemSectionClient />
+      <SystemSection />
 
       {/* HOME-7 · FAÍSCA TEASER */}
-      <FaiscaSectionClient />
+      <FaiscaSection />
 
       {/* HOME-8 · ANTES, PIRA */}
       <EditorialSection />
@@ -156,7 +156,7 @@ export default function HomePage() {
       </section>
 
       {/* HOME-9 · FAQ */}
-      <FAQSectionClient />
+      <FAQSection />
 
       {/* HOME-10 · MANIFESTO */}
       <ManifestoSection />
