@@ -137,7 +137,8 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
-.claude/ 
+.claude/*
+!.claude/skills/
 .obsidian/ 
 tasks/ 
 CLAUDE.md 
