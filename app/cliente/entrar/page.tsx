@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { cookies } from 'next/headers'
 import { redirect } from 'next/navigation'
+import { SenhaInput } from './SenhaInput'
 
 export const dynamic = 'force-dynamic'
 
@@ -54,13 +55,7 @@ export default async function EntrarPage({
             <input type="hidden" name="destino" value={destino} />
             <label className="flex flex-col gap-2">
               <span className="type-support">Código de acesso</span>
-              <input
-                type="password"
-                name="acesso"
-                required
-                autoComplete="current-password"
-                className="bg-transparent border border-[var(--hairline-on-dark)] px-4 py-3 text-off-white type-body"
-              />
+              <SenhaInput />
             </label>
 
             {erro && (
