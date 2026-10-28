@@ -19,9 +19,10 @@ async function entrar(formData: FormData) {
   'use server'
   const acesso = String(formData.get('acesso') ?? '')
   const destino = destinoSeguro(formData.get('destino'))
+  const senha = process.env.PIRA_ACESSO_SENHA
   const token = process.env.PIRA_ACESSO_TOKEN
 
-  if (!token || acesso !== token) {
+  if (!senha || !token || acesso !== senha) {
     redirect(`/cliente/entrar?erro=1&destino=${encodeURIComponent(destino)}`)
   }
 

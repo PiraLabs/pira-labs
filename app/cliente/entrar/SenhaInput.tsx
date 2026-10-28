@@ -12,6 +12,13 @@ export function SenhaInput() {
         name="acesso"
         required
         autoComplete="current-password"
+        onFocus={() => {
+          const url = new URL(window.location.href)
+          if (url.searchParams.has('erro')) {
+            url.searchParams.delete('erro')
+            window.history.replaceState({}, '', url.toString())
+          }
+        }}
         className="bg-transparent px-4 py-3 text-off-white type-body w-full pr-12 border border-[var(--hairline-on-dark)]"
       />
       <button
