@@ -4,6 +4,7 @@ import { Header } from "@/components/shared/Header";
 import { Footer } from "@/components/shared/Footer";
 import { SkipLink } from "@/components/shared/SkipLink";
 import { CookieBannerLoader } from "@/components/CookieBannerLoader";
+import { headers } from 'next/headers'
 import "./globals.css";
 
 /* Sistema tipográfico definitivo (kit KZ — decisão D10):
@@ -72,11 +73,14 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const headersList = await headers()
+  const isCliente = headersList.get('x-pira-cliente') === '1'
+
   return (
     <html
       lang="pt-BR"
@@ -85,9 +89,9 @@ export default function RootLayout({
     >
       <body className="font-body text-sand antialiased" style={{ backgroundColor: "var(--color-ink)" }}>
         <SkipLink />
-        <Header />
+        {!isCliente && <Header />}
         <main id="main-content">{children}</main>
-        <Footer />
+        {!isCliente && <Footer />}
         <CookieBannerLoader />
       </body>
     </html>
