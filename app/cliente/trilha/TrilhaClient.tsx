@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useRef, useCallback } from 'react'
 
 /* ─── tipos e constantes ─────────────────────────────── */
 const STORAGE_KEY = 'charter-pira-trilha-v1'
@@ -30,20 +30,79 @@ const STATUS_COLOR: Record<string, string> = {
 function useStore() {
   const [store, setStore] = useState<Store>({})
   const [ok, setOk] = useState(false)
+  const storeRef = useRef<Store>({})
+  const canSave = useRef(false)
+  const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+
+  const persist = useCallback((next: Store) => {
+    if (!canSave.current) return
+    if (debounceRef.current) clearTimeout(debounceRef.current)
+    debounceRef.current = setTimeout(() => {
+      fetch('/api/cliente/charter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(next),
+      }).catch(() => {})
+    }, 800)
+  }, [])
+
   useEffect(() => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY)
-      if (raw) setStore(JSON.parse(raw) as Store)
-    } catch {}
-    setOk(true)
-  }, [])
-  const set = useCallback((k: string, v: string | boolean) => {
-    setStore(prev => {
-      const next = { ...prev, [k]: v }
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)) } catch {}
-      return next
-    })
-  }, [])
+    let cancelled = false
+    const readLocal = (): Store | null => {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY)
+        return raw ? (JSON.parse(raw) as Store) : null
+      } catch {
+        return null
+      }
+    }
+    fetch('/api/cliente/charter')
+      .then((r) => {
+        if (!r.ok) throw new Error('charter GET ' + r.status)
+        return r.json() as Promise<Store>
+      })
+      .then((data) => {
+        if (cancelled) return
+        canSave.current = true
+        if (data && Object.keys(data).length > 0) {
+          storeRef.current = data
+          setStore(data)
+          return
+        }
+        // Redis vazio: migra o que existir no localStorage
+        const local = readLocal()
+        if (local && Object.keys(local).length > 0) {
+          storeRef.current = local
+          setStore(local)
+          persist(local)
+        }
+      })
+      .catch(() => {
+        // falha de leitura: exibe o localStorage, mas não grava no servidor
+        if (cancelled) return
+        const local = readLocal()
+        if (local) {
+          storeRef.current = local
+          setStore(local)
+        }
+      })
+      .finally(() => {
+        if (!cancelled) setOk(true)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [persist])
+
+  const set = useCallback(
+    (k: string, v: string | boolean) => {
+      const next = { ...storeRef.current, [k]: v }
+      storeRef.current = next
+      setStore(next)
+      persist(next)
+    },
+    [persist]
+  )
   return { store, set, ok }
 }
 
