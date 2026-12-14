@@ -2,12 +2,14 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-**Versão:** Junho 2026
+**Versão:** Dezembro 2026
 **Branch ativo:** rebuild-v2
 
 ---
 
 ## Hierarquia de fontes — ordem de precedência
+
+Antes de qualquer tarefa, ler `MAPA-DO-SITE.md` (mapa de onde mexer para cada ajuste).
 
 1. `PiraLabs_ManualDeMarca_v3.md` — visual, grafia, paleta, tipografia, logo, sistema de nós, voz pública
 2. `PiraLabs_Documento_Mestre_v15.md` — estratégia, portfólio, ICP, fundadores, evidências, limites
@@ -23,7 +25,7 @@ Em conflito entre qualquer arquivo e o Manual v3, o Manual v3 prevalece.
 **Shell Bash:** ambiente primario, Ubuntu via WSL2. Comandos shell operam normalmente. O Code pode usar shell para leitura, grep e diagnostico.
 **Repositorio:** `~/projects/piralabs/site` (branch `rebuild-v2`).
 **Ferramentas do Code:** Read, Write, Edit, Glob, Grep nativas, mais shell quando ajudar a inspecionar.
-**Deploy:** via `./deploy.sh "mensagem de commit"`, executado pelo Celso, nunca pelo Code, executa em sequencia:
+**Deploy:** via `./deploy.sh "mensagem de commit"`, executado pelo Celso ou pela Gabriela, nunca pelo Code, executa em sequencia:
 1. `git add -A`
 2. `git commit -m "$1"`
 3. `git push origin rebuild-v2`
@@ -35,7 +37,8 @@ Scripts npm de referencia:
 - `npm run dev` — servidor local (porta 3000), Turbopack desabilitado
 - `npm run build` — build de producao Next.js (quebrado localmente pelo bug do Next 16 — usar só para diagnóstico; o Vercel CI é o critério de pronto)
 - `npm run lint` — ESLint com Next.js config; **rodar antes de commitar** para verificar erros de tipo e import
-- Testes: Playwright instalado como devDep (`^1.59.1`), mas sem testes escritos até jun/2026 — não há comando de teste disponível
+- Testes: Playwright instalado como devDep (`^1.61.0`), mas sem testes escritos até dez/2026, não há comando de teste disponível
+- `node_modules` não fica versionado nem na pasta compartilhada: rodar `npm install` antes do primeiro `npm run dev`
 
 ---
 
@@ -83,10 +86,20 @@ app/
 ├── layout.tsx              # root layout: fonts, GA, Header, Footer, schemas globais
 ├── page.tsx                # home PT
 ├── robots.ts               # 21 crawlers de IA permitidos explicitamente
-├── sitemap.ts              # 30 rotas indexáveis com prioridades
+├── sitemap.ts              # 31 rotas indexáveis com prioridades
+├── not-found.tsx           # página 404
 ├── api/
 │   ├── indexnow/route.ts   # POST endpoint para reindexação rápida
-│   └── feed/route.ts       # proxy do RSS Substack → application/rss+xml, revalidate 1h
+│   ├── feed/route.ts       # proxy do RSS Substack → application/rss+xml, revalidate 1h
+│   ├── newsletter/route.ts # cadastro na lista do EmailOctopus
+│   └── cliente/            # charter/ (Upstash Redis) · sair/ (logout)
+├── cliente/                # área de cliente protegida por senha via middleware.ts
+│   ├── layout.tsx          # bare layout (sem Header/Footer) via header x-pira-cliente
+│   ├── entrar/             # login (compara com PIRA_ACESSO_SENHA)
+│   └── trilha/             # charter da Trilha, persistido no Upstash
+├── newsletter/             # página de cadastro + confirmado/
+├── crescimento-sem-margem/
+├── diagnostico-empresa-servicos/
 ├── en/
 │   ├── layout.tsx          # define document.lang="en" via LangSetter
 │   ├── page.tsx            # home EN
@@ -129,19 +142,11 @@ app/
 | `Section.tsx` | Wrapper com variants: `dark` \| `default` \| `highlighted` + padding presets |
 | `NodeSystem.tsx` | Canvas animado com nós (ver seção abaixo) |
 | `CTAButton.tsx` | Link com prop `origin` para rastreamento (20 origens em `lib/constants.ts`); variants: `primary` \| `secondary` \| `tertiary`; prop `theme: "dark"\|"light"` |
-| `CTAWithMicrocopy.tsx` | CTA com linha de texto auxiliar abaixo |
 | `FinalCTA.tsx` | Bloco de encerramento de página com CTA |
 | `FAQ.tsx` | `<details>`/`<summary>` nativos + JSON-LD FAQPage inline |
 | `FilloutEmbed.tsx` | iframe do formulário Fillout |
 | `Breadcrumbs.tsx` | Trilha de navegação + JSON-LD BreadcrumbList |
 | `PageHeader.tsx` | Cabeçalho de página interna (título + subtítulo) |
-| `OfferHero.tsx` | Hero de página de oferta (produto/serviço) |
-| `TargetProfile.tsx` | Bloco "para quem é" com lista de perfis |
-| `ProcessSteps.tsx` | Etapas numeradas de processo |
-| `FounderProfile.tsx` | Card de fundador (foto + bio) |
-| `UnifiedContract.tsx` | Bloco de contrato/proposta unificada |
-| `TranspiraConfigurations.tsx` | Variantes de configuração do TRANSPIRA |
-| `FaiscaGroup1/2/3.tsx` | Grupos de conteúdo da página Faísca |
 | `MediaKit.tsx` | Bloco de kit de mídia |
 | `LogoVideo.tsx` | Exibição de vídeo do logo |
 | `LegalNotice.tsx` | Aviso jurídico (variant: `"short"` \| `"inspira_juridico"` \| `"transpira_juridico"` \| `"faisca_juridica"`) |
@@ -149,12 +154,13 @@ app/
 | `LangSetter.tsx` | Client component que seta `document.documentElement.lang` |
 | `CookieBanner.tsx` | Banner LGPD/GDPR |
 | `CookieBannerLoader.tsx` | Lazy loader do CookieBanner (importado no root layout). **Fica em `components/` (raiz), não em `shared/`.** |
-| `HowFirstContact.tsx` | Bloco "como funciona o primeiro contato" |
 | `MobileMenu.tsx` | Menu mobile full-screen (drawer), invocado pelo Header |
+| `ClientBenefits.tsx` | Bloco de benefícios ao cliente (usado em /inspira e /transpira) |
+| `NewsletterForm.tsx` | Formulário de newsletter, posta em `/api/newsletter` |
 
-Home-specific (`/components/home/`): componentes de seção com animações GSAP, todos com `'use client'`. Seções existentes: Hero · System · Signals · CBT · Faisca · Proofs · Founders · Editorial · FAQ · FinalCTA · Manifesto (`ManifestoSection.tsx`). `CountUp.tsx` é componente auxiliar de contador animado.
+Home-specific (`/components/home/`): componentes de seção com animações GSAP, todos com `'use client'`. Seções existentes: Hero (+ `HeroSVGClient.tsx`) · System · Signals · CBT · Faisca · Proofs · Founders · Editorial · FAQ · FinalCTA · Manifesto (`ManifestoSection.tsx`). `CountUp.tsx` é componente auxiliar de contador animado.
 
-`components/Nav.tsx` e `components/Footer.tsx` na raiz de components são legado — os ativos são `components/shared/Header.tsx` e `components/shared/Footer.tsx`.
+Header e Footer ativos: `components/shared/Header.tsx` e `components/shared/Footer.tsx`. Os antigos `components/Nav.tsx` e `components/Footer.tsx` já foram removidos.
 
 ### Onde colocar novos componentes
 
@@ -244,9 +250,13 @@ Props: `density: "sparse"(5) | "medium"(10) | "dense"(19)` · `variant: "dark" |
 |---|---|---|
 | `NEXT_PUBLIC_FILLOUT_URL` | **configurada** (Production + Preview, Sensitive) | URL do iframe Fillout — formulário ativo em produção |
 | `NEXT_PUBLIC_FLAG_D1` | ausente (default `false`) | Feature flag produto D1 |
-| `FLAG_D4` | ausente (default `false`) | Feature flag produto D4 (server-side) |
-| `FLAG_PULSO` | ausente (default `false`) | Feature flag produto Pulso (server-side) |
+| `NEXT_PUBLIC_FLAG_D4` | ausente (default `false`) | Feature flag produto D4 |
+| `NEXT_PUBLIC_FLAG_PULSO` | ausente (default `false`) | Feature flag produto Pulso |
 | `NEXT_PUBLIC_VAGAS_OXIGENIO` | ausente (default `"5"`) | Vagas exibidas em `/faisca/oxigenio-ia-search` |
+| `EMAILOCTOPUS_API_KEY` | [VERIFICAR] | Newsletter (`app/api/newsletter/route.ts`) |
+| `PIRA_ACESSO_SENHA` | [VERIFICAR] | Senha de login da área de cliente |
+| `PIRA_ACESSO_TOKEN` | [VERIFICAR] | Valor do cookie `pira_sessao` checado em `middleware.ts` |
+| `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` | [VERIFICAR] | Banco do charter da Trilha (`app/api/cliente/charter`) |
 
 Flags ausentes na Vercel resultam em produto oculto (comportamento esperado). Não adicionar valor `"false"` explícito — ausência já desativa. Para ativar um produto, adicionar a var com valor `"true"` no painel da Vercel em Environment Variables → Production.
 
@@ -285,7 +295,7 @@ Não adicionar redirect para `/sobre` nem `/contato` (essas rotas existem com o 
 
 ## Regras de execução
 
-- Etapa por etapa. Nunca avançar sem OK explícito do Celso.
+- Etapa por etapa. Nunca avançar sem OK explícito do Celso ou da Gabriela.
 - Não inventar copy. Bloco sem copy aprovada → `<!-- COPY PENDENTE: [bloco-id] -->`.
 - Não alterar pricing sem confirmação. Preços canônicos: Oxigênio Fast R$3.500 / Full R$5.300 · pocket R$3.900 · Imersão em IA R$7.100.
 - Não nomear Diageo nem Johnnie Walker em nenhum texto público.
@@ -294,7 +304,7 @@ Não adicionar redirect para `/sobre` nem `/contato` (essas rotas existem com o 
 - Antes de editar arquivo existente, mostrar o diff e aguardar confirmação.
 - Nunca deletar arquivo sem confirmação explícita.
 - Após cada fase concluída, commitar com mensagem descritiva.
-- O Code nunca roda git nem deploy. Quem executa `./deploy.sh` é o Celso.
+- O Code nunca roda git nem deploy. Quem executa `./deploy.sh` é o Celso ou a Gabriela.
 
 ---
 
@@ -405,13 +415,14 @@ Arquivos antigos `logo-completo-*.svg` e `logo-icone-*.svg` foram deletados. Nã
 ## Estado atual do repositório
 
 - Build: passando
-- Rotas no ar: 30 URLs no sitemap (estado jun 2026)
+- Rotas no ar: 31 URLs no sitemap (estado dez 2026)
 - Rotas: /faisca/c-level-as-a-service indexado (consta no sitemap, decisão tomada jun 2026). EN suspenso: /en/about e /en/contact removidos do sitemap (a reconstrução do EN do zero entra na FASE 2)
 - Branch ativo: rebuild-v2
 - Formulário Fillout: NEXT_PUBLIC_FILLOUT_URL está CONFIGURADA na Vercel (projeto pira-labs, ambientes Production and Preview, marcada Sensitive, confirmado por Celso no painel da Vercel, jun 2026). O iframe real do Fillout renderiza em produção em /contato. O bloco placeholder do FilloutEmbed (estado de env ausente, linhas ~16-22) é código que NÃO renderiza no estado atual; foi conformado ao v2 mesmo assim (hairline 12%, cantos retos, texto Sand) por higiene.
 - Foto home: /nos.png (aprovada, não substituir)
-- Fotos /sobre: placeholder intencional — não gerar nem substituir sem instrução do Celso
-- Playwright (`^1.59.1`): instalado como devDep, sem testes escritos até jun/2026
+- Fotos /sobre: placeholder intencional — não gerar nem substituir sem instrução do Celso ou da Gabriela
+- Playwright (`^1.61.0`): instalado como devDep, sem testes escritos até dez/2026
+- Pasta limpa em dez/2026 para entrega à Gabriela: imagens órfãs, scripts Windows (`deploy.bat`, `code.bat`, `run-capture.bat`, `node-run.sh`) e scripts D5 removidos
 
 ---
 
