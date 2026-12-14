@@ -18,6 +18,8 @@ Antes de qualquer tarefa, ler `MAPA-DO-SITE.md` (mapa de onde mexer para cada aj
 
 Em conflito entre qualquer arquivo e o Manual v3, o Manual v3 prevalece.
 
+**Exceção: o nome da empresa.** O Manual v3.2 e o Documento Mestre v15 adotam "Pira Labs Consulting" e proíbem "Pira Labs". Essa regra foi revogada pelos fundadores em dez/2026 (decisão da v4): no site, o nome público em texto corrido é **Pira Labs**, sem "Consulting". O nome legal "Pira Labs Consultoria Ltda." continua em `lib/schemas/organization.ts` (`legalName`).
+
 ---
 
 ## Ambiente de desenvolvimento
@@ -313,7 +315,7 @@ Não adicionar redirect para `/sobre` nem `/contato` (essas rotas existem com o 
 | Contexto | Grafia |
 |---|---|
 | Logotipo | PiraLabs |
-| Texto corrido | Pira Labs |
+| Texto corrido | Pira Labs (nunca "Pira Labs Consulting", decisão dez/2026) |
 | Nunca usar | PIRA LABS · PIRALABS · piralabs |
 | Publicação | Antes, Pira (com vírgula) |
 | URL da publicação | /antes-pira |

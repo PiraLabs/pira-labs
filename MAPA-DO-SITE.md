@@ -121,7 +121,8 @@ Fonte de verdade, em ordem: Manual de Marca v3 > Documento Mestre v15 > Design S
 Os dois primeiros não estão nesta pasta (ficam em `brand/` no acervo da Pira Labs). Peça cópia se o Claude for criar texto novo.
 
 Resumo do essencial (detalhes no `CLAUDE.md`):
-- Grafia: "Pira Labs" no texto, INSPIRA, TRANSPIRA, RESPIRA em caixa alta, Faísca e Oxigênio em Title Case, "Antes, Pira" com vírgula.
+- Grafia: "Pira Labs" no texto, sem "Consulting". O Manual v3.2 e o Mestre v15 ainda pedem "Pira Labs Consulting", mas essa regra foi revogada pelos fundadores em dez/2026 (v4) e o site segue "Pira Labs". Nome legal "Pira Labs Consultoria Ltda." só no schema.
+- Demais grafias: INSPIRA, TRANSPIRA, RESPIRA em caixa alta, Faísca e Oxigênio em Title Case, "Antes, Pira" com vírgula.
 - Sem travessão e sem a lista de expressões proibidas do `CLAUDE.md`.
 - Cor ember (laranja) aparece uma vez por tela, nunca como fundo.
 - Preços só mudam com decisão explícita: Oxigênio Fast R$3.500 / Full R$5.300, pocket R$3.900, Imersão em IA R$7.100.

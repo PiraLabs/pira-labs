@@ -129,7 +129,7 @@ export default function HomePage() {
                 marginBottom: "2rem",
               }}
             >
-              Fique por dentro do que a Pira Labs Consulting está fazendo, assine a nossa Newsletter.
+              Fique por dentro do que a Pira Labs está fazendo, assine a nossa Newsletter.
             </p>
             <Link
               href="/newsletter"

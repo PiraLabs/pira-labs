@@ -166,7 +166,7 @@ export default function NewsletterForm() {
               cursor: "pointer",
             }}
           >
-            Autorizo a Pira Labs Consulting a me enviar a newsletter uma vez por
+            Autorizo a Pira Labs a me enviar a newsletter uma vez por
             mês por e-mail, conforme a{" "}
             <a
               href="/politica-privacidade"

@@ -13,9 +13,9 @@ const breadcrumb = breadcrumbSchema([
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Inscrição confirmada · Pira Labs Consulting",
+    absolute: "Inscrição confirmada · Pira Labs",
   },
-  description: "Sua inscrição na newsletter da Pira Labs Consulting está confirmada.",
+  description: "Sua inscrição na newsletter da Pira Labs está confirmada.",
   alternates: {
     canonical: "https://piralabs.com.br/newsletter/confirmado",
   },

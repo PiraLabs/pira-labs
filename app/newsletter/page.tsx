@@ -13,17 +13,17 @@ const breadcrumb = breadcrumbSchema([
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Newsletter · Pira Labs Consulting",
+    absolute: "Newsletter · Pira Labs",
   },
   description:
-    "Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
+    "Uma vez por mês, o que acontece dentro da Pira Labs antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
   alternates: {
     canonical: "https://piralabs.com.br/newsletter",
   },
   openGraph: {
-    title: "Newsletter · Pira Labs Consulting",
+    title: "Newsletter · Pira Labs",
     description:
-      "Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
+      "Uma vez por mês, o que acontece dentro da Pira Labs antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
     url: "https://piralabs.com.br/newsletter",
     images: [{ url: "/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs" }],
   },
@@ -39,9 +39,9 @@ const newsletterPageSchema = {
   "@type": "WebPage",
   "@id": "https://piralabs.com.br/newsletter#webpage",
   url: "https://piralabs.com.br/newsletter",
-  name: "Newsletter · Pira Labs Consulting",
+  name: "Newsletter · Pira Labs",
   description:
-    "Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
+    "Uma vez por mês, o que acontece dentro da Pira Labs antes de chegar em qualquer canal. Insights de clientes, eventos e o que surgiu no período.",
   isPartOf: { "@id": "https://piralabs.com.br/#website" },
   inLanguage: "pt-BR",
 };
@@ -64,7 +64,7 @@ export default function NewsletterPage() {
           breadcrumbs={breadcrumbs}
           eyebrow="NEWSLETTER"
           h1="O que acontece na Pira Labs antes de virar conteúdo."
-          subtitle="Uma vez por mês, o que acontece dentro da Pira Labs Consulting antes de chegar em qualquer canal."
+          subtitle="Uma vez por mês, o que acontece dentro da Pira Labs antes de chegar em qualquer canal."
         />
       </div>
 
@@ -74,7 +74,7 @@ export default function NewsletterPage() {
           {/* Coluna esquerda · ancoragem */}
           <div>
             <h2 className="type-h2" style={{ color: "var(--color-ink)", marginBottom: "1.5rem" }}>
-              O que a Pira Labs Consulting vê <span style={{ color: "var(--color-ember-deep)" }}>antes</span> de publicar.
+              O que a Pira Labs vê <span style={{ color: "var(--color-ember-deep)" }}>antes</span> de publicar.
             </h2>
             <p
               className="font-body"
