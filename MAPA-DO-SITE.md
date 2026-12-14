@@ -107,10 +107,12 @@ Os valores são secretos. Ficam na Vercel e no `.env.local` de quem desenvolve, 
 
 ## 8. Como publicar uma mudança
 
+0. Antes de editar, rodar `git pull` para trazer o que o outro publicou.
 1. Testar localmente com `npm run dev` e conferir a página no navegador.
 2. Rodar `npm run lint` para pegar erros.
 3. Publicar: `./deploy.sh "descrição curta da mudança"`
-   O script salva no git, envia ao GitHub e publica na Vercel.
+   O script salva no git, traz o que o outro publicou, envia ao GitHub e publica na Vercel. Se houver conflito, ele para antes de publicar.
+   Avisar o outro antes de publicar. Não editar a mesma página ao mesmo tempo.
 4. Conferir o site no ar. Se o build falhar, o erro aparece no painel da Vercel e o site antigo continua no ar.
 
 O build local (`npm run build`) tem um bug conhecido do Next 16. O critério de pronto é o build da Vercel.

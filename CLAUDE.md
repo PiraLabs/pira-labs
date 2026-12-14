@@ -28,12 +28,15 @@ Em conflito entre qualquer arquivo e o Manual v3, o Manual v3 prevalece.
 **Repositorio:** `~/projects/piralabs/site` (branch `rebuild-v2`).
 **Ferramentas do Code:** Read, Write, Edit, Glob, Grep nativas, mais shell quando ajudar a inspecionar.
 **Deploy:** via `./deploy.sh "mensagem de commit"`, executado pelo Celso ou pela Gabriela, nunca pelo Code, executa em sequencia:
-1. `git add -A`
-2. `git commit -m "$1"`
+1. `git add -A` e `git commit -m "$1"` (pula o commit se não houver mudança)
+2. `git pull --rebase origin rebuild-v2` (traz o que o outro fundador publicou)
 3. `git push origin rebuild-v2`
 4. `npx vercel --prod --yes`
+5. POST em `/api/indexnow`
 
-O argumento `$1` e a mensagem do commit. Sem argumento, o commit fica sem mensagem e falha. Exemplo: `./deploy.sh "fix: ajuste hero mobile"`.
+O script usa `set -e`: se qualquer etapa falhar (conflito no pull, push recusado), ele para e nada vai ao ar. O argumento `$1` é obrigatório; sem ele o script recusa. Exemplo: `./deploy.sh "fix: ajuste hero mobile"`.
+
+Até dez/2026 o script não fazia push, e o GitHub ficou 21 commits atrás do site no ar. Com duas pessoas editando, o GitHub é a fonte única: rodar `git pull` antes de começar qualquer edição.
 
 Scripts npm de referencia:
 - `npm run dev` — servidor local (porta 3000), Turbopack desabilitado
