@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import { PageHeader } from '@/components/shared/PageHeader'
 import { ClientsStrip } from '@/components/shared/ClientsStrip'
 import { CTAButton } from '@/components/shared/CTAButton'
 
 export const dynamic = 'force-static'
 
-const DESC = 'Empresas e instituições que trabalharam com a Pira Labs em 2026, e os eventos em que atuamos.'
+const DESC = 'Empresas e instituições que trabalham com a Pira Labs, e os trabalhos realizados.'
 
 export const metadata: Metadata = {
   title: 'Clientes',
@@ -22,9 +23,17 @@ export const metadata: Metadata = {
 const INK = 'var(--color-ink)'
 const TEALMID = 'var(--color-teal-mid)'
 
-// Eventos de 2026 tirados das provas registradas em lib/servicos.ts.
-// Fotos entram quando a Gabi enviar arquivos com direito de uso.
-const EVENTOS = [
+// Fotos (em /public/trabalhos) e escopo entram quando a Gabi enviar.
+// Sem foto, o card mostra só o texto.
+interface Trabalho {
+  nome: string
+  papel: string
+  cliente: string
+  escopo?: string
+  foto?: { src: string; alt: string }
+}
+
+const TRABALHOS: Trabalho[] = [
   { nome: 'Festival Cidade do Futuro', papel: 'Curadoria', cliente: 'O Futuro' },
   { nome: 'SP Climate Week', papel: 'Curadoria', cliente: 'O Futuro' },
   { nome: 'German Accelerator', papel: 'Workshops e mentoria', cliente: 'Start2' },
@@ -38,28 +47,32 @@ export default function ClientesPage() {
         theme="light"
         breadcrumbs={[{ label: 'Início', href: '/' }, { label: 'Clientes' }]}
         eyebrow="Clientes"
-        h1="Quem fez 2026 com a gente."
-        subtitle="Escolas de negócio, aceleradoras, organizadores de eventos e empresas que contrataram a Pira Labs em 2026."
+        h1="Quem faz com a gente."
+        subtitle="Escolas de negócio, aceleradoras, organizadores de eventos e empresas que contrataram a Pira Labs."
       />
 
-      <ClientsStrip label="Clientes 2026" />
+      <ClientsStrip />
 
-      <section aria-label="Eventos" style={{ backgroundColor: 'var(--color-white)' }}>
+      <section aria-label="Trabalhos realizados" style={{ backgroundColor: 'var(--color-white)' }}>
         <div className="container-site section-pt section-pb">
           <p style={{ fontFamily: 'var(--font-atyp-text)', fontSize: '12px', fontWeight: 600, letterSpacing: '0.14em', textTransform: 'uppercase', color: TEALMID, marginBottom: '24px' }}>
-            Eventos
+            Trabalhos realizados
           </p>
           <h2 className="font-display" style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 600, lineHeight: 1.12, letterSpacing: '-0.02em', color: INK, marginBottom: '40px', maxWidth: '22ch' }}>
-            Onde estivemos em 2026.
+            Onde estivemos.
           </h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3" style={{ listStyle: 'none', margin: 0, padding: 0, gap: '24px' }}>
-            {EVENTOS.map((e) => (
+            {TRABALHOS.map((e) => (
               <li key={e.nome} style={{ borderTop: '1px solid rgba(5,38,46,0.2)', paddingTop: '20px' }}>
-                {/* Espaço reservado para a foto do evento */}
-                <div aria-hidden="true" style={{ aspectRatio: '4 / 3', backgroundColor: 'var(--color-sand)', marginBottom: '16px' }} />
+                {e.foto && (
+                  <div style={{ position: 'relative', aspectRatio: '4 / 3', marginBottom: '16px' }}>
+                    <Image src={e.foto.src} alt={e.foto.alt} fill sizes="(max-width: 768px) 100vw, 33vw" style={{ objectFit: 'cover' }} />
+                  </div>
+                )}
                 <h3 className="font-display" style={{ fontSize: '20px', fontWeight: 600, color: INK, margin: '0 0 6px 0' }}>{e.nome}</h3>
                 <p className="font-body" style={{ fontSize: '15px', color: INK, margin: '0 0 4px 0' }}>{e.papel}</p>
                 <p className="font-body" style={{ fontSize: '14px', color: TEALMID, margin: 0 }}>Cliente: {e.cliente}</p>
+                {e.escopo && <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.6, color: INK, margin: '12px 0 0 0' }}>{e.escopo}</p>}
               </li>
             ))}
           </ul>

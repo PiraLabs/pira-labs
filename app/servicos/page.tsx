@@ -61,7 +61,7 @@ export default function ServicosPage() {
           theme="light"
           breadcrumbs={[{ label: 'Início', href: '/' }, { label: 'Serviços' }]}
           eyebrow="Serviços"
-          h1="O que a Pira Labs faz."
+          h1={<>O que a Pira Labs <span style={{ color: 'var(--color-ember)' }}>faz</span>.</>}
           subtitle="Sete formatos para empresas e instituições que querem decidir antes da crise. Todos sob consulta."
         />
 
@@ -93,12 +93,6 @@ export default function ServicosPage() {
                     <p style={labelStyle}>Formato</p>
                     <p className="font-body" style={bodyStyle}>{s.formato}</p>
                   </div>
-                  {s.prova && (
-                    <div>
-                      <p style={labelStyle}>Em 2026</p>
-                      <p className="font-body" style={bodyStyle}>{s.prova}</p>
-                    </div>
-                  )}
                 </div>
               </li>
             ))}

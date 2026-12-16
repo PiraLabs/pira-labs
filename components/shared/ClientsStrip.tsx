@@ -6,7 +6,7 @@ import { CLIENTES } from '@/lib/clientes'
 const INK = 'var(--color-ink)'
 
 export function ClientsStrip({
-  label = 'A cada empresa que fez 2026 com a gente',
+  label = 'Clientes',
   background = 'var(--color-sand)',
 }: {
   label?: string

@@ -18,7 +18,7 @@ Abordagem: Creative Business Turnaround, a inteligência do turnaround aplicada 
 
 Preços: todos os serviços são sob consulta. A primeira conversa é gratuita.
 
-Clientes em 2026: FIAP, LEC, Sebrae, Edenred, O Futuro, Start2, Instituto Cidades Responsivas, Concordia DPS, KZ, Trilha Carreiras, Sordilli.
+Clientes: FIAP, LEC, Sebrae, Edenred, O Futuro, Start2, Instituto Cidades Responsivas, Concordia DPS, KZ, Trilha Carreiras, Sordilli.
 
 Os serviços jurídicos são prestados sob a responsabilidade técnica do advogado Celso Rielli.
 
@@ -27,7 +27,7 @@ Os serviços jurídicos são prestados sob a responsabilidade técnica do advoga
 - [Início](https://piralabs.com.br): O que a Pira Labs faz e para quem.
 - [Serviços](https://piralabs.com.br/servicos): Os sete serviços, com problema, público e formato.
 - [Sobre](https://piralabs.com.br/sobre): Gabriela Aguiar, Celso Rielli, abordagem e como pensamos.
-- [Clientes](https://piralabs.com.br/clientes): Clientes e eventos de 2026.
+- [Clientes](https://piralabs.com.br/clientes): Clientes e trabalhos realizados.
 - [Mídia e conteúdos](https://piralabs.com.br/midia): Antes, Pira, a publicação da Pira Labs no Substack.
 - [Contato](https://piralabs.com.br/contato): Formulário e contato direto.
 

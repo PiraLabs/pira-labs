@@ -9,9 +9,21 @@ export function HeroSection() {
       aria-label="Pira Labs"
       style={{ backgroundColor: 'var(--color-sand)', position: 'relative', overflow: 'hidden' }}
     >
-      <div className="container-site pt-16 pb-16 md:pt-20 md:pb-20">
+      {/* Arte da marca: fundo Sand igual ao da seção, sangra até a borda direita no desktop */}
+      <div className="hidden md:block" style={{ position: 'absolute', top: 0, right: 0, bottom: 0, width: '50%' }}>
+        <Image
+          src="/hero-pira-labs.jpg"
+          alt=""
+          fill
+          priority
+          sizes="50vw"
+          style={{ objectFit: 'cover', objectPosition: '70% bottom' }}
+        />
+      </div>
+
+      <div className="container-site pt-16 pb-12 md:pt-24 md:pb-24" style={{ position: 'relative' }}>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-6 items-center">
-          <div className="md:col-span-7">
+          <div className="md:col-span-6">
             <p
               className="font-body"
               style={{
@@ -30,7 +42,7 @@ export function HeroSection() {
               className="font-display"
               style={{
                 color: 'var(--color-ink)',
-                fontSize: 'clamp(42px, 6.4vw, 84px)',
+                fontSize: 'clamp(42px, 5.4vw, 76px)',
                 lineHeight: 1.02,
                 letterSpacing: '-0.035em',
                 fontWeight: 700,
@@ -64,18 +76,18 @@ export function HeroSection() {
             </div>
           </div>
 
-          <div className="md:col-span-5">
-            <Image
-              src="/gabriela-aguiar.png"
-              alt="Gabriela Aguiar, da Pira Labs"
-              width={1023}
-              height={1537}
-              priority
-              sizes="(max-width: 768px) 100vw, 40vw"
-              style={{ width: '100%', height: 'auto', maxHeight: '620px', objectFit: 'cover', objectPosition: 'top' }}
-            />
-          </div>
         </div>
+      </div>
+
+      <div className="md:hidden">
+        <Image
+          src="/hero-pira-labs.jpg"
+          alt=""
+          width={1800}
+          height={1625}
+          sizes="100vw"
+          style={{ width: '100%', height: 'auto', display: 'block' }}
+        />
       </div>
     </section>
   )

@@ -3,7 +3,7 @@ import { Breadcrumbs, type BreadcrumbItem } from "./Breadcrumbs";
 type PageHeaderProps = {
   breadcrumbs: BreadcrumbItem[];
   eyebrow?: string;
-  h1: string;
+  h1: React.ReactNode;
   lead?: React.ReactNode;
   subtitle?: React.ReactNode;
   theme?: "light" | "dark";

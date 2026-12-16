@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { PageHeader } from '@/components/shared/PageHeader'
 import { buscarPostsSubstack } from '@/lib/substack-rss'
 import { SOCIAL } from '@/lib/constants'
+import { APARICOES } from '@/lib/midia'
 
 export const revalidate = 3600
 
@@ -102,7 +103,23 @@ export default async function MidiaPage() {
             </p>
           </div>
         </section>
-        {/* Aparições em imprensa, eventos e podcast entram aqui quando a Gabi enviar a lista. */}
+
+        <section aria-label="Na mídia" style={{ backgroundColor: 'var(--color-white)' }}>
+          <div className="container-site section-pt section-pb">
+            <p style={label}>Na mídia</p>
+            <ul style={{ listStyle: 'none', margin: 0, padding: 0, borderTop: '1px solid rgba(5,38,46,0.15)' }}>
+              {APARICOES.map((a) => (
+                <li key={a.href} style={{ borderBottom: '1px solid rgba(5,38,46,0.15)' }}>
+                  <a href={a.href} target="_blank" rel="noopener noreferrer" style={{ display: 'block', padding: '28px 0', textDecoration: 'none', color: INK }}>
+                    <p className="font-body" style={{ fontSize: '13px', color: TEALMID, margin: '0 0 8px 0' }}>{a.veiculo} · {a.data}</p>
+                    <h2 className="font-display" style={{ fontSize: 'clamp(20px, 2.4vw, 26px)', fontWeight: 600, lineHeight: 1.2, margin: '0 0 8px 0', maxWidth: '40ch' }}>{a.titulo}</h2>
+                    <p className="font-body" style={{ fontSize: '16px', lineHeight: 1.6, margin: 0 }}>{a.papel}</p>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       </div>
     </>
   )

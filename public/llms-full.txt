@@ -18,7 +18,7 @@ Abordagem: Creative Business Turnaround, a inteligência do turnaround aplicada 
 
 Preços: todos os serviços são sob consulta. A primeira conversa é gratuita.
 
-Clientes em 2026: FIAP, LEC, Sebrae, Edenred, O Futuro, Start2, Instituto Cidades Responsivas, Concordia DPS, KZ, Trilha Carreiras, Sordilli.
+Clientes: FIAP, LEC, Sebrae, Edenred, O Futuro, Start2, Instituto Cidades Responsivas, Concordia DPS, KZ, Trilha Carreiras, Sordilli.
 
 Os serviços jurídicos são prestados sob a responsabilidade técnica do advogado Celso Rielli.
 
@@ -27,7 +27,7 @@ Os serviços jurídicos são prestados sob a responsabilidade técnica do advoga
 - [Início](https://piralabs.com.br): O que a Pira Labs faz e para quem.
 - [Serviços](https://piralabs.com.br/servicos): Os sete serviços, com problema, público e formato.
 - [Sobre](https://piralabs.com.br/sobre): Gabriela Aguiar, Celso Rielli, abordagem e como pensamos.
-- [Clientes](https://piralabs.com.br/clientes): Clientes e eventos de 2026.
+- [Clientes](https://piralabs.com.br/clientes): Clientes e trabalhos realizados.
 - [Mídia e conteúdos](https://piralabs.com.br/midia): Antes, Pira, a publicação da Pira Labs no Substack.
 - [Contato](https://piralabs.com.br/contato): Formulário e contato direto.
 
@@ -39,7 +39,6 @@ URL: https://piralabs.com.br/servicos#aulas
 Problema: Lideranças precisam entender o que IA e inovação mudam no negócio sem trocar estratégia por modismo.
 Para quem: Escolas de negócio, programas de educação executiva e universidades corporativas.
 Formato: Aulas, módulos e disciplinas em pós-graduação, MBA, nanodegree e trilhas corporativas.
-Em 2026: FIAP, LEC, Instituto Cidades Responsivas
 Preço: sob consulta.
 
 ### Palestras
@@ -48,7 +47,6 @@ URL: https://piralabs.com.br/servicos#palestras
 Problema: Eventos e encontros de liderança que precisam de conteúdo que sobreviva ao dia seguinte.
 Para quem: Empresas, associações, instituições e organizadores de eventos.
 Formato: Palestra presencial ou online, com tema e duração ajustados ao público.
-Em 2026: Edenred
 Preço: sob consulta.
 
 ### Curadoria de eventos e conteúdo
@@ -57,7 +55,6 @@ URL: https://piralabs.com.br/servicos#curadoria
 Problema: Agendas genéricas, painéis que repetem o óbvio e públicos que saem sem nada para levar.
 Para quem: Festivais, conferências, programas de ecossistema e eventos corporativos.
 Formato: Curadoria de trilhas e palestrantes, desenho de mesas redondas e moderação de painéis.
-Em 2026: O Futuro (Festival Cidade do Futuro e SP Climate Week)
 Preço: sob consulta.
 
 ### Mentoria
@@ -66,7 +63,6 @@ URL: https://piralabs.com.br/servicos#mentoria
 Problema: Decisões de produto, mercado e crescimento tomadas sem uma leitura externa experiente.
 Para quem: Startups, empreendedoras e programas de aceleração.
 Formato: Sessões individuais ou em grupo, avulsas ou dentro de programas.
-Em 2026: Start2 (German Accelerator)
 Preço: sob consulta.
 
 ### Workshops
@@ -75,7 +71,6 @@ URL: https://piralabs.com.br/servicos#workshops
 Problema: Times que testam ferramentas de IA sem mudar o fluxo de trabalho que importa.
 Para quem: Times de empresas e participantes de programas de aceleração.
 Formato: Workshop prático, presencial ou online, com exercícios sobre casos do próprio time.
-Em 2026: Start2 (German Accelerator)
 Preço: sob consulta.
 
 ### Consultoria
@@ -84,7 +79,6 @@ URL: https://piralabs.com.br/servicos#consultoria
 Problema: A empresa ainda tem clientes, caixa e reputação, mas o modelo de trabalho começou a custar caro demais.
 Para quem: Empresas de serviços e times de liderança que precisam decidir com opções.
 Formato: Diagnóstico empresarial com entregáveis definidos, desenho e acompanhamento da execução da estratégia. Inclui a frente de consultoria jurídica com camadas de IA e operação, conduzida pelo advogado Celso Rielli, para empresas, departamentos jurídicos e escritórios.
-Em 2026: Operação jurídica de alto volume: de 400 h para 36 h por mês
 Preço: sob consulta.
 
 ### C-level as a service
