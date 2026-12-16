@@ -224,9 +224,6 @@ export default function InspiraPage() {
               <strong style={{ fontWeight: 600 }}>Nenhuma recomendação é feita antes de todas as seis camadas estarem integradas.</strong> Não porque seja protocolo. Porque o problema declarado raramente é o problema real. A empresa que chega com problema de vendas frequentemente tem problema de precificação. A que chega com problema de equipe frequentemente tem problema de modelo. O INSPIRA lê o sistema inteiro para não tratar o sintoma.
             </p>
             <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
-              Em projetos anteriores à Pira Labs, os fundadores atuaram em operações que produziram resultados verificáveis: margem operacional de -64% para +15% em seis meses em uma operação da multinacional do setor de bebidas, e escala de receita de R$16M para R$163M em 24 meses em uma operação de comunicação. O INSPIRA é a metodologia que sistematizou esse julgamento.
-            </p>
-            <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
               O resultado não é relatório para apresentar na reunião de board. É a clareza de onde o problema realmente está, por que está lá e o que muda quando ele é resolvido. <strong style={{ fontWeight: 600 }}>O diagnóstico é de propriedade do cliente.</strong> O que a empresa faz com ele, e com quem faz, é decisão pós-diagnóstico.
             </p>
             <blockquote style={{ borderLeft: '2px solid var(--color-ember)', paddingLeft: '32px', marginTop: '48px' }}>

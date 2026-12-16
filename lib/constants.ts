@@ -50,7 +50,7 @@ export const SOCIAL = {
   PIRA_LINKEDIN: "https://www.linkedin.com/company/piralabs",
   GABRIELA_LINKEDIN: "https://www.linkedin.com/in/gabrielaaguiarvs/",
   CELSO_LINKEDIN: "https://www.linkedin.com/in/celsorielli/",
-  EMAIL: "inspira@piralabs.com.br",
+  EMAIL: "contato@piralabs.com.br",
   SUBSTACK: "https://piralabs.substack.com",
 } as const;
 

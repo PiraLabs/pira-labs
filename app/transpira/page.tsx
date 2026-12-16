@@ -229,7 +229,7 @@ export default function TranspiraPage() {
               <strong style={{ fontWeight: 600 }}>O TRANSPIRA não encerra pelo calendário. Encerra quando os primeiros resultados acordados no escopo são verificados.</strong> Esse critério é definido antes de começar, não depois. É o que diferencia execução real de projeto com data de entrega.
             </p>
             <p style={{ fontFamily: 'AtypText, sans-serif', fontWeight: 300, fontSize: '1rem', lineHeight: 1.7, color: 'var(--color-white)' }}>
-              Celso Rielli conduz o TRANSPIRA com formação em andamento no Applied AI Certificate Program (MIT), MBA pelo Insper e 25 anos operando dentro de contextos complexos de serviços. Em projetos anteriores à Pira Labs, atuou em operações que produziram resultados verificáveis: margem operacional de -64% para +15% em seis meses em uma operação da multinacional do setor de bebidas, e escala de receita de R$16M para R$163M em 24 meses em uma operação de comunicação.
+              Celso Rielli conduz o TRANSPIRA com formação em andamento no Applied AI Certificate Program (MIT), MBA pelo Insper e 25 anos operando dentro de contextos complexos de serviços.
             </p>
             <blockquote style={{ borderLeft: '2px solid var(--color-ember)', paddingLeft: '32px', marginTop: '48px' }}>
               <p className="type-h2" style={{
@@ -313,7 +313,7 @@ export default function TranspiraPage() {
               {
                 num: '04',
                 nome: 'Valor percebido',
-                texto: 'Valor percebido é o quarto entregável do TRANSPIRA. A capacidade de tornar o que a empresa entrega visível e verificável para o cliente. Em projetos anteriores à Pira Labs, esse trabalho produziu resultado mensurável: margem operacional de -64% para +15% em seis meses em uma operação do setor de bebidas. Diferenciação real que o cliente consegue perceber sem depender de explicação excessiva.',
+                texto: 'Valor percebido é o quarto entregável do TRANSPIRA. A capacidade de tornar o que a empresa entrega visível e verificável para o cliente. Diferenciação real que o cliente consegue perceber sem depender de explicação excessiva.',
               },
             ].map((item, i) => (
               <div

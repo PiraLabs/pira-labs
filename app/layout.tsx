@@ -45,11 +45,11 @@ const atypText = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://piralabs.com.br"),
   title: {
-    default: "Pira Labs · Creative Business Turnaround para empresas de serviços",
+    default: "Pira Labs · Inovação, IA e estratégia antes da crise",
     template: "%s · Pira Labs",
   },
   description:
-    "A Pira Labs é uma boutique de Creative Business Turnaround. Atuamos antes da crise, quando ainda dá para mudar com tranquilidade.",
+    "A Pira Labs prepara empresas e instituições para decidir antes da crise, com inovação, IA e estratégia: aulas, palestras, curadoria, mentoria, workshops, consultoria e C-level as a service.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "32x32" },
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
         url: "https://piralabs.com.br/piralabs-og-image.png",
         width: 1200,
         height: 630,
-        alt: "Pira Labs · Creative Business Turnaround",
+        alt: "Pira Labs",
       },
     ],
   },

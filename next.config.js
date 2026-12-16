@@ -7,68 +7,49 @@ const nextConfig = {
     },
   async redirects() {
     return [
-      // Migração de rota canônica — Oxigênio IA Search
-      { source: "/inspira/oxigenio", destination: "/faisca/oxigenio-ia-search", permanent: true },
-
-      // URLs curtas para campanhas
-      { source: "/oxigenio", destination: "/faisca/oxigenio-ia-search", permanent: true },
-      { source: "/oxigenio-ia-search", destination: "/faisca/oxigenio-ia-search", permanent: true },
-      { source: "/faisca/ia-search", destination: "/faisca/oxigenio-ia-search", permanent: true },
-      { source: "/turnaround", destination: "/creative-business-turnaround", permanent: true },
-      { source: "/cbt", destination: "/creative-business-turnaround", permanent: true },
-      // Resíduos do site provisório anterior
-      { source: "/index.html", destination: "/", permanent: true },
-      { source: "/home", destination: "/", permanent: true },
-
-      // ATENÇÃO: /sobre e /contato NÃO têm redirect aqui.
-      // O GSC reporta "erro de redirecionamento" para essas URLs no site provisório,
-      // mas o problema é no site atual, não no v3.5.
-      // No v3.5 essas páginas existem com a mesma URL e retornam 200 normalmente.
-      // NÃO adicionar redirect para /sobre nem /contato.
-
-      // URLs do site provisório PT (confirmadas no Search Console em 06/05/2026)
-      { source: "/servicos", destination: "/inspira", permanent: true },
-      // /cases → seção HOME-4 PROVAS (3 cards de resultado verificado)
-      { source: "/cases", destination: "/#provas", permanent: true },
-
-      // URLs em inglês do site provisório (5 rotas /en/* do sitemap antigo)
-      { source: "/en/services", destination: "/inspira", permanent: true },
-      { source: "/en/about", destination: "/sobre", permanent: true },
-      { source: "/en/cases", destination: "/#provas", permanent: true },
-      { source: "/en/contact", destination: "/contato", permanent: true },
-
-      // Proteção extra — EN sem prefixo /en/ (caso alguém tenha linkado sem prefixo)
-      { source: "/services", destination: "/inspira", permanent: true },
+      // Estrutura de dez/2026: Sobre | Serviços | Clientes | Mídia e conteúdos | Contato.
+      // Produtos e páginas antigas apontam para a seção que os substitui.
+      { source: "/inspira/juridico", destination: "/servicos#consultoria", permanent: true },
+      { source: "/transpira/juridico", destination: "/servicos#consultoria", permanent: true },
+      { source: "/faisca/juridica", destination: "/servicos#consultoria", permanent: true },
+      { source: "/inspira/:path*", destination: "/servicos", permanent: true },
+      { source: "/inspira", destination: "/servicos", permanent: true },
+      { source: "/transpira/:path*", destination: "/servicos#consultoria", permanent: true },
+      { source: "/transpira", destination: "/servicos#consultoria", permanent: true },
+      { source: "/faisca/c-level-as-a-service", destination: "/servicos#c-level", permanent: true },
+      { source: "/faisca/:path*", destination: "/servicos", permanent: true },
+      { source: "/faisca", destination: "/servicos", permanent: true },
+      { source: "/chama", destination: "/servicos#palestras", permanent: true },
+      { source: "/oxigenio", destination: "/servicos", permanent: true },
+      { source: "/oxigenio-ia-search", destination: "/servicos", permanent: true },
+      { source: "/imersa", destination: "/servicos", permanent: true },
+      { source: "/pocket", destination: "/servicos", permanent: true },
+      { source: "/crescimento-sem-margem", destination: "/servicos#consultoria", permanent: true },
+      { source: "/empresa-cresce-margem-some", destination: "/servicos#consultoria", permanent: true },
+      { source: "/diagnostico-empresa-servicos", destination: "/servicos#consultoria", permanent: true },
+      { source: "/creative-business-turnaround", destination: "/sobre#abordagem", permanent: true },
+      { source: "/turnaround", destination: "/sobre#abordagem", permanent: true },
+      { source: "/cbt", destination: "/sobre#abordagem", permanent: true },
+      { source: "/como-pensamos", destination: "/sobre#como-pensamos", permanent: true },
+      { source: "/glossario/:path*", destination: "/sobre", permanent: true },
+      { source: "/glossario", destination: "/sobre", permanent: true },
+      { source: "/antes-pira/:path*", destination: "/midia", permanent: true },
+      { source: "/antes-pira", destination: "/midia", permanent: true },
+      { source: "/antes-da-crise", destination: "/midia", permanent: true },
+      { source: "/antesdacrise", destination: "/midia", permanent: true },
+      { source: "/blog", destination: "/midia", permanent: true },
+      { source: "/news", destination: "/midia", permanent: true },
+      { source: "/newsletter", destination: "/midia", permanent: true },
+      { source: "/podcast", destination: "/midia", permanent: true },
+      { source: "/cases", destination: "/clientes", permanent: true },
+      { source: "/services", destination: "/servicos", permanent: true },
       { source: "/about", destination: "/sobre", permanent: true },
       { source: "/contact", destination: "/contato", permanent: true },
-
-      // URLs em espanhol do site provisório (5 rotas /es/* do sitemap antigo)
-      // Nota: /es/servicos e /es/contato usam nomenclatura PT incorreta para ES.
-      // Manter mapeamento literal das rotas indexadas.
-      { source: "/es", destination: "/", permanent: true },
-      { source: "/es/sobre", destination: "/sobre", permanent: true },
-      { source: "/es/servicos", destination: "/inspira", permanent: true },
-      { source: "/es/cases", destination: "/#provas", permanent: true },
-      { source: "/es/contato", destination: "/contato", permanent: true },
-
-      // Migração de nomenclatura editorial
-      { source: "/antes-da-crise", destination: "/antes-pira", permanent: true },
-      { source: "/antesdacrise", destination: "/antes-pira", permanent: true },
-      { source: "/glossario/janela-de-decisao", destination: "/glossario/janela-de-oportunidade", permanent: true },
-      { source: "/blog", destination: "/antes-pira", permanent: true },
-      { source: "/news", destination: "/antes-pira", permanent: true },
-
-      // Migração editorial
-      { source: "/empresa-cresce-margem-some", destination: "/crescimento-sem-margem", permanent: true },
-
-      // Pocket e Imersão
-      { source: "/imersa", destination: "/faisca/imersao-em-ia", permanent: true },
-      { source: "/faisca/imersa-em-ia", destination: "/faisca/imersao-em-ia", permanent: true },
-      { source: "/pocket", destination: "/faisca/pocket", permanent: true },
-
-      // EN e ES catch-all — redireciona raiz e subrotas para home PT
+      { source: "/index.html", destination: "/", permanent: true },
+      { source: "/home", destination: "/", permanent: true },
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/", permanent: true },
+      { source: "/es", destination: "/", permanent: true },
       { source: "/es/:path*", destination: "/", permanent: true },
     ];
   },

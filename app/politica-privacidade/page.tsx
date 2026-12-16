@@ -58,7 +58,7 @@ export default function PoliticaPrivacidadePage() {
             { label: "Política de Privacidade" },
           ]}
           h1="Política de Privacidade"
-          subtitle="Última atualização: maio de 2026"
+          subtitle="Última atualização: dezembro de 2026"
         />
       </Section>
 
@@ -81,11 +81,11 @@ export default function PoliticaPrivacidadePage() {
               <p>
                 Contato:{" "}
                 <a
-                  href="mailto:inspira@piralabs.com.br"
+                  href="mailto:contato@piralabs.com.br"
                   className="underline transition-colors"
                   style={{ color: "var(--color-sand)" }}
                 >
-                  inspira@piralabs.com.br
+                  contato@piralabs.com.br
                 </a>
               </p>
             </div>
@@ -278,11 +278,11 @@ export default function PoliticaPrivacidadePage() {
             <p>
               Para exercer qualquer desses direitos, entre em contato pelo e-mail{" "}
               <a
-                href="mailto:inspira@piralabs.com.br"
+                href="mailto:contato@piralabs.com.br"
                 className="underline transition-colors"
                 style={{ color: "var(--color-sand)" }}
               >
-                inspira@piralabs.com.br
+                contato@piralabs.com.br
               </a>
               . Respondemos em até 15 dias úteis.
             </p>
@@ -353,7 +353,7 @@ export default function PoliticaPrivacidadePage() {
               11. Tratamento de dados em projetos contratados
             </h2>
             <p>
-              Esta política cobre exclusivamente os dados tratados no contexto da navegação e do contato via site. O tratamento de dados pessoais realizado no âmbito de projetos contratados, incluindo o TRANSPIRA Jurídico e demais engajamentos com acesso a documentos e sistemas do cliente, é disciplinado por instrumento contratual específico celebrado entre as partes, que define regras sobre dados pessoais, dados sensíveis, sigilo, uso de ferramentas de IA, suboperadores, retenção, eliminação e transferência internacional quando aplicável.
+              Esta política cobre exclusivamente os dados tratados no contexto da navegação e do contato via site. O tratamento de dados pessoais realizado no âmbito de projetos contratados, incluindo a consultoria jurídica e demais engajamentos com acesso a documentos e sistemas do cliente, é disciplinado por instrumento contratual específico celebrado entre as partes, que define regras sobre dados pessoais, dados sensíveis, sigilo, uso de ferramentas de IA, suboperadores, retenção, eliminação e transferência internacional quando aplicável.
             </p>
           </div>
 
@@ -382,11 +382,11 @@ export default function PoliticaPrivacidadePage() {
               <p>
                 <strong style={{ color: "var(--color-white)" }}>E-mail:</strong>{" "}
                 <a
-                  href="mailto:inspira@piralabs.com.br"
+                  href="mailto:contato@piralabs.com.br"
                   className="underline transition-colors"
                   style={{ color: "var(--color-sand)" }}
                 >
-                  inspira@piralabs.com.br
+                  contato@piralabs.com.br
                 </a>
               </p>
               <p>

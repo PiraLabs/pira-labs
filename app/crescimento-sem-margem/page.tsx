@@ -151,7 +151,7 @@ export default function CrescimentoSemMargemPage() {
           </p>
           <div style={{ maxWidth: "720px", marginBottom: "48px" }}>
             <p className="font-body" style={{ fontSize: "1rem", fontWeight: 300, lineHeight: 1.75, color: INK, marginBottom: "20px" }}>
-              Em 6 meses, uma operação de agência recuperou 79 pontos percentuais de margem sem tocar na receita. O problema estava onde ninguém estava olhando: o que era cobrado versus o que era entregue, e quanto esforço real ia além do contratado. Crescimento de receita sem crescimento de margem é sintoma, não resultado, e aparece primeiro como sinal, antes de virar crise.
+              Crescimento de receita sem crescimento de margem é sintoma, não resultado, e aparece primeiro como sinal, antes de virar crise.
             </p>
             <p className="font-body" style={{ fontSize: "1rem", fontWeight: 300, lineHeight: 1.75, color: INK }}>
               Seis causas que aparecem com frequência quando a receita cresce e a margem não acompanha:

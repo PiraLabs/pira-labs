@@ -1,6 +1,6 @@
 /* HOME-11 · CTA Final · fundo Ink var(--color-ink)
    Server component estático · frase de fecho White (sem Ember span, proibido)
-   Botão RESPIRE = BTN-1 Ember sólido, hover por movimento (Eixo 6)
+   Botão Contato = BTN-1 Ember sólido com texto Ink, hover por movimento (Eixo 6)
    Único Ember da seção = o botão (Schindler) */
 
 const INK = "var(--color-ink)"
@@ -40,10 +40,10 @@ export function FinalCTASection() {
             margin: "0 0 clamp(2.5rem, 5vw, 3.5rem) 0",
           }}
         >
-          O negócio ainda pode escolher. Essa é a janela.
+          Vamos conversar enquanto ainda há escolha.
         </p>
 
-        {/* CTA RESPIRE — BTN-1 */}
+        {/* CTA Contato — BTN-1 */}
         <a
           href="/contato?origem=home"
           className="cta-respire"
@@ -52,10 +52,11 @@ export function FinalCTASection() {
             fontSize: "16px",
             fontWeight: 600,
             letterSpacing: "0.08em",
-            textTransform: "uppercase",
-            color: WHITE,
+            textTransform: "none",
+            color: INK,
             textDecoration: "none",
             backgroundColor: EMBER,
+            borderRadius: "999px",
             padding: "1.125rem 3rem",
             display: "inline-flex",
             alignItems: "center",
@@ -63,7 +64,7 @@ export function FinalCTASection() {
             marginBottom: "2rem",
           }}
         >
-          Respire
+          Contato
           <span className="cta-arrow" aria-hidden="true" style={{ display: "inline-block" }}>→</span>
         </a>
 
@@ -79,21 +80,7 @@ export function FinalCTASection() {
             margin: "0 0 clamp(3rem, 6vw, 4rem) 0",
           }}
         >
-          Conte onde a operação começou a pesar. Respondemos em até dois dias úteis.
-        </p>
-
-        {/* Fechamento */}
-        <p
-          style={{
-            fontFamily: "var(--font-atyp-display), serif",
-            fontSize: "20px",
-            fontWeight: 400,
-            letterSpacing: "0.05em",
-            color: SAND,
-            margin: 0,
-          }}
-        >
-          Inspira. Transpira. Respira.
+          Conte o que você precisa. Respondemos em até dois dias úteis.
         </p>
       </div>
 

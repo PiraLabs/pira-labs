@@ -7,7 +7,22 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ---
 
-## Hierarquia de fontes — ordem de precedência
+## Estrutura de dez/2026 (vale sobre tudo o que vem abaixo)
+
+Decisões da Gabriela Aguiar em 16/12/2026. Todas as decisões do site são dela.
+
+- Manual de Marca **v4** é a referência visual. Paleta: Ink #05262E, Teal #004757, Ember #EB5C2E (só acento; CTA Ember com texto Ink, botão pílula), Sand #E8E0D6, Teal Mid #1A5568, White #F5F5F2.
+- Nome público: **Pira Labs**, sem "Consulting". Textos em nome da Pira Labs, sem primeira pessoa.
+- Menu: Sobre | Serviços | Clientes | Mídia e conteúdos | botão Contato. Sem PT/EN.
+- Serviços (fonte única: `lib/servicos.ts`): Aulas e formação executiva, Palestras, Curadoria de eventos e conteúdo, Mentoria, Workshops, Consultoria (inclui consultoria jurídica com IA e operação, com o advogado Celso Rielli), C-level as a service. Preços sempre sob consulta.
+- Clientes (fonte única: `lib/clientes.ts`), logos monocromáticos em Ink em `public/clientes/`.
+- Submarcas descontinuadas: INSPIRA, TRANSPIRA, RESPIRA, Faísca, Chama, Oxigênio, pocket. As rotas antigas redirecionam no `next.config.js`.
+- Gabriela no centro do site. Celso é sócio e advogado (OAB), responsável pela frente jurídica e parte técnica. Números de resultado do Celso saem, exceto 400 h para 36 h. Diageo e Pipa não aparecem.
+- E-mail público: contato@piralabs.com.br.
+
+Os documentos abaixo (Manual v3, Documento Mestre v15) são históricos. Onde contradizem esta seção, esta seção prevalece.
+
+## Hierarquia de fontes antiga (histórica)
 
 Antes de qualquer tarefa, ler `MAPA-DO-SITE.md` (mapa de onde mexer para cada ajuste).
 
@@ -435,7 +450,7 @@ Arquivos antigos `logo-completo-*.svg` e `logo-icone-*.svg` foram deletados. Nã
 
 ```
 CNPJ:    46.954.891/0001-16
-Email:   inspira@piralabs.com.br
+Email:   contato@piralabs.com.br
 Site:    piralabs.com.br
 ```
 

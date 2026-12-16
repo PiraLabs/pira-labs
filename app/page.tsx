@@ -2,12 +2,11 @@
 
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/home/HeroSection";
-import { SystemSection } from "@/components/home/SystemSection";
+import { ServicesSection } from "@/components/home/ServicesSection";
 import { SignalsSection } from "@/components/home/SignalsSection";
 import { CBTSection } from "@/components/home/CBTSection";
-import { FaiscaSection } from "@/components/home/FaiscaSection"
 import { ProofsSection } from "@/components/home/ProofsSection"
-import { FoundersSection } from "@/components/home/FoundersSection"
+import { ClientsStrip } from "@/components/shared/ClientsStrip"
 import { EditorialSection } from "@/components/home/EditorialSection"
 import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCTASection } from "@/components/home/FinalCTASection";
@@ -15,28 +14,20 @@ import { organizationSchema } from "@/lib/schemas/organization";
 import { websiteSchema } from "@/lib/schemas/website";
 import { faqPageSchema } from "@/lib/schemas/service";
 import { faqHome } from "@/lib/faq-home";
-import { ManifestoSection } from "@/components/home/ManifestoSection";
-import Link from "next/link";
 
 export const dynamic = 'force-static'
 
 export const metadata: Metadata = {
-  title: { absolute: "Creative Business Turnaround · Pira Labs" },
+  title: { absolute: "Pira Labs · Inovação, IA e estratégia antes da crise" },
   description:
-    "A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche.",
-  alternates: {
-    canonical: "https://piralabs.com.br/",
-    languages: {
-      "pt-BR": "https://piralabs.com.br",
-      en: "https://piralabs.com.br/en",
-    },
-  },
+    "A Pira Labs prepara empresas e instituições para decidir antes da crise: aulas e formação executiva, palestras, curadoria, mentoria, workshops e consultoria em inovação, IA e estratégia.",
+  alternates: { canonical: "https://piralabs.com.br/" },
   openGraph: {
-    title: "Pira Labs · Creative Business Turnaround",
+    title: "Pira Labs · Inovação, IA e estratégia antes da crise",
     description:
-      "Boutique de Creative Business Turnaround para empresas de serviços. Entramos antes que o modelo de trabalho vire crise.",
+      "Aulas, palestras, curadoria, mentoria, workshops e consultoria em inovação, IA e estratégia. Liderada por Gabriela Aguiar.",
     url: "https://piralabs.com.br/",
-    images: [{ url: "https://piralabs.com.br/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs · Creative Business Turnaround" }],
+    images: [{ url: "https://piralabs.com.br/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs" }],
   },
 };
 
@@ -50,9 +41,9 @@ const webPageSchema = {
   "@type": "WebPage",
   "@id": "https://piralabs.com.br/#webpage",
   url: "https://piralabs.com.br/",
-  name: "Creative Business Turnaround · Pira Labs",
+  name: "Pira Labs · Inovação, IA e estratégia antes da crise",
   description:
-    "A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche.",
+    "A Pira Labs prepara empresas e instituições para decidir antes da crise, com aulas, palestras, curadoria, mentoria, workshops e consultoria.",
   isPartOf: { "@id": "https://piralabs.com.br/#website" },
   inLanguage: "pt-BR",
 };
@@ -83,85 +74,28 @@ export default function HomePage() {
       {/* HOME-1 · HERO */}
       <HeroSection />
 
-      {/* HOME-2 · SINAIS */}
+      {/* HOME-2 · SERVIÇOS */}
+      <ServicesSection />
+
+      {/* HOME-3 · SINAIS */}
       <SignalsSection />
 
-      {/* HOME-3 · CBT CATEGORIA */}
-      <CBTSection />
-
-      {/* HOME-4 · PROVAS */}
+      {/* HOME-4 · PROVA */}
       <ProofsSection />
 
-      {/* HOME-5 · FUNDADORES */}
-      <FoundersSection />
+      {/* HOME-5 · CLIENTES */}
+      <ClientsStrip />
 
-      {/* HOME-6 · SISTEMA (funde Método + Sistema) */}
-      <SystemSection />
+      {/* HOME-6 · ABORDAGEM */}
+      <CBTSection />
 
-      {/* HOME-7 · FAÍSCA TEASER */}
-      <FaiscaSection />
-
-      {/* HOME-8 · ANTES, PIRA */}
+      {/* HOME-7 · CONTEÚDO */}
       <EditorialSection />
-      {/* HOME-8B · NEWSLETTER CTA */}
-      <section style={{ backgroundColor: "var(--color-sand)", padding: "clamp(5rem,10vw,7.5rem) 1.5rem" }}>
-        <div style={{ maxWidth: "1280px", margin: "0 auto" }}>
-          <div style={{ maxWidth: "640px" }}>
-            <p
-              style={{
-                fontSize: "12px",
-                fontFamily: "var(--font-atyp-text)",
-                fontWeight: 600,
-                letterSpacing: "0.14em",
-                textTransform: "uppercase",
-                color: "var(--color-taupe)",
-                marginBottom: "1rem",
-              }}
-            >
-              NEWSLETTER
-            </p>
-            <p
-              style={{
-                fontSize: "18px",
-                fontFamily: "var(--font-atyp-text)",
-                color: "var(--color-ink)",
-                lineHeight: "1.6",
-                marginBottom: "2rem",
-              }}
-            >
-              Fique por dentro do que a Pira Labs está fazendo, assine a nossa Newsletter.
-            </p>
-            <Link
-              href="/newsletter"
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                backgroundColor: "var(--color-ember)",
-                color: "var(--color-white)",
-                fontFamily: "var(--font-atyp-text)",
-                fontWeight: 600,
-                fontSize: "15px",
-                letterSpacing: "0.14em",
-                textTransform: "uppercase",
-                padding: "0.75rem 1.5rem",
-                borderRadius: 0,
-                textDecoration: "none",
-                minHeight: "44px",
-              }}
-            >
-              ASSINAR NEWSLETTER
-            </Link>
-          </div>
-        </div>
-      </section>
 
-      {/* HOME-9 · FAQ */}
+      {/* HOME-8 · FAQ */}
       <FAQSection />
 
-      {/* HOME-10 · MANIFESTO */}
-      <ManifestoSection />
-
-      {/* HOME-11 · CTA FINAL */}
+      {/* HOME-9 · CTA FINAL */}
       <FinalCTASection />
 
     </>

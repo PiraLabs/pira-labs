@@ -252,25 +252,6 @@ export default function ChamaPage() {
                 Certificate Program e MBA pelo Insper.
               </p>
               <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
-                Em projetos anteriores à Pira Labs, esse julgamento produziu resultado
-                verificável: margem operacional de -64% para +15% em seis meses numa
-                multinacional do setor de bebidas, e escala de receita de R$16M para R$163M em
-                24 meses numa operação de comunicação.
-              </p>
-            </div>
-            <div style={{ marginTop: '3.5rem', marginBottom: '3.5rem' }}>
-              <p
-                className="font-display"
-                style={{ color: 'var(--color-ember)', fontSize: 'clamp(2.75rem, 9vw, 5.5rem)', lineHeight: 1.0, letterSpacing: '-0.03em', fontWeight: 700 }}
-              >
-                R$16M → R$163M
-              </p>
-              <p className="font-body" style={{ ...DESC, color: 'var(--color-sand)', marginTop: '0.75rem' }}>
-                Receita em 24 meses, operação de comunicação.
-              </p>
-            </div>
-            <div className="flex flex-col gap-6" style={{ maxWidth: READING }}>
-              <p className="font-body" style={{ ...BODY, color: 'var(--color-sand)' }}>
                 Um estudo da Meta em parceria com a Fundação Dom Cabral, de 2026, identificou
                 que 68,3% das grandes empresas e multinacionais analisadas não possuem núcleo
                 dedicado à governança de IA. O que Gabriela e Celso trazem para a sala não é a

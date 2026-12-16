@@ -126,7 +126,7 @@ interface MobileMenuProps {
   pathname: string
   onClose: () => void
   ctaHref: string
-  langToggle: React.ReactNode
+  langToggle?: React.ReactNode
 }
 
 export function MobileMenu({
@@ -257,7 +257,7 @@ export function MobileMenu({
             ))}
           </ul>
 
-          <div className="pt-6 pb-4">{langToggle}</div>
+          {langToggle ? <div className="pt-6 pb-4">{langToggle}</div> : null}
         </nav>
 
         {/* CTA fixo na base */}
@@ -273,14 +273,14 @@ export function MobileMenu({
               fontSize: '13px',
               minHeight: '52px',
               backgroundColor: 'var(--color-ember)',
-              color: 'var(--color-white)',
-              borderRadius: 0,
+              color: 'var(--color-ink)',
+              borderRadius: '999px',
               outlineColor: 'var(--color-ember)',
             }}
             onMouseEnter={(e) => (e.currentTarget.style.transform = 'scale(1.02)')}
             onMouseLeave={(e) => (e.currentTarget.style.transform = 'scale(1)')}
           >
-            Respire
+            Contato
           </Link>
         </div>
       </div>

@@ -19,3 +19,5 @@ npm
 piralabs-site@0.1.0
 
 screenshots/
+.env*
+_claude/

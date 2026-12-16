@@ -14,22 +14,10 @@ interface ProofBlock {
 
 const proofs: ProofBlock[] = [
   {
-    metric: "−64% → +15%",
-    label: "Pré-Pira Labs · Pré-IA",
-    body: "Conta publicitária de multinacional do setor de bebidas. Revisão de processos e métricas recuperou 79 pontos percentuais de margem em 6 meses, sem aumentar receita.",
-    isEmber: true,
-  },
-  {
-    metric: "R$16M → R$163M",
-    label: "Pré-Pira Labs · Pré-IA",
-    body: "Reestruturação da área de ativação e eventos de uma agência multinacional. Dois anos culminando na coordenação de 622 profissionais e 100+ fornecedores para o patrocínio global de uma grande marca de tecnologia nos Jogos Rio 2016.",
-    isEmber: false,
-  },
-  {
     metric: "400h → 36h",
-    label: "Pré-Pira Labs · Pós-IA · Supervisão Humana",
+    label: "Pós-IA · Supervisão Humana",
     body: "Operação jurídica de alto volume. IA bem aplicada e supervisionada por humanos liberou capacidade estimada pelo cliente em R$160 mil de faturamento adicional por mês, com a mesma equipe.",
-    isEmber: false,
+    isEmber: true,
   },
 ]
 
@@ -65,24 +53,11 @@ export function ProofsSection() {
             lineHeight: 1.1,
             letterSpacing: "-0.02em",
             color: WHITE,
-            marginBottom: "16px",
+            marginBottom: "80px",
           }}
         >
           Não é teoria de prateleira.
         </h2>
-
-        <p
-          className="font-body"
-          style={{
-            fontSize: "18px",
-            fontWeight: 400,
-            color: SAND,
-            lineHeight: 1.6,
-            marginBottom: "80px",
-          }}
-        >
-          Trajetória antes da Pira Labs.
-        </p>
 
         {/* Provas */}
         <div style={{ display: "flex", flexDirection: "column", gap: "72px" }}>
@@ -136,22 +111,6 @@ export function ProofsSection() {
             </div>
           ))}
         </div>
-
-        {/* Fechamento */}
-        <p
-          className="font-body"
-          style={{
-            fontSize: "18px",
-            fontWeight: 400,
-            color: SAND,
-            lineHeight: 1.6,
-            maxWidth: "640px",
-            marginTop: "72px",
-            marginBottom: 0,
-          }}
-        >
-          Em todos, o resultado veio de olhar para onde ninguém estava olhando.
-        </p>
 
       </div>
     </section>

@@ -66,7 +66,7 @@ export async function EditorialSection() {
               margin: "0 0 clamp(2.5rem, 5vw, 4rem) 0",
             }}
           >
-            Gabriela Aguiar e Celso Rielli escrevem sobre o intervalo em que mudar ainda é uma escolha, e o que fazer com ele.
+            A Pira Labs escreve sobre o intervalo em que mudar ainda é uma escolha, e o que fazer com ele.
           </p>
 
           {/* Posts ou fallback */}
@@ -145,7 +145,7 @@ export async function EditorialSection() {
             }}
           >
             <Link
-              href="/antes-pira"
+              href="/midia"
               className="ed-btn2"
               style={{
                 fontFamily: "var(--font-atyp-text), sans-serif",
@@ -159,7 +159,7 @@ export async function EditorialSection() {
                 padding: "0.875rem 1.75rem",
               }}
             >
-              Ler: Antes, Pira
+              Ver mídia e conteúdos
             </Link>
             <a
               href="https://piralabs.substack.com"

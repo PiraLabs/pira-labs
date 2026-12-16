@@ -260,9 +260,6 @@ export default function FaiscaPage() {
                 <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 400, color: SAND, lineHeight: 1.6, marginBottom: "16px" }}>
                   Não é mentoria. Gabriela Aguiar atua como C-level fracionado com presença ativa no processo de decisão do cliente, por período e carga definidos antes do início. A diferença está em estar dentro, não fora observando.
                 </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 400, color: TAUPE, lineHeight: 1.55, marginBottom: "8px" }}>
-                  Case verificado: Pipa, ateliê de confeitaria artesanal, São Paulo.
-                </p>
                 <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 600, color: SAND }}>
                   Sob consulta
                 </p>

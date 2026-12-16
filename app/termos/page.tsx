@@ -88,11 +88,11 @@ export default function TermosPage() {
               <p>
                 Contato:{" "}
                 <a
-                  href="mailto:inspira@piralabs.com.br"
+                  href="mailto:contato@piralabs.com.br"
                   className="underline transition-colors"
                   style={{ color: "var(--color-sand)" }}
                 >
-                  inspira@piralabs.com.br
+                  contato@piralabs.com.br
                 </a>
               </p>
             </div>
@@ -228,11 +228,11 @@ export default function TermosPage() {
               <p>
                 <strong style={{ color: "var(--color-white)" }}>E-mail:</strong>{" "}
                 <a
-                  href="mailto:inspira@piralabs.com.br"
+                  href="mailto:contato@piralabs.com.br"
                   className="underline transition-colors"
                   style={{ color: "var(--color-sand)" }}
                 >
-                  inspira@piralabs.com.br
+                  contato@piralabs.com.br
                 </a>
               </p>
               <p>

@@ -1,91 +1,49 @@
-import { CTAButton } from '@/components/shared/CTAButton'
+/* HOME · Abordagem · fundo Sand. Creative Business Turnaround fica como nome da abordagem,
+   explicado em poucas linhas (decisão de 14/12). Sem reivindicação de categoria. */
 
-/* HOME · Creative Business Turnaround · fundo Ink var(--color-ink)
-   Server Component puro — sem animação, sem 'use client'. */
-
-const INK   = "var(--color-ink)"
-const WHITE = "var(--color-white)"
-const SAND  = "var(--color-sand)"
-const EMBER = "var(--color-ember)"
-
-const bodyStyle: React.CSSProperties = {
-  fontFamily: "var(--font-atyp-text), sans-serif",
-  fontWeight: 400,
-  fontSize: "18px",
-  lineHeight: 1.6,
-  color: WHITE,
-  margin: 0,
-}
+const INK = 'var(--color-ink)'
+const TEALMID = 'var(--color-teal-mid)'
 
 export function CBTSection() {
   return (
-    <section style={{ backgroundColor: INK }}>
+    <section aria-label="Abordagem" style={{ backgroundColor: 'var(--color-white)' }}>
       <div className="container-site section-pt section-pb">
-        {/* Eyebrow */}
         <p
           style={{
-            fontFamily: "var(--font-atyp-text)",
+            fontFamily: 'var(--font-atyp-text)',
             fontWeight: 600,
-            fontSize: "12px",
-            letterSpacing: "0.14em",
-            textTransform: "uppercase",
-            color: SAND,
-            marginBottom: "32px",
+            fontSize: '12px',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            color: TEALMID,
+            marginBottom: '24px',
           }}
         >
-          CREATIVE BUSINESS TURNAROUND
+          Abordagem · Creative Business Turnaround
         </p>
-
-        {/* H2 — Ember em "antes" (tese da Pira: turnaround antes da crise) */}
         <h2
           className="font-display"
           style={{
             fontWeight: 600,
-            fontSize: "clamp(30px, 4.4vw, 48px)",
-            lineHeight: 1.1,
-            letterSpacing: "-0.02em",
-            color: WHITE,
-            maxWidth: "18ch",
-            marginBottom: "48px",
+            fontSize: 'clamp(28px, 4vw, 44px)',
+            lineHeight: 1.12,
+            letterSpacing: '-0.02em',
+            color: INK,
+            maxWidth: '22ch',
+            marginBottom: '28px',
           }}
         >
-          Business Turnaround aplicado <span style={{ color: EMBER }}>antes</span> da janela de oportunidade fechar.
+          Mudar quando ainda é um processo, e não uma crise.
         </h2>
-
-        {/* Separador */}
-        <hr style={{ border: "none", borderTop: "1px solid rgba(245,245,242,0.12)", width: "100%", marginBottom: "48px" }} />
-
-        {/* Coluna de leitura — texto corrido à esquerda */}
-        <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column", gap: "24px" }}>
-          <p style={bodyStyle}>
-            Turnaround tradicional chega quando a crise já tomou conta. Processos paralisados, caixa pressionado, moral baixa. A margem de manobra é mínima e o custo de cada decisão é alto.
+        <div style={{ maxWidth: '680px', display: 'flex', flexDirection: 'column', gap: '20px' }}>
+          <p className="font-body" style={{ fontSize: '18px', lineHeight: 1.6, color: INK, margin: 0 }}>
+            Turnaround tradicional chega quando a crise já tomou conta e cada decisão custa caro. A Pira Labs trabalha antes:
+            quando a empresa ainda tem clientes, caixa e reputação, mas o modelo de trabalho começou a pesar.
           </p>
-          <p style={bodyStyle}>
-            Creative Business Turnaround é outra coisa. Chega quando a empresa ainda tem clientes, caixa e reputação, mas o modelo de trabalho começou a custar caro demais. A janela está aberta. O problema é que ela não fica aberta para sempre.
+          <p className="font-body" style={{ fontSize: '18px', lineHeight: 1.6, color: INK, margin: 0 }}>
+            Chamamos essa abordagem de Creative Business Turnaround. O &ldquo;creative&rdquo; é estrutural: em empresas de
+            serviços, o problema costuma estar em como o valor é criado, entregue e percebido.
           </p>
-          <p style={bodyStyle}>
-            O "Creative" não é estético. É estrutural. O problema em empresas de serviços raramente é só financeiro ou só operacional: é como o valor é criado, entregue e percebido. A rota de saída também precisa ser.
-          </p>
-
-          {/* Fecho — frase de reforço marca-categoria (Projeto 1), sem Ember (Schindler) */}
-          <p
-            style={{
-              fontFamily: "var(--font-atyp-text), sans-serif",
-              fontWeight: 400,
-              fontSize: "18px",
-              lineHeight: 1.6,
-              color: SAND,
-              margin: 0,
-              marginTop: "8px",
-            }}
-          >
-            A Pira Labs reivindica e opera o Creative Business Turnaround no Brasil como categoria própria: a consultoria boutique que entra antes da crise, quando ainda há clientes, caixa e reputação para agir com opções.
-          </p>
-        </div>
-
-        {/* CTA — BTN-3 terciário */}
-        <div style={{ marginTop: "40px" }}>
-          <CTAButton variant="tertiary" href="/creative-business-turnaround" theme="dark">Ler a categoria</CTAButton>
         </div>
       </div>
     </section>

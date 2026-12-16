@@ -115,10 +115,7 @@ export default function EnHomePage() {
           When the operation starts costing more than it should
         </p>
         <p className="text-off-white/80 font-body leading-relaxed mb-10 max-w-2xl">
-          In six months, <strong>79 percentage points of margin</strong> recovered without
-          increasing revenue, in one founder trajectory evidence. The problem was exactly
-          where nobody was looking. That kind of signal is what Pira Labs finds before
-          recommending any solution. Five signals of when the model starts showing its cost:
+          Five signals of when the model starts showing its cost:
         </p>
         <ul className="space-y-6 mb-8 max-w-2xl">
           {[
@@ -238,46 +235,10 @@ export default function EnHomePage() {
             </h2>
             <p className="text-off-white/75 font-body mb-10 max-w-2xl">
               Not shelf theory. This is what we learned by making mistakes, correcting course,
-              and delivering. Three founder trajectory evidences, before Pira Labs as a company:
+              and delivering.
             </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-              <div className="bg-teal/20 border border-teal/40 rounded-lg p-8">
-                <p
-                  className="font-display text-5xl text-orange mb-1"
-                  style={{ letterSpacing: "-0.02em" }}
-                >
-                  R$16M{" → "}
-                  <CountUp prefix="R$" end={163} suffix="M" duration={1.2} />
-                </p>
-                <p className="text-xs font-body text-off-white/40 uppercase tracking-widest mb-4">
-                  pre-AI
-                </p>
-                <p className="text-off-white/80 font-body text-sm leading-relaxed">
-                  Restructuring of the activation and events area of a multinational agency.
-                  Two years of redesigned operations culminated in coordinating 600 people and
-                  100 vendors for a major technology brand&apos;s global sponsorship at the Rio 2016 Games.
-                </p>
-              </div>
-
-              <div className="bg-teal/20 border border-teal/40 rounded-lg p-8">
-                <p
-                  className="font-display text-5xl text-orange mb-1"
-                  style={{ letterSpacing: "-0.02em" }}
-                >
-                  {"-64%"}{" → "}
-                  <CountUp prefix="+" end={15} suffix="%" duration={1.2} />
-                </p>
-                <p className="text-xs font-body text-off-white/40 uppercase tracking-widest mb-4">
-                  pre-AI
-                </p>
-                <p className="text-off-white/80 font-body text-sm leading-relaxed">
-                  Advertising account of a beverages multinational, served by the agency where
-                  Celso led operations. Process and metrics review recovered 79 percentage points
-                  of margin in 6 months, without increasing revenue.
-                </p>
-              </div>
-
+            <div className="grid grid-cols-1 gap-6 mb-8 max-w-2xl">
               <div className="bg-teal/20 border border-teal/40 rounded-lg p-8">
                 <p
                   className="font-display text-5xl text-orange mb-1"
@@ -296,12 +257,6 @@ export default function EnHomePage() {
                 </p>
               </div>
             </div>
-
-            <p className="text-off-white/60 font-body text-sm leading-relaxed max-w-3xl">
-              The first two came from process redesign, before the current AI wave. The third
-              came after, with AI applied and human supervision. In all of them, results came
-              from looking where nobody was looking.
-            </p>
           </div>
         </div>
       </Section>

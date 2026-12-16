@@ -12,20 +12,8 @@ const SIGNALS = [
     detail: "Quando uma pessoa é o sistema, o sistema tem limite.",
   },
   {
-    main:   "A equipe trabalha mais, mas o cliente percebe menos valor.",
-    detail: "Esforço e entrega percebida pararam de andar juntos.",
-  },
-  {
     main:   "A IA entrou pela ferramenta, não pelo fluxo.",
     detail: "Automatizar o processo errado só acelera o problema errado.",
-  },
-  {
-    main:   "O comercial promete uma coisa e a operação entrega outra.",
-    detail: "A fratura entre venda e entrega tem custo invisível.",
-  },
-  {
-    main:   "O negócio ainda tem reputação, clientes e caixa, mas perdeu fôlego.",
-    detail: "Fôlego não volta sozinho. E a janela não fica aberta para sempre.",
   },
 ]
 
@@ -99,18 +87,6 @@ export function SignalsSection() {
           >
             Empresas de serviços não param de crescer por falta de esforço. Param quando o modelo pelo qual o trabalho é feito, cobrado e entregue deixou de sustentar o crescimento. O sinal aparece nos números, mas a causa está na estrutura. E a estrutura não muda enquanto quem precisa mudá-la está operando dentro dela.
           </p>
-          <p
-            className="font-body"
-            style={{
-              fontSize: "18px",
-              fontWeight: 400,
-              color: INK,
-              lineHeight: 1.6,
-              marginBottom: 0,
-            }}
-          >
-            Não é incompetência. É impossibilidade estrutural. Operar exige manter tudo funcionando. Redesenhar exige questionar por que funciona assim. Quando a mesma liderança tenta sustentar as duas coisas ao mesmo tempo, uma cobra da outra: ou a operação perde ritmo, ou o modelo permanece intocado.
-          </p>
         </div>
 
         {/* Lista de sintomas — estática, tudo visível, zero JS */}
@@ -171,22 +147,6 @@ export function SignalsSection() {
             )
           })}
         </ul>
-
-        {/* Fecho — dado de mercado (Projeto 1), separado da lista */}
-        <div style={{ maxWidth: "680px", marginTop: "56px" }}>
-          <p
-            className="font-body"
-            style={{
-              fontSize: "18px",
-              fontWeight: 400,
-              color: INK,
-              lineHeight: 1.6,
-              margin: 0,
-            }}
-          >
-            Não é um problema isolado de uma empresa. Um estudo da Meta em parceria com a Fundação Dom Cabral, de 2026, identificou que 68,3% das grandes empresas e multinacionais analisadas não possuem núcleo dedicado à governança de IA. O sintoma é individual. O padrão é estrutural.
-          </p>
-        </div>
 
       </div>
     </section>

@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "C-level as a Service · Faísca · Pira Labs",
     description:
-      "C-level fracionado com presença ativa. Case verificado: Pipa, São Paulo.",
+      "C-level fracionado com presença ativa.",
     url: "https://piralabs.com.br/faisca/c-level-as-a-service",
     images: [{ url: "https://piralabs.com.br/piralabs-og-image.png", width: 1200, height: 630, alt: "Pira Labs" }],
   },
@@ -95,137 +95,6 @@ export default function CLevelPage() {
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* C3 · Case Pipa (Sand) */}
-      <section style={{ backgroundColor: SAND }}>
-        <div className="mx-auto w-full max-w-[1280px] px-6 md:px-20 py-16 md:py-24">
-
-          {/* Eyebrow + H2 */}
-          <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "16px" }}>
-            Como funciona na prática
-          </p>
-          <h2 className="type-h1" style={{ color: INK, marginBottom: "48px" }}>
-            Case Pipa
-          </h2>
-
-          {/* Depoimento principal — topo, grande, para o ICP que chegou pelo depoimento */}
-          <div style={{ maxWidth: "800px", marginBottom: "64px" }}>
-            <blockquote className="font-display" style={{ fontSize: "clamp(1.375rem, 2.5vw, 1.875rem)", fontWeight: 400, lineHeight: 1.5, color: INK, margin: 0, padding: 0, marginBottom: "24px" }}>
-              &ldquo;Me deu muito foco de como direcionar melhor um produto que é tão rico e monetizar de uma maneira estratégica sem perder o valor da marca. Encaixou de maneira bem clara, com ferramentas fáceis, trazendo conhecimento para problemas que pareciam tão complexos.&rdquo;
-            </blockquote>
-            {/* Identidade do cliente */}
-            <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
-              <img
-                src="/pipa-logo.png"
-                alt="Logo Pipa"
-                style={{ height: "48px", width: "auto", borderRadius: "0" }}
-              />
-              <div>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 600, color: INK, marginBottom: "2px" }}>
-                  Kika Hernandes
-                </p>
-                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 300, color: "var(--color-taupe)" }}>
-                  Fundadora e CEO da Pipa ·{" "}
-                  <a
-                    href="https://www.instagram.com/pausapipa"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style={{ color: "var(--color-ember)", textDecoration: "none", fontWeight: 400 }}
-                  >
-                    @pausapipa
-                  </a>
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Grid: contexto + o que foi feito */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12" style={{ maxWidth: "960px", marginBottom: "64px" }}>
-            <div>
-              <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "20px" }}>
-                O contexto
-              </p>
-              {/* Identidade resumida */}
-              <div style={{ marginBottom: "24px", paddingBottom: "24px", borderBottom: "1px solid rgba(5,38,46,0.1)" }}>
-                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 400, color: INK, marginBottom: "2px" }}>
-                  Pipa: ateliê de confeitaria artesanal
-                </p>
-                <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 300, color: "var(--color-ink)", marginBottom: "2px" }}>
-                  São Paulo · Fevereiro a maio de 2025
-                </p>
-              </div>
-              <p className="font-body" style={{ fontSize: "0.9375rem", fontWeight: 300, color: "var(--color-ink)", lineHeight: 1.75 }}>
-                A Pipa chegou com um produto central forte e posicionamento ainda indefinido. O portfólio tinha escopo estreito, a precificação não refletia o valor percebido e a estrutura digital não sustentava o crescimento que o produto merecia.
-              </p>
-            </div>
-
-            <div>
-              <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "20px" }}>
-                O que foi feito
-              </p>
-              <ul style={{ listStyle: "none", padding: 0, margin: 0 }} className="space-y-3">
-                {[
-                  "Escuta dos valores inegociáveis da fundadora como ponto de partida",
-                  "Leitura do portfólio e definição do papel de cada produto no mix",
-                  "Expansão do portfólio com público, jornada e entrega definidos para cada produto",
-                  "Precificação coerente com valor percebido e entre si",
-                  "Estratégia de lançamento dos workshops temáticos de Páscoa",
-                  "Acompanhamento quinzenal pós-lançamento",
-                ].map((item) => (
-                  <li key={item} className="font-body flex items-start gap-3" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-ink)", lineHeight: 1.6 }}>
-                    <span style={{ color: INK, flexShrink: 0, marginTop: "2px" }}>·</span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          {/* Resultados — escala de evidência */}
-          <div style={{ marginBottom: "64px" }}>
-            <p className="font-body" style={{ fontSize: "0.75rem", fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-teal-mid)", marginBottom: "32px" }}>
-              Resultados verificados
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8" style={{ maxWidth: "960px" }}>
-              <div style={{ borderTop: "1px solid rgba(5,38,46,0.12)", paddingTop: "20px" }}>
-                <p className="font-display" style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 600, color: INK, lineHeight: 1, marginBottom: "8px", letterSpacing: "-0.02em" }}>
-                  2 → 4
-                </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-taupe)", lineHeight: 1.5 }}>
-                  produtos no portfólio
-                </p>
-              </div>
-              <div style={{ borderTop: "1px solid rgba(5,38,46,0.12)", paddingTop: "20px" }}>
-                <p className="font-display" style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 600, color: INK, lineHeight: 1, marginBottom: "8px", letterSpacing: "-0.02em" }}>
-                  +90%
-                </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-taupe)", lineHeight: 1.5 }}>
-                  ticket médio: de R$280 para R$530
-                </p>
-              </div>
-              <div style={{ borderTop: "1px solid rgba(5,38,46,0.12)", paddingTop: "20px" }}>
-                <p className="font-display" style={{ fontSize: "clamp(2rem, 3.5vw, 3rem)", fontWeight: 600, color: INK, lineHeight: 1, marginBottom: "8px", letterSpacing: "-0.02em" }}>
-                  Oxigênio
-                </p>
-                <p className="font-body" style={{ fontSize: "0.875rem", fontWeight: 300, color: "var(--color-taupe)", lineHeight: 1.5 }}>
-                  estruturação digital: Instagram e LinkedIn · site em breve
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Depoimento secundário */}
-          <div style={{ maxWidth: "720px", borderLeft: "2px solid rgba(5,38,46,0.12)", paddingLeft: "32px" }}>
-            <blockquote className="font-display" style={{ fontSize: "clamp(1rem, 1.8vw, 1.25rem)", fontWeight: 300, lineHeight: 1.6, color: "var(--color-ink)", margin: 0, padding: 0 }}>
-              &ldquo;Como se todo aquele medo de empreender aliviasse. A Pira Labs apresenta possibilidades para encarar os desafios reais. É como se apresentasse o mapa do caminho das pedras, e ficasse mais fácil caminhar nessa jornada.&rdquo;
-            </blockquote>
-            <p className="font-body" style={{ fontSize: "0.8125rem", fontWeight: 400, color: "var(--color-taupe)", marginTop: "12px" }}>
-              Kika Hernandes, fundadora e CEO da Pipa
-            </p>
-          </div>
-
         </div>
       </section>
 

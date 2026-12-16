@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     absolute: "Contato · Pira Labs",
   },
   description:
-    "Falar com a Pira Labs sobre INSPIRA, TRANSPIRA, Oxigênio IA Search ou Faísca. Respondemos em até dois dias úteis.",
+    "Fale com a Pira Labs sobre aulas, palestras, curadoria, mentoria, workshops, consultoria ou C-level as a service. A primeira conversa é gratuita. Respondemos em até dois dias úteis.",
   alternates: {
     canonical: "https://piralabs.com.br/contato",
   },
@@ -42,7 +42,7 @@ const contactPageSchema = {
   url: "https://piralabs.com.br/contato",
   name: "Contato · Pira Labs",
   description:
-    "Falar com a Pira Labs sobre INSPIRA, TRANSPIRA, Oxigênio IA Search ou Faísca. Respondemos em até dois dias úteis.",
+    "Fale com a Pira Labs sobre aulas, palestras, curadoria, mentoria, workshops, consultoria ou C-level as a service. A primeira conversa é gratuita. Respondemos em até dois dias úteis.",
   isPartOf: { "@id": "https://piralabs.com.br/#website" },
   inLanguage: "pt-BR",
 };
@@ -58,7 +58,7 @@ export default function ContatoPage() {
         <PageHeader
           breadcrumbs={breadcrumbs}
           h1="Falar com a Pira Labs"
-          subtitle="Conte o contexto. Respondemos em até dois dias úteis."
+          subtitle="Conte o contexto. A primeira conversa é gratuita e respondemos em até dois dias úteis."
         />
       </div>
 

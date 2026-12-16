@@ -141,18 +141,6 @@ const naoE = [
 
 const evidencias = [
   {
-    numero: "R$16M → R$163M",
-    periodo: "Receita, em 24 meses",
-    contexto: "Reestruturação da área de ativação e eventos de uma agência multinacional para o patrocínio global de uma grande marca de tecnologia nos Jogos Rio 2016.",
-    tag: "Pré-IA",
-  },
-  {
-    numero: "-64% → +15%",
-    periodo: "Margem, em 6 meses",
-    contexto: "Conta publicitária de multinacional do setor de bebidas. Revisão de processos e métricas recuperou 79pp de margem sem aumento de receita.",
-    tag: "Pré-IA",
-  },
-  {
     numero: "400h → 36h",
     periodo: "Operação mensal, mesma equipe",
     contexto: "Operação jurídica de alto volume. IA aplicada com supervisão humana liberou R$160 mil de capacidade adicional de faturamento por mês com a mesma equipe.",
@@ -512,7 +500,7 @@ export default function CreativeBusinessTurnaroundPage() {
             A Pira Labs é a empresa que nomeou, define e opera o Creative Business Turnaround. Cada projeto tem os dois fundadores do diagnóstico à entrega. <span style={{ color: "var(--color-ember)" }}>Boutique</span> por escolha, não por limitação.
           </p>
 
-          <div className="max-w-3xl mb-4">
+          <div className="max-w-3xl mb-10">
             {evidencias.map((ev, i) => (
               <div key={i} className="py-10" style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
                 <div className="grid grid-cols-1 md:grid-cols-[1.1fr_1fr] gap-5 md:gap-12 items-start">
@@ -526,10 +514,6 @@ export default function CreativeBusinessTurnaroundPage() {
               </div>
             ))}
           </div>
-
-          <p className="font-body mb-10" style={{ fontSize: "0.875rem", color: "var(--color-taupe)", fontWeight: 400 }}>
-            Estas não são cases da Pira Labs. São registros do julgamento calibrado por consequência real.
-          </p>
 
           <CTAButton variant="secondary" href="/sobre">
             Conhecer os dois fundadores

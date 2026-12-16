@@ -75,7 +75,7 @@
     top: -40px;
     left: 0;
     background: var(--color-ember);
-    color: var(--color-white);
+    color: var(--color-ink);
     padding: 8px 16px;
     z-index: 100;
     font-family: var(--font-atyp-text), sans-serif;
@@ -109,14 +109,14 @@
      Contraste #F5F5F2 sobre #EB5C2E: 3.16:1 — passa WCAG AA "large text bold" (≥18,67px + weight ≥700 → limiar 3:1). */
   .btn-primary {
     background-color: var(--color-ember);
-    color: var(--color-white);
+    color: var(--color-ink);
     font-family: var(--font-atyp-display), sans-serif;
     font-weight: 700;
-    font-size: 19px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    padding: 0.75rem 1.5rem;
-    border-radius: 0;
+    font-size: 17px;
+    letter-spacing: 0.04em;
+    text-transform: none;
+    padding: 0.75rem 1.75rem;
+    border-radius: 999px;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;

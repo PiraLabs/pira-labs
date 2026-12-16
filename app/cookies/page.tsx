@@ -72,11 +72,11 @@ export default function CookiesPage() {
             <p>
               Contato:{" "}
               <a
-                href="mailto:inspira@piralabs.com.br"
+                href="mailto:contato@piralabs.com.br"
                 className="underline transition-colors"
                 style={{ color: "var(--color-sand)" }}
               >
-                inspira@piralabs.com.br
+                contato@piralabs.com.br
               </a>
             </p>
           </div>
@@ -161,11 +161,11 @@ export default function CookiesPage() {
             <p>
               Para dúvidas sobre cookies, escreva para{" "}
               <a
-                href="mailto:inspira@piralabs.com.br"
+                href="mailto:contato@piralabs.com.br"
                 className="underline transition-colors"
                 style={{ color: "var(--color-sand)" }}
               >
-                inspira@piralabs.com.br
+                contato@piralabs.com.br
               </a>
             </p>
           </div>

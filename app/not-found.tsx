@@ -9,13 +9,12 @@ export const metadata: Metadata = {
 };
 
 const links = [
-  { label: "Home", href: "/" },
+  { label: "Início", href: "/" },
   { label: "Sobre", href: "/sobre" },
-  { label: "Creative Business Turnaround", href: "/creative-business-turnaround" },
-  { label: "Inspira (e Inspira Jurídico, Oxigênio IA Search)", href: "/inspira" },
-  { label: "Transpira (e Transpira Jurídico)", href: "/transpira" },
-  { label: "Faísca (e Faísca Jurídica)", href: "/faisca" },
-  { label: "Antes, Pira", href: "/antes-pira" },
+  { label: "Serviços", href: "/servicos" },
+  { label: "Clientes", href: "/clientes" },
+  { label: "Mídia e conteúdos", href: "/midia" },
+  { label: "Contato", href: "/contato" },
 ];
 
 export default function NotFound() {

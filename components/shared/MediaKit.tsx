@@ -21,12 +21,12 @@ export function MediaKit({
       <p className="font-body text-lg leading-relaxed mb-6" style={{ color: "var(--color-sand)" }}>
         Para entrevistas, palestras, eventos ou parcerias institucionais, escrever para{" "}
         <a
-          href="mailto:inspira@piralabs.com.br"
+          href="mailto:contato@piralabs.com.br"
           className="!text-white underline"
           style={{ color: "var(--color-white)" }}
           aria-label="Enviar email para Pira Labs"
         >
-          inspira@piralabs.com.br
+          contato@piralabs.com.br
         </a>{" "}
         com o contexto.
       </p>

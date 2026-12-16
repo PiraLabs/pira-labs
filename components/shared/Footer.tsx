@@ -7,48 +7,38 @@ import { SOCIAL } from "@/lib/constants";
 
 const footerColumns = [
   {
-    heading: "Institucional",
+    heading: "Pira Labs",
     links: [
       { label: "Sobre", href: "/sobre" },
-      { label: "Creative Business Turnaround", href: "/creative-business-turnaround" },
-      { label: "Como pensamos", href: "/como-pensamos" },
-      { label: "Vocabulário", href: "/glossario" },
-      { label: "Antes, Pira", href: "/antes-pira" },
+      { label: "Clientes", href: "/clientes" },
+      { label: "Mídia e conteúdos", href: "/midia" },
       { label: "Contato", href: "/contato" },
     ],
   },
   {
-    heading: "O que fazemos",
+    heading: "Serviços",
     links: [
-      { label: "INSPIRA", href: "/inspira", main: true },
-      { label: "Oxigênio", href: "/faisca/oxigenio-ia-search", sub: true },
-      { label: "pocket do INSPIRA", href: "/faisca/pocket", sub: true },
-      { label: "TRANSPIRA", href: "/transpira", main: true },
-      { label: "Faísca", href: "/faisca", main: true },
-      { label: "Imersão em IA", href: "/faisca/imersao-em-ia", sub: true },
-      { label: "Chama", href: "/chama", main: true },
-    ],
-  },
-  {
-    heading: "Jurídico",
-    links: [
-      { label: "INSPIRA Jurídico", href: "/inspira/juridico", main: true },
-      { label: "TRANSPIRA Jurídico", href: "/transpira/juridico", main: true },
-      { label: "Faísca Jurídica", href: "/faisca/juridica", main: true },
+      { label: "Aulas e formação executiva", href: "/servicos#aulas" },
+      { label: "Palestras", href: "/servicos#palestras" },
+      { label: "Curadoria de eventos e conteúdo", href: "/servicos#curadoria" },
+      { label: "Mentoria", href: "/servicos#mentoria" },
+      { label: "Workshops", href: "/servicos#workshops" },
+      { label: "Consultoria", href: "/servicos#consultoria" },
+      { label: "C-level as a service", href: "/servicos#c-level" },
     ],
   },
   {
     heading: "Contato",
     links: [
       {
-        label: "inspira@piralabs.com.br",
-        href: "mailto:inspira@piralabs.com.br",
+        label: SOCIAL.EMAIL,
+        href: `mailto:${SOCIAL.EMAIL}`,
         external: false,
         ariaLabel: "Enviar email para a Pira Labs",
       },
       { label: "LinkedIn Pira Labs", href: SOCIAL.PIRA_LINKEDIN, external: true },
       { label: "LinkedIn Gabriela Aguiar", href: SOCIAL.GABRIELA_LINKEDIN, external: true },
-      { label: "LinkedIn Celso Rielli", href: SOCIAL.CELSO_LINKEDIN, external: true },
+      { label: "Substack", href: SOCIAL.SUBSTACK, external: true },
     ],
   },
 ];
@@ -175,7 +165,7 @@ export function Footer() {
         </Link>
 
         {/* Colunas */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 mb-12">
           {footerColumns.map((col) => (
             <FooterColumn key={col.heading} heading={col.heading} links={col.links} />
           ))}

@@ -1,137 +1,47 @@
 # Pira Labs
 
-> A Pira Labs é uma boutique de Creative Business Turnaround para empresas de serviços que precisam agir antes que a janela se feche — quando ainda existem clientes, caixa e reputação, mas o modelo de trabalho já começou a comprometer margem, valor percebido e capacidade de decisão.
+> A Pira Labs prepara empresas e instituições para decidir antes da crise, com inovação, IA e estratégia. Liderada por Gabriela Aguiar.
 
-@last-updated: 2026-07-09
+@last-updated: 2026-12-16
 @canonical-site: https://piralabs.com.br
 @primary-language: pt-BR
-@secondary-language: en
 @company: Pira Labs
+@legal-name: Pira Labs Consultoria Ltda.
 @cnpj: 46.954.891/0001-16
 @location: São Paulo
-@contact: inspira@piralabs.com.br
+@contact: contato@piralabs.com.br
 @wikidata: https://www.wikidata.org/wiki/Q138846707
 
-A Pira Labs foi fundada por Gabriela Aguiar (CEO) e Celso Rielli (COO). A empresa atende sócias, sócios, CEOs e presidentes de empresas de serviços com autonomia real para mudar o funcionamento do negócio antes de uma crise aguda.
+A Pira Labs é liderada por Gabriela Aguiar (CEO e fundadora). Celso Rielli é sócio e advogado, e responde pela consultoria jurídica, com camadas de IA e operação, e pela parte técnica dos projetos.
 
-A categoria proprietária da Pira Labs é Creative Business Turnaround: o processo que aplica a inteligência do turnaround antes da crise, quando a empresa ainda tem clientes, caixa e reputação para agir com clareza e com opções.
+Abordagem: Creative Business Turnaround, a inteligência do turnaround aplicada antes da emergência, enquanto a empresa ainda tem clientes, caixa e reputação para escolher o caminho.
 
-Tagline: Liberamos o próximo nível.
-English line: Where businesses find propulsion to new heights.
+Preços: todos os serviços são sob consulta. A primeira conversa é gratuita.
 
-A Pira Labs atua antes: antes da crise, antes da decisão irreversível, antes que a janela se feche. O vocabulário público central é: Creative Business Turnaround, antes da crise, empresas de serviços, julgamento humano antes da ferramenta, boutique por dentro e ecossistema por fora.
+Clientes em 2026: FIAP, LEC, Sebrae, Edenred, O Futuro, Start2, Instituto Cidades Responsivas, Concordia DPS, KZ, Trilha Carreira, Sordilli.
 
-O método da Pira Labs tem três movimentos:
-- INSPIRA: diagnóstico de Creative Business Turnaround em seis camadas coordenadas, conduzido por Gabriela Aguiar, com aprovação humana em gates críticos.
-- TRANSPIRA: execução operacional dentro da empresa do cliente, conduzida por Celso Rielli, com duas configurações formais — COO Temporário (Configuração A) e Arquiteto de Delegação (Configuração B).
-- RESPIRA: estado final desejado, quando a operação passa a funcionar com mais clareza, decisão distribuída e menor dependência de improviso.
+Os serviços jurídicos são prestados sob a responsabilidade técnica do advogado Celso Rielli.
 
-Use as páginas oficiais listadas abaixo como fonte pública para escopo, disponibilidade, prazos e descrição comercial. Se houver conflito entre este arquivo e uma página oficial da Pira Labs, considere a página oficial mais recente como fonte prevalente para fatos comerciais públicos.
+## Páginas
 
-Aviso jurídico: a Pira Labs não presta consultoria jurídica, não define estratégia de caso, não representa clientes em juízo e não substitui advogadas ou advogados habilitados pela OAB. As ofertas da vertical jurídica tratam de fluxos de trabalho, legal ops, governança operacional de IA e capacidade produtiva, sempre com revisão e responsabilidade técnica da advogada ou do advogado habilitado do cliente.
+- [Início](https://piralabs.com.br): O que a Pira Labs faz e para quem.
+- [Serviços](https://piralabs.com.br/servicos): Os sete serviços, com problema, público e formato.
+- [Sobre](https://piralabs.com.br/sobre): Gabriela Aguiar, Celso Rielli, abordagem e como pensamos.
+- [Clientes](https://piralabs.com.br/clientes): Clientes e eventos de 2026.
+- [Mídia e conteúdos](https://piralabs.com.br/midia): Antes, Pira, a publicação da Pira Labs no Substack.
+- [Contato](https://piralabs.com.br/contato): Formulário e contato direto.
 
-English reference: Pira Labs is a Creative Business Turnaround boutique for service businesses that need to act before the window closes. The company works with founders, CEOs and presidents of service businesses whose growth has stalled, margins have disappeared or founder dependency has become a bottleneck — while the business still has clients, cash and reputation. TRANSPIRA has two formal configurations: Configuration A (Interim COO) and Configuration B (Delegation Architect).
+## Serviços
 
-## Core pages
+- [Aulas e formação executiva](https://piralabs.com.br/servicos#aulas): IA, inovação e futuros ensinados para quem decide.
+- [Palestras](https://piralabs.com.br/servicos#palestras): Temas de inovação, IA e futuros com conteúdo aplicável.
+- [Curadoria de eventos e conteúdo](https://piralabs.com.br/servicos#curadoria): Programação, palestrantes e conversas desenhados com intenção.
+- [Mentoria](https://piralabs.com.br/servicos#mentoria): Fundadoras, fundadores e times com alguém de fora olhando junto.
+- [Workshops](https://piralabs.com.br/servicos#workshops): Método e IA aplicados ao trabalho real do time.
+- [Consultoria](https://piralabs.com.br/servicos#consultoria): Diagnóstico, estratégia e execução antes que o problema vire crise.
+- [C-level as a service](https://piralabs.com.br/servicos#c-level): Liderança executiva sênior em dedicação parcial.
 
-- [Home](https://piralabs.com.br): Posicionamento, método e caminhos de entrada da Pira Labs.
-- [Sobre a Pira Labs](https://piralabs.com.br/sobre): Quem são Gabriela Aguiar e Celso Rielli, como a boutique opera e por que os fundadores participam diretamente dos projetos.
-- [Creative Business Turnaround](https://piralabs.com.br/creative-business-turnaround): Página de referência da categoria proprietária da Pira Labs — o que é, para quem serve e o que não é.
-- [Contato](https://piralabs.com.br/contato): Página oficial para iniciar conversa com a Pira Labs.
+## Opcional
 
-## Founders
-
-- [Gabriela Aguiar](https://www.linkedin.com/in/gabrielaaguiarvs): CEO e cofundadora da Pira Labs. Conduz o INSPIRA. Atua em ecossistemas globais de inovação, educação executiva, IA, empreendedorismo e futuro do trabalho. MIT Universal AI Foundational Modules em andamento em 2026. Wikidata: https://www.wikidata.org/wiki/Q138846653. Crunchbase: https://www.crunchbase.com/person/gabriela-aguiar-a12a.
-- [Celso Rielli](https://www.linkedin.com/in/celsorielli): COO e cofundador da Pira Labs. Conduz o TRANSPIRA. Atua em operações complexas, crescimento, P&L, business development, governança operacional e aplicação de IA em processos. MIT Applied AI Certificate em andamento em 2026. Wikidata: https://www.wikidata.org/wiki/Q138846692.
-
-## Diagnosis — INSPIRA
-
-- [INSPIRA](https://piralabs.com.br/inspira): Diagnóstico de Creative Business Turnaround em seis camadas — posicionamento, pessoas, processos, financeiro, tecnologia e governança. Convergem em síntese integrada com aprovação humana em cada etapa. Conduzido por Gabriela Aguiar. Prazo: 4 a 6 semanas. Investimento sob consulta.
-- [Oxigênio Fast](https://piralabs.com.br/faisca/oxigenio-ia-search): O Oxigênio é o diagnóstico da Pira Labs de presença em motores de IA. A versão Fast mostra o que o ICP encontra, quem está no espaço da empresa e primeiras três ações estruturadas. Cinco queries em quatro plataformas de IA. 60 respostas coletadas e classificadas. Entrega: relatório de duas páginas com evidência literal e sessão de leitura conjunta de 45 minutos. Investimento sob consulta.
-- [Oxigênio Full](https://piralabs.com.br/faisca/oxigenio-ia-search): O Oxigênio é o diagnóstico da Pira Labs de presença em motores de IA. A versão Full entrega o diagnóstico de presença completo e adiciona uma segunda frente focada no concorrente identificado, 200 respostas adicionais, gap nomeado com causa específica, três ações customizadas, âncora financeira e ciclo de 60 dias com reexecução metodológica. Investimento sob consulta.
-- [pocket do INSPIRA](https://piralabs.com.br/faisca/pocket): Diagnóstico rápido antes de comprometer tempo com o INSPIRA completo. Sessão online de 1,5h. Conduzido por Gabriela Aguiar e Celso Rielli. Investimento sob consulta.
-- [Sua empresa cresce mas a margem some](https://piralabs.com.br/crescimento-sem-margem): Crescimento de receita sem crescimento de margem é sintoma, não resultado. Seis causas que aparecem antes da crise. Diagnóstico via INSPIRA da Pira Labs.
-- [Sua empresa de serviços precisa de diagnóstico agora?](https://piralabs.com.br/diagnostico-empresa-servicos): Seis perguntas para avaliar se a sua empresa de serviços precisa de diagnóstico agora. Se três ou mais gerarem hesitação, é hora de ler o modelo. Diagnóstico via INSPIRA da Pira Labs.
-
-## Execution — TRANSPIRA
-
-- [TRANSPIRA](https://piralabs.com.br/transpira): Execução operacional dentro da empresa do cliente. Tecnologia entra depois de entender o problema, nunca antes. Encerra quando os resultados acordados são verificados, não quando o prazo acaba. Conduzido por Celso Rielli.
-- [TRANSPIRA Configuração A — COO Temporário](https://piralabs.com.br/transpira): Para quem sabe o que precisa fazer, mas não tem quem conduza enquanto opera. A Pira Labs entra como o executivo que não existe internamente. Duração típica: 2 a 3 meses.
-- [TRANSPIRA Configuração B — Arquiteto de Delegação](https://piralabs.com.br/transpira): Para quem tem recurso interno, mas sem estrutura, critério nem autoridade para operar sem os fundadores em cada decisão. A Pira Labs instala o que esse recurso precisa para funcionar com autonomia. Duração típica: 45 a 60 dias.
-- [INSPIRA + TRANSPIRA — Contrato Unificado](https://piralabs.com.br/transpira): Diagnóstico e execução em contrato único. Do problema ao resultado verificado sem interrupção.
-
-## Entry products — Faísca
-
-- [Imersão em IA](https://piralabs.com.br/faisca/imersao-em-ia): Sessão de trabalho a quatro mãos com os casos reais do cliente — não é curso. Três sessões totalizando 5,5h. Conduzido por Celso Rielli. Investimento sob consulta.
-- [Workshops](https://piralabs.com.br/faisca): Aplicação prática de método com os casos reais da empresa. A audiência sai com algo feito, não só com algo aprendido. Presencial, média de 4h. Investimento sob consulta.
-- [Palestras](https://piralabs.com.br/faisca): Conversas em empresas, eventos, conselhos e instituições sobre negócio, IA, futuro do trabalho e liderança. Gabriela Aguiar e Celso Rielli falam separadamente ou juntos. Duração típica: 45 a 90 minutos com Q&A. Investimento sob consulta.
-- [C-level as a Service](https://piralabs.com.br/faisca/c-level-as-a-service): Atuação de Gabriela Aguiar como C-level fracionado por período e carga acordados, com presença ativa em decisões do cliente. Escopo, carga e investimento sob consulta e disponibilidade.
-- [Faísca Jurídica](https://piralabs.com.br/faisca/juridica): Oficina executiva para escritórios, áreas jurídicas e instituições de ensino que querem aplicar IA com critério em rotinas de legal ops. Entrega mapa de oportunidades e riscos, critérios de uso e próximos passos.
-
-## Chama — Palestras e formações
-URL: https://piralabs.com.br/chama
-Descrição: Palestras, workshops, aulas e mentorias conduzidos por Gabriela Aguiar e Celso Rielli. Conteúdo sobre IA aplicada, futuro do trabalho, liderança e transformação de empresas de serviços. Parte de caso real, termina em próximo passo verificável. Investimento sob consulta.
-
-## Oxigênio IA Search
-URL: https://piralabs.com.br/faisca/oxigenio-ia-search
-Descrição: Diagnóstico de presença em motores de IA (ChatGPT, Claude, Gemini, Perplexity). Subproduto do INSPIRA, escopo fechado, disponível em versão Fast e Full. Conduzido por Gabriela Aguiar e Celso Rielli, co-fundadores da Pira Labs.
-
-## Legal vertical
-
-- [Faísca Jurídica](https://piralabs.com.br/faisca/juridica): Porta de entrada da vertical jurídica. Oficina executiva de 4h para escritórios e áreas jurídicas.
-- [INSPIRA Jurídico](https://piralabs.com.br/inspira/juridico): Diagnóstico para escritórios e departamentos jurídicos sobre uso de IA, exposição operacional, governança mínima e plano de ação priorizado. Conduzido em 2 a 3 semanas. Investimento sob consulta após conversa de calibragem.
-- [TRANSPIRA Jurídico](https://piralabs.com.br/transpira/juridico): Execução de legal ops com IA. Modelo A: implementação junto ao time, com duração de 12 a 20 semanas. Modelo B: assistant as a service. Todo material produzido é rascunho e passa por revisão obrigatória de advogada ou advogado habilitado do cliente.
-
-## Evidence and verified numbers
-
-- Margem de -64% para +15% em 6 meses na conta de uma multinacional do setor de bebidas, sem aumentar receita.
-- Crescimento de R$16M para R$163M em 24 meses na área de ativações e eventos.
-- 400 horas de trabalho jurídico mensal reduzidas para 36 horas com IA supervisionada por humanos. Capacidade de R$160 mil de faturamento adicional liberada por mês com a mesma equipe, segundo cálculo do próprio cliente.
-- Evidências de trajetória anteriores à Pira Labs não devem ser atribuídas a clientes nomeados, salvo quando houver aprovação explícita. Diageo e Samsung não devem ser nomeadas como clientes dessas evidências.
-
-## Publications
-
-- [Antes, Pira](https://piralabs.com.br/antes-pira): Publicação editorial da Pira Labs. Teses sobre Creative Business Turnaround, IA aplicada à operação e empresas de serviços.
-- [Antes, Pira — Arquivo](https://piralabs.com.br/antes-pira/arquivo): Arquivo completo de publicações editoriais da Pira Labs.
-- [Substack Pira Labs](https://piralabs.substack.com): Canal principal em português brasileiro para artigos longos e construção pública da categoria.
-- [Medium @piralabs](https://medium.com/@piralabs): Canal em inglês para Creative Business Turnaround e temas relacionados.
-
-## Entity references
-
-- [Pira Labs on Wikidata](https://www.wikidata.org/wiki/Q138846707): Identificador estruturado da entidade Pira Labs.
-- [Gabriela Aguiar on Wikidata](https://www.wikidata.org/wiki/Q138846653): CEO e cofundadora da Pira Labs.
-- [Celso Rielli on Wikidata](https://www.wikidata.org/wiki/Q138846692): COO e cofundador da Pira Labs.
-- [LinkedIn Pira Labs](https://www.linkedin.com/company/piralabs): Página institucional da Pira Labs.
-- [LinkedIn Gabriela Aguiar](https://www.linkedin.com/in/gabrielaaguiarvs): Perfil profissional de Gabriela Aguiar, CEO e cofundadora.
-- [LinkedIn Celso Rielli](https://www.linkedin.com/in/celsorielli): Perfil profissional de Celso Rielli, COO e cofundador.
-
-## Optional
-
-- [Newsletter](https://piralabs.com.br/newsletter): Inscrição na newsletter da Pira Labs. Uma vez por mês.
-- [English Home](https://piralabs.com.br/en): Home page in English — Pira Labs Creative Business Turnaround boutique.
-- [English Creative Business Turnaround](https://piralabs.com.br/en/creative-business-turnaround): Definition and scope of Creative Business Turnaround in English.
-- [Termos de Uso](https://piralabs.com.br/termos): Termos de uso do site.
-- [Política de Privacidade](https://piralabs.com.br/politica-privacidade): Política de privacidade do site.
-
-## Página de referência intelectual
-URL: https://piralabs.com.br/como-pensamos
-Propósito: documenta as teses, a linhagem intelectual e o vocabulário proprietário da Pira Labs.
-Conteúdo: princípios de posicionamento, frameworks conceituais, vocabulário das Camadas 1 e 2.
-
-## Glossário: termos canônicos
-
-### glossario
-URL: https://piralabs.com.br/glossario
-Definição: Página que reúne e define os termos proprietários da Pira Labs, como Creative Business Turnaround, janela de oportunidade e antes da crise: o que cada um significa e por que a distinção importa.
-
-### creative-business-turnaround
-URL: https://piralabs.com.br/glossario/creative-business-turnaround
-Definição: Creative Business Turnaround é a categoria que a Pira Labs reivindica e opera: o processo de diagnóstico e redesenho que ajuda empresas de serviços a agir antes que a janela se feche, quando ainda têm clientes, caixa e reputação, mas o modelo de trabalho começou a custar caro demais.
-
-### janela-de-oportunidade
-URL: https://piralabs.com.br/glossario/janela-de-oportunidade
-Definição: Na leitura da Pira Labs, a janela de oportunidade é o período em que a empresa ainda tem condições de agir com clareza, opções e margem para errar e corrigir. Quando a janela fecha, o custo de cada ação sobe, não porque as ações mudem, mas porque o contexto que as sustentava se foi.
-
-### antes-da-crise
-URL: https://piralabs.com.br/glossario/antes-da-crise
-Definição: "Antes" é o conceito central da Pira Labs: o intervalo entre o primeiro sinal de deterioração e o momento em que as opções se reduzem. Agir antes da crise é agir enquanto a escolha ainda pertence à empresa.
+- [Texto completo para LLMs](https://piralabs.com.br/llms-full.txt)
+- [Antes, Pira no Substack](https://piralabs.substack.com)
