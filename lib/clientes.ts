@@ -18,6 +18,6 @@ export const CLIENTES: Cliente[] = [
   { nome: 'Instituto Cidades Responsivas' },
   { nome: 'Concordia DPS' },
   { nome: 'KZ' },
-  { nome: 'Trilha Carreira' },
+  { nome: 'Trilha Carreiras' },
   { nome: 'Sordilli' },
 ]
