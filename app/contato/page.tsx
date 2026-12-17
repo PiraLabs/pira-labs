@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Section } from "@/components/shared/Section";
 import { PageHeader } from "@/components/shared/PageHeader";
 import FilloutEmbed from "@/components/shared/FilloutEmbed";
@@ -82,91 +83,104 @@ export default function ContatoPage() {
 
       {/* CONTATO-4 · Contato direto */}
       <Section variant="ink" paddingY="lg">
-        <h2 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '2rem' }}>
-          Contato direto
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
-          {/* Email */}
-          <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
-              Email
-            </p>
-            <a
-              href={`mailto:${SOCIAL.EMAIL}`}
-              className="font-body transition-colors"
-              style={{ color: 'var(--color-white)' }}
-              aria-label="Enviar email para a Pira Labs"
-            >
-              {SOCIAL.EMAIL}
-            </a>
-          </div>
-
-          {/* Localização */}
-          <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
-              Localização
-            </p>
-            <p className="font-body" style={{ color: 'var(--color-white)' }}>São Paulo, Brasil</p>
-          </div>
-
-          {/* LinkedIn */}
-          <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
-              LinkedIn
-            </p>
-            <ul className="space-y-2">
-              <li>
+        <div className="flex flex-col md:flex-row gap-12 md:gap-16 md:justify-between items-start">
+          <div className="w-full md:flex-1">
+            <h2 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '2rem' }}>
+              Contato direto
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
+              {/* Email */}
+              <div>
+                <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
+                  Email
+                </p>
                 <a
-                  href={SOCIAL.PIRA_LINKEDIN}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm font-body transition-colors"
-                  style={{ color: 'var(--color-sand)' }}
-                  aria-label="LinkedIn da Pira Labs (abre em nova aba)"
+                  href={`mailto:${SOCIAL.EMAIL}`}
+                  className="font-body transition-colors"
+                  style={{ color: 'var(--color-white)' }}
+                  aria-label="Enviar email para a Pira Labs"
                 >
-                  Pira Labs
-                  <span className="sr-only"> (abre em nova aba)</span>
+                  {SOCIAL.EMAIL}
                 </a>
-              </li>
-              <li>
-                <a
-                  href={SOCIAL.GABRIELA_LINKEDIN}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm font-body transition-colors"
-                  style={{ color: 'var(--color-sand)' }}
-                  aria-label="LinkedIn de Gabriela Aguiar (abre em nova aba)"
-                >
-                  Gabriela Aguiar
-                  <span className="sr-only"> (abre em nova aba)</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href={SOCIAL.CELSO_LINKEDIN}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm font-body transition-colors"
-                  style={{ color: 'var(--color-sand)' }}
-                  aria-label="LinkedIn de Celso Rielli (abre em nova aba)"
-                >
-                  Celso Rielli
-                  <span className="sr-only"> (abre em nova aba)</span>
-                </a>
-              </li>
-            </ul>
-          </div>
+              </div>
 
-          {/* Imprensa */}
-          <div>
-            <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
-              Imprensa e parcerias
-            </p>
-            <p className="font-body leading-relaxed" style={{ fontSize: '14px', color: 'var(--color-taupe)' }}>
-              Para imprensa e parcerias institucionais, o email acima é o canal
-              principal.
-            </p>
+              {/* Localização */}
+              <div>
+                <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
+                  Localização
+                </p>
+                <p className="font-body" style={{ color: 'var(--color-white)' }}>São Paulo, Brasil</p>
+              </div>
+
+              {/* LinkedIn */}
+              <div>
+                <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
+                  LinkedIn
+                </p>
+                <ul className="space-y-2">
+                  <li>
+                    <a
+                      href={SOCIAL.PIRA_LINKEDIN}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-body transition-colors"
+                      style={{ color: 'var(--color-sand)' }}
+                      aria-label="LinkedIn da Pira Labs (abre em nova aba)"
+                    >
+                      Pira Labs
+                      <span className="sr-only"> (abre em nova aba)</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={SOCIAL.GABRIELA_LINKEDIN}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-body transition-colors"
+                      style={{ color: 'var(--color-sand)' }}
+                      aria-label="LinkedIn de Gabriela Aguiar (abre em nova aba)"
+                    >
+                      Gabriela Aguiar
+                      <span className="sr-only"> (abre em nova aba)</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={SOCIAL.CELSO_LINKEDIN}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-body transition-colors"
+                      style={{ color: 'var(--color-sand)' }}
+                      aria-label="LinkedIn de Celso Rielli (abre em nova aba)"
+                    >
+                      Celso Rielli
+                      <span className="sr-only"> (abre em nova aba)</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Imprensa */}
+              <div>
+                <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
+                  Imprensa e parcerias
+                </p>
+                <p className="font-body leading-relaxed" style={{ fontSize: '14px', color: 'var(--color-taupe)' }}>
+                  Para imprensa e parcerias institucionais, o email acima é o canal
+                  principal.
+                </p>
+              </div>
+            </div>
           </div>
+          <Image
+            src="/fotos/gabriela-sorriso.jpg"
+            alt="Gabriela Aguiar sorrindo, apoiada em uma grade"
+            width={933}
+            height={1400}
+            sizes="320px"
+            className="w-full shrink-0 object-cover"
+            style={{ maxWidth: "320px", aspectRatio: "4/5", objectPosition: "center 15%" }}
+          />
         </div>
       </Section>
     </>

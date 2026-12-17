@@ -217,7 +217,7 @@ export default function SobrePage() {
           <div className="flex flex-col md:flex-row gap-10 md:gap-16 items-start">
             <div className="w-full md:w-[42%] shrink-0">
               <div className="w-full overflow-hidden" style={{ aspectRatio: "4/5" }}>
-                <Image src="/gabriela-aguiar.png" alt="Gabriela Aguiar, CEO e fundadora da Pira Labs" width={640} height={800} className="w-full h-full object-cover" style={{ objectPosition: "center 10%" }} priority />
+                <Image src="/fotos/gabriela-retrato.jpg" alt="Gabriela Aguiar, CEO e fundadora da Pira Labs" width={933} height={1400} sizes="(max-width: 768px) 100vw, 42vw" className="w-full h-full object-cover" style={{ objectPosition: "center 70%" }} priority />
               </div>
             </div>
             <div className="w-full md:flex-1">
@@ -256,13 +256,20 @@ export default function SobrePage() {
       {/* Abordagem e como pensamos (Sand) */}
       <section className="bg-sand section-padding" id="abordagem" style={{ scrollMarginTop: "88px" }}>
         <div className="container-site">
-          <p className="font-body mb-4" style={{ ...label, color: "var(--color-teal-mid)" }}>Abordagem · Creative Business Turnaround</p>
-          <h2 className="font-display font-semibold mb-8" style={{ fontSize: "clamp(30px, 4.4vw, 48px)", lineHeight: 1.1, color: "var(--color-ink)", letterSpacing: "-0.02em", maxWidth: "22ch" }}>
-            A inteligência do turnaround, aplicada antes da emergência.
-          </h2>
-          <p className="font-body mb-16" style={{ ...p18, color: "var(--color-ink)", maxWidth: "62ch" }}>
-            Turnaround costuma chegar quando a empresa já está no limite. A Pira Labs faz o caminho inverso: lê os sinais enquanto ainda há opções, redesenha o que precisa mudar e acompanha a execução até o resultado aparecer.
-          </p>
+          <div className="flex flex-col md:flex-row gap-10 md:gap-16 md:items-center mb-16">
+            <div className="w-full md:flex-1">
+              <p className="font-body mb-4" style={{ ...label, color: "var(--color-teal-mid)" }}>Abordagem · Creative Business Turnaround</p>
+              <h2 className="font-display font-semibold mb-8" style={{ fontSize: "clamp(30px, 4.4vw, 48px)", lineHeight: 1.1, color: "var(--color-ink)", letterSpacing: "-0.02em", maxWidth: "22ch" }}>
+                A inteligência do turnaround, aplicada antes da emergência.
+              </h2>
+              <p className="font-body" style={{ ...p18, color: "var(--color-ink)", maxWidth: "62ch" }}>
+                Turnaround costuma chegar quando a empresa já está no limite. A Pira Labs faz o caminho inverso: lê os sinais enquanto ainda há opções, redesenha o que precisa mudar e acompanha a execução até o resultado aparecer.
+              </p>
+            </div>
+            <div className="w-full md:w-[36%] shrink-0">
+              <Image src="/fotos/gabriela-sentada.jpg" alt="Gabriela Aguiar sentada em um cubo branco, em um galpão de estrutura aparente" width={933} height={1400} sizes="(max-width: 768px) 100vw, 36vw" className="w-full object-cover" style={{ aspectRatio: "4/5", objectPosition: "center 75%" }} />
+            </div>
+          </div>
           <div id="como-pensamos" style={{ scrollMarginTop: "88px" }}>
             <p className="font-body mb-6" style={{ ...label, color: "var(--color-teal-mid)" }}>Como pensamos</p>
             <ol className="grid grid-cols-1 md:grid-cols-3 gap-8" style={{ listStyle: "none", margin: 0, padding: 0 }}>

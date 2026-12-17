@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import { PageHeader } from '@/components/shared/PageHeader'
 import { buscarPostsSubstack } from '@/lib/substack-rss'
 import { SOCIAL } from '@/lib/constants'
@@ -66,13 +67,24 @@ export default async function MidiaPage() {
         />
 
         <section aria-label="Assinar" style={{ backgroundColor: INK }}>
-          <div className="container-site" style={{ padding: 'clamp(48px, 7vw, 80px) 0', display: 'flex', flexWrap: 'wrap', gap: '32px', alignItems: 'center', justifyContent: 'space-between' }}>
-            <p className="font-display" style={{ fontSize: 'clamp(24px, 3vw, 32px)', fontWeight: 600, lineHeight: 1.2, color: 'var(--color-white)', margin: 0, maxWidth: '26ch' }}>
-              Uma assinatura, gratuita, direto no seu e-mail.
-            </p>
-            <a href={`${SOCIAL.SUBSTACK}/subscribe`} target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Assinar no Substack
-            </a>
+          <div className="container-site grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center" style={{ paddingTop: 'clamp(48px, 7vw, 80px)', paddingBottom: 'clamp(48px, 7vw, 80px)' }}>
+            <Image
+              src="/fotos/gabriela-roxo-conversa.jpg"
+              alt="Gabriela Aguiar sorrindo e gesticulando durante uma conversa"
+              width={933}
+              height={1400}
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="w-full object-cover"
+              style={{ aspectRatio: '1 / 1', objectPosition: 'center 60%' }}
+            />
+            <div>
+              <p className="font-display" style={{ fontSize: 'clamp(24px, 3vw, 32px)', fontWeight: 600, lineHeight: 1.2, color: 'var(--color-white)', margin: '0 0 32px 0', maxWidth: '26ch' }}>
+                Uma assinatura, gratuita, direto no seu e-mail.
+              </p>
+              <a href={`${SOCIAL.SUBSTACK}/subscribe`} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                Assinar no Substack
+              </a>
+            </div>
           </div>
         </section>
 

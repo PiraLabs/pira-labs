@@ -33,13 +33,6 @@ export const APARICOES: AparicaoMidia[] = [
     href: 'https://www.congressomulheresemsteam.com.br/en/',
   },
   {
-    veiculo: 'CX Ponto de Virada',
-    titulo: 'Encontro de 20 lideranças sobre experiência do cliente e IA',
-    papel: 'Realização: ClienteSA, Hera.Build e Pira Labs',
-    data: 'Outubro de 2026',
-    href: 'https://www.linkedin.com/company/piralabs',
-  },
-  {
     veiculo: 'IA Trendcast',
     titulo: 'IA não corrige bagunça',
     papel: 'Entrevista de Gabriela Aguiar a Aline Sordili',

@@ -28,7 +28,9 @@ const TEALMID = 'var(--color-teal-mid)'
 interface Trabalho {
   nome: string
   papel: string
-  cliente: string
+  cliente?: string
+  realizacao?: string
+  data?: string
   escopo?: string
   foto?: { src: string; alt: string }
 }
@@ -38,6 +40,7 @@ const TRABALHOS: Trabalho[] = [
   { nome: 'SP Climate Week', papel: 'Curadoria', cliente: 'O Futuro' },
   { nome: 'German Accelerator', papel: 'Workshops e mentoria', cliente: 'Start2' },
   { nome: 'Palestra Edenred', papel: 'Palestra', cliente: 'Edenred' },
+  { nome: 'CX Ponto de Virada', papel: 'Curadoria', realizacao: 'ClienteSA, Hera.Build e Pira Labs', data: 'Outubro de 2026' },
 ]
 
 export default function ClientesPage() {
@@ -71,7 +74,9 @@ export default function ClientesPage() {
                 )}
                 <h3 className="font-display" style={{ fontSize: '20px', fontWeight: 600, color: INK, margin: '0 0 6px 0' }}>{e.nome}</h3>
                 <p className="font-body" style={{ fontSize: '15px', color: INK, margin: '0 0 4px 0' }}>{e.papel}</p>
-                <p className="font-body" style={{ fontSize: '14px', color: TEALMID, margin: 0 }}>Cliente: {e.cliente}</p>
+                {e.cliente && <p className="font-body" style={{ fontSize: '14px', color: TEALMID, margin: 0 }}>Cliente: {e.cliente}</p>}
+                {e.realizacao && <p className="font-body" style={{ fontSize: '14px', color: TEALMID, margin: 0 }}>Realização: {e.realizacao}</p>}
+                {e.data && <p className="font-body" style={{ fontSize: '14px', color: TEALMID, margin: '4px 0 0 0' }}>{e.data}</p>}
                 {e.escopo && <p className="font-body" style={{ fontSize: '15px', lineHeight: 1.6, color: INK, margin: '12px 0 0 0' }}>{e.escopo}</p>}
               </li>
             ))}
