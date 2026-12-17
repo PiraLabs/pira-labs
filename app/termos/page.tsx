@@ -57,7 +57,7 @@ export default function TermosPage() {
             { label: "Termos de Uso" },
           ]}
           h1="Termos de Uso"
-          subtitle="Última atualização: maio de 2026"
+          subtitle="Última atualização: dezembro de 2026"
         />
       </Section>
 
@@ -103,7 +103,7 @@ export default function TermosPage() {
             <p className="mb-2">Você pode utilizar este site para:</p>
             <ul className="space-y-1 list-disc list-inside">
               <li>Conhecer os serviços e a metodologia da Pira Labs</li>
-              <li>Entrar em contato por meio do formulário disponível</li>
+              <li>Entrar em contato pelo e-mail contato@piralabs.com.br</li>
               <li>Ler o conteúdo editorial publicado</li>
             </ul>
           </div>

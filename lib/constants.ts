@@ -1,19 +1,3 @@
-// Variável do Fillout — prefixo NEXT_PUBLIC_ obrigatório para disponibilidade no client side.
-// Configurar também no painel da Vercel: Project Settings > Environment Variables.
-export const FILL_OUT_FORM_URL =
-  process.env.NEXT_PUBLIC_FILLOUT_URL || "[INSERIR_URL_FILLOUT_QUANDO_DISPONIVEL]";
-
-// URLs completas com origem + UTMs para cada ponto de entrada do formulário.
-// Não concatenar UTMs fora deste arquivo.
-const UTM_BASE =
-  "utm_source=site_pira&utm_medium=owned&utm_campaign=site_institucional";
-
-export const FILLOUT_URL_HEADER =
-  `${FILL_OUT_FORM_URL}?origem=header_global&${UTM_BASE}&utm_content=header_falar_com_a_pira`;
-
-export const FILLOUT_URL_CONTATO =
-  `${FILL_OUT_FORM_URL}?origem=contato&${UTM_BASE}&utm_content=pagina_contato`;
-
 // 25 origens oficiais do sistema de rastreamento de CTAs (v8).
 // Todos os CTAs que apontam para /contato incluem ?origem=[valor].
 export const ORIGINS = {

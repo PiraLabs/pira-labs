@@ -1,9 +1,7 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Section } from "@/components/shared/Section";
 import { PageHeader } from "@/components/shared/PageHeader";
-import FilloutEmbed from "@/components/shared/FilloutEmbed";
 import { SOCIAL } from "@/lib/constants";
 import { breadcrumbSchema } from "@/lib/schemas/breadcrumb";
 
@@ -63,47 +61,24 @@ export default function ContatoPage() {
         />
       </div>
 
-      {/* CONTATO-2 + 3 · Texto introdutório + Formulário Fillout */}
-      <Section variant="ink" paddingY="lg">
-        <p className="font-body mb-8 max-w-xl" style={{ color: 'var(--color-sand)' }}>
-          Quanto mais contexto você compartilhar agora, mais útil é a resposta.
-        </p>
-        <Suspense
-          fallback={
-            <div className="p-10 text-center" style={{ border: "1px solid rgba(245,245,242,0.12)" }}>
-              <p className="font-body text-sm" style={{ color: "var(--color-sand)" }}>
-                Carregando formulário...
-              </p>
-            </div>
-          }
-        >
-          <FilloutEmbed />
-        </Suspense>
-      </Section>
-
-      {/* CONTATO-4 · Contato direto */}
+      {/* CONTATO-2 · Contato direto por e-mail */}
       <Section variant="ink" paddingY="lg">
         <div className="flex flex-col md:flex-row gap-12 md:gap-16 md:justify-between items-start">
           <div className="w-full md:flex-1">
             <h2 className="type-h3" style={{ color: 'var(--color-white)', marginBottom: '2rem' }}>
-              Contato direto
+              Escreva para a Pira Labs
             </h2>
+            <p className="font-body mb-8 max-w-xl" style={{ color: 'var(--color-sand)' }}>
+              Quanto mais contexto você compartilhar agora, mais útil é a resposta.
+            </p>
+            <a
+              href={`mailto:${SOCIAL.EMAIL}`}
+              className="btn-primary"
+              style={{ marginBottom: '3.5rem' }}
+            >
+              Escrever para {SOCIAL.EMAIL}
+            </a>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl">
-              {/* Email */}
-              <div>
-                <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
-                  Email
-                </p>
-                <a
-                  href={`mailto:${SOCIAL.EMAIL}`}
-                  className="font-body transition-colors"
-                  style={{ color: 'var(--color-white)' }}
-                  aria-label="Enviar email para a Pira Labs"
-                >
-                  {SOCIAL.EMAIL}
-                </a>
-              </div>
-
               {/* Localização */}
               <div>
                 <p className="font-body font-semibold uppercase tracking-widest mb-2" style={{ fontSize: '12px', letterSpacing: '0.14em', color: 'var(--color-taupe)' }}>
@@ -166,7 +141,7 @@ export default function ContatoPage() {
                   Imprensa e parcerias
                 </p>
                 <p className="font-body leading-relaxed" style={{ fontSize: '14px', color: 'var(--color-taupe)' }}>
-                  Para imprensa e parcerias institucionais, o email acima é o canal
+                  Para imprensa e parcerias institucionais, o e-mail acima é o canal
                   principal.
                 </p>
               </div>

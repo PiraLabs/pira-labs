@@ -63,7 +63,7 @@ Para o formulário, a newsletter e a área de cliente funcionarem localmente, é
 |---|---|
 | `/` | `app/page.tsx` + `components/home/` |
 | `/sobre` | `app/sobre/page.tsx` |
-| `/contato` | `app/contato/page.tsx` (formulário Fillout) |
+| `/contato` | `app/contato/page.tsx` (contato direto por e-mail) |
 | `/inspira` · `/inspira/juridico` | `app/inspira/...` |
 | `/transpira` · `/transpira/juridico` | `app/transpira/...` |
 | `/faisca` | `app/faisca/page.tsx` |
@@ -96,7 +96,6 @@ Para o formulário, a newsletter e a área de cliente funcionarem localmente, é
 
 | Variável | Para quê |
 |---|---|
-| `NEXT_PUBLIC_FILLOUT_URL` | Formulário de contato |
 | `EMAILOCTOPUS_API_KEY` | Newsletter |
 | `PIRA_ACESSO_SENHA` · `PIRA_ACESSO_TOKEN` | Login da área de cliente |
 | `UPSTASH_REDIS_REST_URL` · `UPSTASH_REDIS_REST_TOKEN` | Banco do charter da Trilha |

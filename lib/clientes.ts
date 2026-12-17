@@ -19,5 +19,5 @@ export const CLIENTES: Cliente[] = [
   { nome: 'Concordia DPS' },
   { nome: 'KZ' },
   { nome: 'Trilha Carreiras' },
-  { nome: 'Sordilli' },
+  { nome: 'Sordili' },
 ]

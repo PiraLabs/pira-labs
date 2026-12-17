@@ -19,6 +19,7 @@ Decisões da Gabriela Aguiar em 16/12/2026. Todas as decisões do site são dela
 - Submarcas descontinuadas: INSPIRA, TRANSPIRA, RESPIRA, Faísca, Chama, Oxigênio, pocket. As rotas antigas redirecionam no `next.config.js`.
 - Gabriela no centro do site. Celso é sócio e advogado (OAB), responsável pela frente jurídica e parte técnica. Números de resultado do Celso saem, exceto 400 h para 36 h. Diageo e Pipa não aparecem.
 - E-mail público: contato@piralabs.com.br.
+- Contato sem formulário (17/12/2026): o Fillout saiu do site; `/contato` usa e-mail direto (`mailto:`). As menções ao Fillout abaixo são históricas.
 
 Os documentos abaixo (Manual v3, Documento Mestre v15) são históricos. Onde contradizem esta seção, esta seção prevalece.
 

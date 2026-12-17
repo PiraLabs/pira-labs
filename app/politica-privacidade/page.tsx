@@ -99,7 +99,7 @@ export default function PoliticaPrivacidadePage() {
                   2.1 Dados fornecidos diretamente por você
                 </h3>
                 <p className="mb-2">
-                  Quando você preenche nosso formulário de contato, coletamos:
+                  Quando você nos escreve por e-mail, tratamos os dados que você informar, como:
                 </p>
                 <ul className="space-y-1 list-disc list-inside">
                   <li>Nome</li>
@@ -204,8 +204,8 @@ export default function PoliticaPrivacidadePage() {
             <p className="mb-3">Seus dados podem ser compartilhados com:</p>
             <ul className="space-y-2 list-disc list-inside mb-3">
               <li>
-                <strong style={{ color: "var(--color-white)" }}>Fillout</strong> (fillout.com): plataforma de
-                formulários que processa as submissões de contato
+                <strong style={{ color: "var(--color-white)" }}>Fillout</strong> (fillout.com): plataforma que
+                processou os envios do formulário de contato, desativado em dezembro de 2026
               </li>
               <li>
                 <strong style={{ color: "var(--color-white)" }}>Google</strong> (analytics.google.com): análise
@@ -233,7 +233,7 @@ export default function PoliticaPrivacidadePage() {
             <ul className="space-y-2 list-disc list-inside">
               <li>
                 <strong style={{ color: "var(--color-white)" }}>Execução de contrato ou procedimentos preliminares</strong>{" "}
-                (art. 7º, V): para responder às suas solicitações de contato, pois o preenchimento do formulário representa procedimento preliminar à eventual contratação
+                (art. 7º, V): para responder às suas solicitações de contato, pois o envio da mensagem representa procedimento preliminar à eventual contratação
               </li>
               <li>
                 <strong style={{ color: "var(--color-white)" }}>Consentimento</strong> (art. 7º, I): para
@@ -302,7 +302,7 @@ export default function PoliticaPrivacidadePage() {
                 </thead>
                 <tbody>
                   <tr style={{ borderTop: "1px solid rgba(245,245,242,0.12)" }}>
-                    <td className="py-3 pr-6">Formulários de contato</td>
+                    <td className="py-3 pr-6">Mensagens e formulários de contato</td>
                     <td className="py-3">
                       Até 5 anos após o último contato, salvo obrigação legal que exija período
                       maior
