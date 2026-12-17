@@ -1,6 +1,6 @@
 /* Faixa de clientes no padrão do cartão "Feliz 2027":
    logos monocromáticos em Ink, uma linha, fio fino acima, rótulo em caixa alta espaçada.
-   Clientes sem logo ficam no fim, com o nome em texto. */
+   Cliente sem logo, ou com logo só de símbolo, mostra o nome em texto. */
 import { CLIENTES } from '@/lib/clientes'
 
 const INK = 'var(--color-ink)'
@@ -44,11 +44,12 @@ export function ClientsStrip({
           }}
         >
           {CLIENTES.map((c) => (
-            <li key={c.nome} style={{ display: 'flex', alignItems: 'center', height: '48px' }}>
-              {c.logo ? (
+            <li key={c.nome} style={{ display: 'flex', alignItems: 'center', gap: '10px', minHeight: '48px' }}>
+              {c.logo && (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={c.logo} alt={c.nome} style={{ height: `${c.altura ?? 28}px`, width: 'auto' }} />
-              ) : (
+                <img src={c.logo} alt={c.comNome ? '' : c.nome} style={{ height: `${c.altura ?? 28}px`, width: 'auto' }} />
+              )}
+              {(!c.logo || c.comNome) && (
                 <span
                   style={{
                     fontFamily: 'var(--font-atyp-display)',
