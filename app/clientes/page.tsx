@@ -93,7 +93,7 @@ const TRABALHOS: Trabalho[] = [
     escopo: 'Painel com Beatriz Mello (Web Summit), Wagner Foschini (weme) e Silvia Bassi (The Shift).',
     foto: { src: '/trabalhos/web-summit-runway.jpg', alt: 'Gabriela Aguiar fala ao microfone em painel com três convidados no Runway to Web Summit Rio' },
   },
-  { nome: 'CX Ponto de Virada', papel: 'Curadoria', realizacao: 'ClienteSA, Hera.Build e Pira Labs', data: '2026' },
+  { nome: 'CX Ponto de Virada', papel: 'Correalização', data: '2026', escopo: 'Evento correalizado pela Pira Labs com a Hera.Build e a ClienteSA.' },
   { nome: 'SP Climate Week', papel: 'Curadoria', cliente: 'O Futuro' },
   // Sem foto: não há autorização para usar as fotos da Edenred.
   { nome: 'Palestra Edenred', papel: 'Palestra', cliente: 'Edenred' },
